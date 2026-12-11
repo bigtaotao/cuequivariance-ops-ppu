@@ -1,0 +1,147 @@
+.visible .entry _ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc(
+.param .align 8 .b8 _ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_0[112],
+.param .u64 .ptr .align 1 _ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_1,
+.param .u64 .ptr .align 1 _ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_2,
+.param .u64 .ptr .align 1 _ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_3,
+.param .u64 .ptr .align 1 _ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_4,
+.param .u32 _ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_5,
+.param .u32 _ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_6,
+.param .u32 _ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_7,
+.param .u8 _ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_8,
+.param .u8 _ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_9,
+.param .u64 _ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_10,
+.param .u64 _ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_11,
+.param .u64 _ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_12,
+.param .u8 _ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_13
+)
+{
+.reg .pred %p<7>;
+.reg .b16 %rs<4>;
+.reg .b32 %r<17>;
+.reg .b64 %rd<73>;
+
+ld.param.b64 %rd16, [_ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_0+72];
+ld.param.b64 %rd7, [_ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_0+64];
+ld.param.b64 %rd14, [_ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_0+48];
+ld.param.b64 %rd4, [_ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_0+32];
+ld.param.b64 %rd12, [_ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_0+24];
+ld.param.b64 %rd2, [_ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_0+8];
+ld.param.b64 %rd1, [_ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_0];
+ld.param.b64 %rd19, [_ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_0+96];
+ld.param.b64 %rd18, [_ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_0+88];
+ld.param.b64 %rd17, [_ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_0+80];
+ld.param.b64 %rd15, [_ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_0+56];
+ld.param.b64 %rd13, [_ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_0+40];
+ld.param.b64 %rd11, [_ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_0+16];
+ld.param.b64 %rd20, [_ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_1];
+ld.param.b64 %rd21, [_ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_2];
+ld.param.b64 %rd22, [_ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_3];
+ld.param.b64 %rd23, [_ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_4];
+ld.param.b32 %r6, [_ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_5];
+ld.param.b32 %r4, [_ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_6];
+ld.param.b32 %r5, [_ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_7];
+ld.param.s8 %rs1, [_ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_8];
+ld.param.s8 %rs2, [_ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_9];
+ld.param.b64 %rd24, [_ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_10];
+ld.param.b64 %rd25, [_ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_11];
+ld.param.b64 %rd26, [_ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_12];
+ld.param.s8 %rs3, [_ZN13kernelcatcher12equivariance14indexed_linear17setup_gemm_kernelENS1_10GemmParamsEPKiPKvS6_Pviiibbmmmc_param_13];
+cvta.to.global.u64 %rd3, %rd11;
+cvta.to.global.u64 %rd5, %rd13;
+cvta.to.global.u64 %rd6, %rd15;
+cvta.to.global.u64 %rd8, %rd17;
+cvta.to.global.u64 %rd9, %rd18;
+cvta.to.global.u64 %rd10, %rd19;
+mov.u32 %r7, %ctaid.x;
+mov.u32 %r8, %ntid.x;
+mov.u32 %r9, %tid.x;
+mad.lo.s32 %r1, %r7, %r8, %r9;
+setp.ge.s32 %p1, %r1, %r6;
+@%p1 bra $L__BB0_5;
+cvta.to.global.u64 %rd27, %rd16;
+cvta.to.global.u64 %rd28, %rd20;
+mul.wide.s32 %rd29, %r1, 4;
+add.s64 %rd30, %rd28, %rd29;
+ld.global.b32 %r2, [%rd30];
+add.s64 %rd31, %rd27, %rd29;
+ld.global.b32 %r3, [%rd31];
+setp.ne.b16 %p2, %rs3, 66;
+@%p2 bra $L__BB0_3;
+mul.lo.s32 %r11, %r4, %r1;
+mul.wide.s32 %rd46, %r11, %r5;
+mad.lo.s64 %rd47, %rd25, %rd46, %rd22;
+mul.wide.s32 %rd48, %r1, 8;
+add.s64 %rd49, %rd8, %rd48;
+st.global.b64 [%rd49], %rd47;
+mul.wide.s32 %rd50, %r3, %r4;
+mad.lo.s64 %rd51, %rd24, %rd50, %rd21;
+add.s64 %rd52, %rd9, %rd48;
+st.global.b64 [%rd52], %rd51;
+mul.wide.s32 %rd53, %r3, %r5;
+mad.lo.s64 %rd54, %rd26, %rd53, %rd23;
+add.s64 %rd55, %rd10, %rd48;
+st.global.b64 [%rd55], %rd54;
+mul.wide.s32 %rd56, %r1, 4;
+add.s64 %rd57, %rd3, %rd56;
+st.global.b32 [%rd57], %r5;
+setp.eq.b16 %p3, %rs2, 0;
+selp.b32 %r12, %r5, %r4, %p3;
+add.s64 %rd58, %rd5, %rd56;
+st.global.b32 [%rd58], %r12;
+add.s64 %rd59, %rd6, %rd56;
+st.global.b32 [%rd59], %r5;
+mov.b32 %r16, %r4;
+bra.uni $L__BB0_4;
+$L__BB0_3:
+mul.wide.s32 %rd32, %r3, %r4;
+mad.lo.s64 %rd33, %rd24, %rd32, %rd21;
+mul.wide.s32 %rd34, %r1, 8;
+add.s64 %rd35, %rd9, %rd34;
+st.global.b64 [%rd35], %rd33;
+mul.wide.s32 %rd36, %r3, %r5;
+mad.lo.s64 %rd37, %rd25, %rd36, %rd22;
+add.s64 %rd38, %rd8, %rd34;
+st.global.b64 [%rd38], %rd37;
+mul.lo.s32 %r10, %r4, %r1;
+mul.wide.s32 %rd39, %r10, %r5;
+mad.lo.s64 %rd40, %rd26, %rd39, %rd23;
+add.s64 %rd41, %rd10, %rd34;
+st.global.b64 [%rd41], %rd40;
+mul.wide.s32 %rd42, %r1, 4;
+add.s64 %rd43, %rd3, %rd42;
+st.global.b32 [%rd43], %r5;
+add.s64 %rd44, %rd5, %rd42;
+st.global.b32 [%rd44], %r5;
+add.s64 %rd45, %rd6, %rd42;
+st.global.b32 [%rd45], %r5;
+mov.b32 %r16, %r2;
+$L__BB0_4:
+setp.eq.b16 %p4, %rs1, 0;
+selp.b32 %r13, %r2, %r4, %p4;
+cvta.to.global.u64 %rd60, %rd12;
+mul.wide.s32 %rd61, %r1, 4;
+add.s64 %rd62, %rd60, %rd61;
+st.global.b32 [%rd62], %r13;
+cvta.to.global.u64 %rd63, %rd4;
+add.s64 %rd64, %rd63, %rd61;
+st.global.b32 [%rd64], %r16;
+setp.ne.b16 %p5, %rs2, 0;
+selp.b32 %r14, 1, 0, %p5;
+cvta.to.global.u64 %rd65, %rd1;
+add.s64 %rd66, %rd65, %rd61;
+st.global.b32 [%rd66], %r14;
+setp.ne.b16 %p6, %rs1, 0;
+selp.b32 %r15, 1, 0, %p6;
+cvta.to.global.u64 %rd67, %rd2;
+add.s64 %rd68, %rd67, %rd61;
+st.global.b32 [%rd68], %r15;
+cvta.to.global.u64 %rd69, %rd14;
+add.s64 %rd70, %rd69, %rd61;
+st.global.b32 [%rd70], %r4;
+cvta.to.global.u64 %rd71, %rd7;
+add.s64 %rd72, %rd71, %rd61;
+st.global.b32 [%rd72], 1;
+$L__BB0_5:
+ret;
+
+}

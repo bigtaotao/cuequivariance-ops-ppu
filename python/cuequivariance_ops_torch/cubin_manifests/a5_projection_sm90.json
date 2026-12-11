@@ -1,0 +1,380 @@
+{
+  "compile_host": {
+    "machine": "x86_64",
+    "python": "3.12.10",
+    "system": "Linux",
+    "timestamp_utc": "2026-09-09T05:02:39.290009+00:00"
+  },
+  "format": "cueq-trimul-a5-projection-cubin-v1",
+  "generator_sha256": "68e6f51982e728e741b9b0a27a06fd1e7a2d51a675196e0ca75a112230115c47",
+  "kernel": {
+    "block": [
+      256,
+      1,
+      1
+    ],
+    "channels": 256,
+    "cubin_bytes": 138248,
+    "cubin_sha256": "40c26d181cc822e99d34c4191a5bc1f0c4dcb006273321a3c33d22ffc9a9f6ba",
+    "cutlass_version": "4.7.1",
+    "dynamic_smem_bytes": 115712,
+    "family": "a5_projection_sm90",
+    "gpu_arch": "sm_90a",
+    "grid": [
+      264,
+      1,
+      1
+    ],
+    "kernel_attrs": {
+      "max_dynamic_shared_size_bytes": -1,
+      "non_portable_cluster_size_allowed": 1
+    },
+    "kernel_symbol": "kernel_cutlass_persistent_kernel_kernelMaskedProjectionM128_object_at__CopyAtom_ThrID10_TVLayoutSrc1819201_TVLayoutDst1819201_Valuetypebf16_tensor00odiv1283841110_CopyAtom_ThrID10_TVLayou_0",
+    "launch_abi": "trimul_a5_projection_sm90_v1",
+    "launch_attributes": {
+      "2": [
+        0
+      ],
+      "6": [
+        0
+      ]
+    },
+    "max_smem_per_sm_offline": 232448,
+    "namespace": "cueq::trimul::a5_projection_sm90",
+    "pair_width": 384,
+    "param_bank_bytes": 1179,
+    "params": [
+      {
+        "align": 64,
+        "bytes": 128,
+        "index": 0,
+        "kind": "tma_descriptor",
+        "offset": 48,
+        "operand": "x",
+        "sources": [
+          "load %72",
+          "poison"
+        ]
+      },
+      {
+        "align": 4,
+        "bytes": 4,
+        "index": 1,
+        "kind": "rows_coord",
+        "offset": 176,
+        "operand": null,
+        "sources": [
+          "%arg0[1,0]",
+          "poison"
+        ]
+      },
+      {
+        "align": 64,
+        "bytes": 128,
+        "index": 2,
+        "kind": "tma_descriptor",
+        "offset": 240,
+        "operand": "a_p_weight",
+        "sources": [
+          "load %102",
+          "poison"
+        ]
+      },
+      {
+        "align": 64,
+        "bytes": 128,
+        "index": 3,
+        "kind": "tma_descriptor",
+        "offset": 368,
+        "operand": "a_g_weight",
+        "sources": [
+          "load %120",
+          "poison"
+        ]
+      },
+      {
+        "align": 64,
+        "bytes": 128,
+        "index": 4,
+        "kind": "tma_descriptor",
+        "offset": 496,
+        "operand": "b_p_weight",
+        "sources": [
+          "load %138",
+          "poison"
+        ]
+      },
+      {
+        "align": 64,
+        "bytes": 128,
+        "index": 5,
+        "kind": "tma_descriptor",
+        "offset": 624,
+        "operand": "b_g_weight",
+        "sources": [
+          "load %156",
+          "poison"
+        ]
+      },
+      {
+        "align": 64,
+        "bytes": 128,
+        "index": 6,
+        "kind": "tma_descriptor",
+        "offset": 752,
+        "operand": "out_a",
+        "sources": [
+          "load %174",
+          "poison"
+        ]
+      },
+      {
+        "align": 4,
+        "bytes": 4,
+        "index": 7,
+        "kind": "rows_coord",
+        "offset": 880,
+        "operand": null,
+        "sources": [
+          "%arg0[1,0]",
+          "poison"
+        ]
+      },
+      {
+        "align": 8,
+        "bytes": 16,
+        "index": 8,
+        "kind": "out_tensor",
+        "offset": 888,
+        "operand": null,
+        "sources": [
+          "%arg0[1,0]",
+          "%arg10[0]",
+          "poison"
+        ]
+      },
+      {
+        "align": 64,
+        "bytes": 128,
+        "index": 9,
+        "kind": "tma_descriptor",
+        "offset": 944,
+        "operand": "out_b",
+        "sources": [
+          "load %209",
+          "poison"
+        ]
+      },
+      {
+        "align": 4,
+        "bytes": 4,
+        "index": 10,
+        "kind": "rows_coord",
+        "offset": 1072,
+        "operand": null,
+        "sources": [
+          "%arg0[1,0]",
+          "poison"
+        ]
+      },
+      {
+        "align": 8,
+        "bytes": 16,
+        "index": 11,
+        "kind": "out_tensor",
+        "offset": 1080,
+        "operand": null,
+        "sources": [
+          "%arg0[1,0]",
+          "%arg11[0]",
+          "poison"
+        ]
+      },
+      {
+        "align": 8,
+        "bytes": 16,
+        "index": 12,
+        "kind": "rows_tensor",
+        "offset": 1096,
+        "operand": null,
+        "sources": [
+          "%arg0[1,0]",
+          "%arg5[0]",
+          "poison"
+        ]
+      },
+      {
+        "align": 8,
+        "bytes": 16,
+        "index": 13,
+        "kind": "rows_tensor",
+        "offset": 1112,
+        "operand": null,
+        "sources": [
+          "%arg0[1,0]",
+          "%arg6[0]",
+          "poison"
+        ]
+      },
+      {
+        "align": 8,
+        "bytes": 16,
+        "index": 14,
+        "kind": "rows_tensor",
+        "offset": 1128,
+        "operand": null,
+        "sources": [
+          "%arg0[1,0]",
+          "%arg7[0]",
+          "poison"
+        ]
+      },
+      {
+        "align": 8,
+        "bytes": 16,
+        "index": 15,
+        "kind": "rows_tensor",
+        "offset": 1144,
+        "operand": null,
+        "sources": [
+          "%arg0[1,0]",
+          "%arg8[0]",
+          "poison"
+        ]
+      },
+      {
+        "align": 8,
+        "bytes": 16,
+        "index": 16,
+        "kind": "rows_tensor",
+        "offset": 1160,
+        "operand": null,
+        "sources": [
+          "%arg0[1,0]",
+          "%arg9[0]",
+          "poison"
+        ]
+      },
+      {
+        "align": 1,
+        "bytes": 1,
+        "index": 17,
+        "kind": "mma_token",
+        "offset": 1176,
+        "operand": null,
+        "sources": [
+          "constant(false)",
+          "poison"
+        ]
+      },
+      {
+        "align": 1,
+        "bytes": 1,
+        "index": 18,
+        "kind": "mma_token",
+        "offset": 1177,
+        "operand": null,
+        "sources": [
+          "constant(false)",
+          "poison"
+        ]
+      },
+      {
+        "align": 1,
+        "bytes": 1,
+        "index": 19,
+        "kind": "mma_token",
+        "offset": 1178,
+        "operand": null,
+        "sources": [
+          "constant(false)",
+          "poison"
+        ]
+      }
+    ],
+    "ptx_directives": {
+      "reqntid": [
+        256,
+        1,
+        1
+      ]
+    },
+    "ptx_sha256": "5983c4e2ee7891f525705acf4e89a24254aa6d46b0358dfbaa42fad5104a238f",
+    "rows_multiple": 128,
+    "source_sha256": "3fb71cd37e96707f4d8fcb620633e0c0c1c52c15a99ca61a420e1cc4fbcf31c3",
+    "target_sm": 90,
+    "tma_descriptors": [
+      {
+        "box_cols": 64,
+        "box_rows": 128,
+        "flags": "0x46512",
+        "host_arg": "%arg0",
+        "model_cols": 384,
+        "model_rows": null,
+        "operand": "x",
+        "trials": 64
+      },
+      {
+        "box_cols": 64,
+        "box_rows": 64,
+        "flags": "0x46512",
+        "host_arg": "%arg1",
+        "model_cols": 384,
+        "model_rows": 256,
+        "operand": "a_p_weight",
+        "trials": 64
+      },
+      {
+        "box_cols": 64,
+        "box_rows": 64,
+        "flags": "0x46512",
+        "host_arg": "%arg2",
+        "model_cols": 384,
+        "model_rows": 256,
+        "operand": "a_g_weight",
+        "trials": 64
+      },
+      {
+        "box_cols": 64,
+        "box_rows": 64,
+        "flags": "0x46512",
+        "host_arg": "%arg3",
+        "model_cols": 384,
+        "model_rows": 256,
+        "operand": "b_p_weight",
+        "trials": 64
+      },
+      {
+        "box_cols": 64,
+        "box_rows": 64,
+        "flags": "0x46512",
+        "host_arg": "%arg4",
+        "model_cols": 384,
+        "model_rows": 256,
+        "operand": "b_g_weight",
+        "trials": 64
+      },
+      {
+        "box_cols": 64,
+        "box_rows": 64,
+        "flags": "0x46512",
+        "host_arg": "%arg10",
+        "model_cols": null,
+        "model_rows": 256,
+        "operand": "out_a",
+        "trials": 64
+      },
+      {
+        "box_cols": 64,
+        "box_rows": 64,
+        "flags": "0x46512",
+        "host_arg": "%arg11",
+        "model_cols": null,
+        "model_rows": 256,
+        "operand": "out_b",
+        "trials": 64
+      }
+    ]
+  },
+  "tools_sha256": "00b7777b8c73b80d0e1f6824c65ce7fc8f7375f8748391ef8898d901dc8214ae"
+}

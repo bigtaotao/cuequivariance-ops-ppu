@@ -1,0 +1,1386 @@
+{
+ "schema": "trimul-sm107-gate-cells/4",
+ "width": [
+  64,
+  64
+ ],
+ "generated_from": {
+  "evidence_policy_sha256": "424680f18d4ddc9c8ddce8bf2c2212929600e2850c1c0ea99696dd672003b81a",
+  "identity_keys_sha256": "08470dd8a3f3f37494a6dd84517ada966def8beb490a468300983a06adc84931",
+  "derived_cells": {
+   "verify": 6,
+   "signature": 36,
+   "stress": 18
+  }
+ },
+ "sm_count": 212,
+ "reference_source_sha256": null,
+ "cells": [
+  {
+   "B": 1,
+   "N": 68,
+   "C": 64,
+   "D": 64,
+   "direction": "incoming",
+   "bias": [
+    0,
+    0,
+    0
+   ],
+   "mask": "all",
+   "adversarial": "none",
+   "key": "64_64_0_0_0_128_0_0_0",
+   "store_mode": "direct",
+   "selected": {
+    "fold": "WEIGHT_FOLD",
+    "proj": "PROJ_STREAMED",
+    "con": "CON_1CTA_128",
+    "out": "OUT_STREAMED"
+   },
+   "sources": [
+    "generic-width cell"
+   ],
+   "domain": "generic",
+   "obligations": [
+    {
+     "obligation": "verify_hash"
+    }
+   ]
+  },
+  {
+   "B": 1,
+   "N": 68,
+   "C": 64,
+   "D": 64,
+   "direction": "incoming",
+   "bias": [
+    0,
+    0,
+    0
+   ],
+   "mask": "all",
+   "adversarial": "none",
+   "key": "64_64_0_0_0_128_0_0_0",
+   "store_mode": "direct",
+   "selected": {
+    "fold": "WEIGHT_FOLD",
+    "proj": "PROJ_STREAMED",
+    "con": "CON_1CTA_128",
+    "out": "OUT_STREAMED"
+   },
+   "sources": [
+    "derived: the representative cell of the first class compiling the signature at the stage"
+   ],
+   "domain": "derived",
+   "obligations": [
+    {
+     "obligation": "memcheck_bitwise",
+     "stage": "con",
+     "signature": "CON_1CTA_128 C64 D64 incoming DIRECT",
+     "representative": true
+    },
+    {
+     "obligation": "memcheck_bitwise",
+     "stage": "fold",
+     "signature": "WEIGHT_FOLD C64 D64 hb=0 hv=11",
+     "representative": true
+    },
+    {
+     "obligation": "memcheck_bitwise",
+     "stage": "out",
+     "signature": "OUT_STREAMED C64 D64 DIRECT hv_out=1",
+     "representative": true
+    },
+    {
+     "obligation": "memcheck_bitwise",
+     "stage": "proj",
+     "signature": "PROJ_STREAMED C64 D64 DIRECT hv_in=1",
+     "representative": true
+    },
+    {
+     "obligation": "racecheck",
+     "stage": "con",
+     "signature": "CON_1CTA_128 C64 D64 incoming DIRECT",
+     "representative": true
+    },
+    {
+     "obligation": "racecheck",
+     "stage": "fold",
+     "signature": "WEIGHT_FOLD C64 D64 hb=0 hv=11",
+     "representative": true
+    },
+    {
+     "obligation": "racecheck",
+     "stage": "out",
+     "signature": "OUT_STREAMED C64 D64 DIRECT hv_out=1",
+     "representative": true
+    },
+    {
+     "obligation": "racecheck",
+     "stage": "proj",
+     "signature": "PROJ_STREAMED C64 D64 DIRECT hv_in=1",
+     "representative": true
+    },
+    {
+     "obligation": "synccheck",
+     "stage": "con",
+     "signature": "CON_1CTA_128 C64 D64 incoming DIRECT",
+     "representative": true
+    },
+    {
+     "obligation": "synccheck",
+     "stage": "fold",
+     "signature": "WEIGHT_FOLD C64 D64 hb=0 hv=11",
+     "representative": true
+    },
+    {
+     "obligation": "synccheck",
+     "stage": "out",
+     "signature": "OUT_STREAMED C64 D64 DIRECT hv_out=1",
+     "representative": true
+    },
+    {
+     "obligation": "synccheck",
+     "stage": "proj",
+     "signature": "PROJ_STREAMED C64 D64 DIRECT hv_in=1",
+     "representative": true
+    }
+   ]
+  },
+  {
+   "B": 1,
+   "N": 383,
+   "C": 64,
+   "D": 64,
+   "direction": "incoming",
+   "bias": [
+    0,
+    0,
+    0
+   ],
+   "mask": "all",
+   "adversarial": "none",
+   "key": "64_64_0_0_0_128_0_0_0",
+   "store_mode": "direct",
+   "selected": {
+    "fold": "WEIGHT_FOLD",
+    "proj": "PROJ_STREAMED",
+    "con": "CON_1CTA_128",
+    "out": "OUT_STREAMED"
+   },
+   "sources": [
+    "derived: the class's largest enumerated workload (GPU-filling graph replays of the class itself)"
+   ],
+   "domain": "derived",
+   "obligations": [
+    {
+     "obligation": "stress"
+    }
+   ]
+  },
+  {
+   "B": 1,
+   "N": 68,
+   "C": 64,
+   "D": 64,
+   "direction": "incoming",
+   "bias": [
+    0,
+    1,
+    1
+   ],
+   "mask": "all",
+   "adversarial": "none",
+   "key": "64_64_0_0_0_128_0_1_1",
+   "store_mode": "direct",
+   "selected": {
+    "fold": "WEIGHT_FOLD",
+    "proj": "PROJ_STREAMED",
+    "con": "CON_1CTA_128",
+    "out": "OUT_STREAMED"
+   },
+   "sources": [
+    "generic-width cell"
+   ],
+   "domain": "generic",
+   "obligations": [
+    {
+     "obligation": "verify_hash"
+    }
+   ]
+  },
+  {
+   "B": 1,
+   "N": 383,
+   "C": 64,
+   "D": 64,
+   "direction": "incoming",
+   "bias": [
+    0,
+    1,
+    1
+   ],
+   "mask": "all",
+   "adversarial": "none",
+   "key": "64_64_0_0_0_128_0_1_1",
+   "store_mode": "direct",
+   "selected": {
+    "fold": "WEIGHT_FOLD",
+    "proj": "PROJ_STREAMED",
+    "con": "CON_1CTA_128",
+    "out": "OUT_STREAMED"
+   },
+   "sources": [
+    "derived: the class's largest enumerated workload (GPU-filling graph replays of the class itself)"
+   ],
+   "domain": "derived",
+   "obligations": [
+    {
+     "obligation": "stress"
+    }
+   ]
+  },
+  {
+   "B": 1,
+   "N": 64,
+   "C": 64,
+   "D": 64,
+   "direction": "incoming",
+   "bias": [
+    0,
+    0,
+    0
+   ],
+   "mask": "all",
+   "adversarial": "none",
+   "key": "64_64_0_0_0_128_1_0_0",
+   "store_mode": "tma_box",
+   "selected": {
+    "fold": "WEIGHT_FOLD",
+    "proj": "PROJ_STREAMED",
+    "con": "CON_1CTA_128",
+    "out": "OUT_STREAMED"
+   },
+   "sources": [
+    "generic-width cell"
+   ],
+   "domain": "generic",
+   "obligations": [
+    {
+     "obligation": "verify_hash"
+    }
+   ]
+  },
+  {
+   "B": 1,
+   "N": 64,
+   "C": 64,
+   "D": 64,
+   "direction": "incoming",
+   "bias": [
+    0,
+    0,
+    0
+   ],
+   "mask": "all",
+   "adversarial": "none",
+   "key": "64_64_0_0_0_128_1_0_0",
+   "store_mode": "tma_box",
+   "selected": {
+    "fold": "WEIGHT_FOLD",
+    "proj": "PROJ_STREAMED",
+    "con": "CON_1CTA_128",
+    "out": "OUT_STREAMED"
+   },
+   "sources": [
+    "derived: the representative cell of the first class compiling the signature at the stage"
+   ],
+   "domain": "derived",
+   "obligations": [
+    {
+     "obligation": "memcheck_bitwise",
+     "stage": "con",
+     "signature": "CON_1CTA_128 C64 D64 incoming TMA_BOX",
+     "representative": true
+    },
+    {
+     "obligation": "memcheck_bitwise",
+     "stage": "out",
+     "signature": "OUT_STREAMED C64 D64 TMA_BOX hv_out=1",
+     "representative": true
+    },
+    {
+     "obligation": "memcheck_bitwise",
+     "stage": "proj",
+     "signature": "PROJ_STREAMED C64 D64 TMA_BOX hv_in=1",
+     "representative": true
+    },
+    {
+     "obligation": "racecheck",
+     "stage": "con",
+     "signature": "CON_1CTA_128 C64 D64 incoming TMA_BOX",
+     "representative": true
+    },
+    {
+     "obligation": "racecheck",
+     "stage": "out",
+     "signature": "OUT_STREAMED C64 D64 TMA_BOX hv_out=1",
+     "representative": true
+    },
+    {
+     "obligation": "racecheck",
+     "stage": "proj",
+     "signature": "PROJ_STREAMED C64 D64 TMA_BOX hv_in=1",
+     "representative": true
+    },
+    {
+     "obligation": "synccheck",
+     "stage": "con",
+     "signature": "CON_1CTA_128 C64 D64 incoming TMA_BOX",
+     "representative": true
+    },
+    {
+     "obligation": "synccheck",
+     "stage": "out",
+     "signature": "OUT_STREAMED C64 D64 TMA_BOX hv_out=1",
+     "representative": true
+    },
+    {
+     "obligation": "synccheck",
+     "stage": "proj",
+     "signature": "PROJ_STREAMED C64 D64 TMA_BOX hv_in=1",
+     "representative": true
+    }
+   ]
+  },
+  {
+   "B": 1,
+   "N": 384,
+   "C": 64,
+   "D": 64,
+   "direction": "incoming",
+   "bias": [
+    0,
+    0,
+    0
+   ],
+   "mask": "all",
+   "adversarial": "none",
+   "key": "64_64_0_0_0_128_1_0_0",
+   "store_mode": "tma_box",
+   "selected": {
+    "fold": "WEIGHT_FOLD",
+    "proj": "PROJ_STREAMED",
+    "con": "CON_1CTA_128",
+    "out": "OUT_STREAMED"
+   },
+   "sources": [
+    "derived: the class's largest enumerated workload (GPU-filling graph replays of the class itself)"
+   ],
+   "domain": "derived",
+   "obligations": [
+    {
+     "obligation": "stress"
+    }
+   ]
+  },
+  {
+   "B": 1,
+   "N": 64,
+   "C": 64,
+   "D": 64,
+   "direction": "incoming",
+   "bias": [
+    0,
+    1,
+    1
+   ],
+   "mask": "all",
+   "adversarial": "none",
+   "key": "64_64_0_0_0_128_1_1_1",
+   "store_mode": "tma_box",
+   "selected": {
+    "fold": "WEIGHT_FOLD",
+    "proj": "PROJ_STREAMED",
+    "con": "CON_1CTA_128",
+    "out": "OUT_STREAMED"
+   },
+   "sources": [
+    "generic-width cell"
+   ],
+   "domain": "generic",
+   "obligations": [
+    {
+     "obligation": "verify_hash"
+    }
+   ]
+  },
+  {
+   "B": 1,
+   "N": 384,
+   "C": 64,
+   "D": 64,
+   "direction": "incoming",
+   "bias": [
+    0,
+    1,
+    1
+   ],
+   "mask": "all",
+   "adversarial": "none",
+   "key": "64_64_0_0_0_128_1_1_1",
+   "store_mode": "tma_box",
+   "selected": {
+    "fold": "WEIGHT_FOLD",
+    "proj": "PROJ_STREAMED",
+    "con": "CON_1CTA_128",
+    "out": "OUT_STREAMED"
+   },
+   "sources": [
+    "derived: the class's largest enumerated workload (GPU-filling graph replays of the class itself)"
+   ],
+   "domain": "derived",
+   "obligations": [
+    {
+     "obligation": "stress"
+    }
+   ]
+  },
+  {
+   "B": 1,
+   "N": 68,
+   "C": 64,
+   "D": 64,
+   "direction": "outgoing",
+   "bias": [
+    0,
+    0,
+    0
+   ],
+   "mask": "all",
+   "adversarial": "none",
+   "key": "64_64_0_1_0_128_0_0_0",
+   "store_mode": "direct",
+   "selected": {
+    "fold": "WEIGHT_FOLD",
+    "proj": "PROJ_STREAMED",
+    "con": "CON_1CTA_128",
+    "out": "OUT_STREAMED"
+   },
+   "sources": [
+    "generic-width cell"
+   ],
+   "domain": "generic",
+   "obligations": [
+    {
+     "obligation": "verify_hash"
+    }
+   ]
+  },
+  {
+   "B": 1,
+   "N": 68,
+   "C": 64,
+   "D": 64,
+   "direction": "outgoing",
+   "bias": [
+    0,
+    0,
+    0
+   ],
+   "mask": "all",
+   "adversarial": "none",
+   "key": "64_64_0_1_0_128_0_0_0",
+   "store_mode": "direct",
+   "selected": {
+    "fold": "WEIGHT_FOLD",
+    "proj": "PROJ_STREAMED",
+    "con": "CON_1CTA_128",
+    "out": "OUT_STREAMED"
+   },
+   "sources": [
+    "derived: the representative cell of the first class compiling the signature at the stage"
+   ],
+   "domain": "derived",
+   "obligations": [
+    {
+     "obligation": "memcheck_bitwise",
+     "stage": "con",
+     "signature": "CON_1CTA_128 C64 D64 outgoing DIRECT",
+     "representative": true
+    },
+    {
+     "obligation": "racecheck",
+     "stage": "con",
+     "signature": "CON_1CTA_128 C64 D64 outgoing DIRECT",
+     "representative": true
+    },
+    {
+     "obligation": "synccheck",
+     "stage": "con",
+     "signature": "CON_1CTA_128 C64 D64 outgoing DIRECT",
+     "representative": true
+    }
+   ]
+  },
+  {
+   "B": 1,
+   "N": 383,
+   "C": 64,
+   "D": 64,
+   "direction": "outgoing",
+   "bias": [
+    0,
+    0,
+    0
+   ],
+   "mask": "all",
+   "adversarial": "none",
+   "key": "64_64_0_1_0_128_0_0_0",
+   "store_mode": "direct",
+   "selected": {
+    "fold": "WEIGHT_FOLD",
+    "proj": "PROJ_STREAMED",
+    "con": "CON_1CTA_128",
+    "out": "OUT_STREAMED"
+   },
+   "sources": [
+    "derived: the class's largest enumerated workload (GPU-filling graph replays of the class itself)"
+   ],
+   "domain": "derived",
+   "obligations": [
+    {
+     "obligation": "stress"
+    }
+   ]
+  },
+  {
+   "B": 1,
+   "N": 68,
+   "C": 64,
+   "D": 64,
+   "direction": "outgoing",
+   "bias": [
+    0,
+    1,
+    1
+   ],
+   "mask": "all",
+   "adversarial": "none",
+   "key": "64_64_0_1_0_128_0_1_1",
+   "store_mode": "direct",
+   "selected": {
+    "fold": "WEIGHT_FOLD",
+    "proj": "PROJ_STREAMED",
+    "con": "CON_1CTA_128",
+    "out": "OUT_STREAMED"
+   },
+   "sources": [
+    "generic-width cell"
+   ],
+   "domain": "generic",
+   "obligations": [
+    {
+     "obligation": "verify_hash"
+    }
+   ]
+  },
+  {
+   "B": 1,
+   "N": 383,
+   "C": 64,
+   "D": 64,
+   "direction": "outgoing",
+   "bias": [
+    0,
+    1,
+    1
+   ],
+   "mask": "all",
+   "adversarial": "none",
+   "key": "64_64_0_1_0_128_0_1_1",
+   "store_mode": "direct",
+   "selected": {
+    "fold": "WEIGHT_FOLD",
+    "proj": "PROJ_STREAMED",
+    "con": "CON_1CTA_128",
+    "out": "OUT_STREAMED"
+   },
+   "sources": [
+    "derived: the class's largest enumerated workload (GPU-filling graph replays of the class itself)"
+   ],
+   "domain": "derived",
+   "obligations": [
+    {
+     "obligation": "stress"
+    }
+   ]
+  },
+  {
+   "B": 1,
+   "N": 32,
+   "C": 64,
+   "D": 64,
+   "direction": "outgoing",
+   "bias": [
+    0,
+    0,
+    0
+   ],
+   "mask": "all",
+   "adversarial": "none",
+   "key": "64_64_0_1_0_128_1_0_0",
+   "store_mode": "tma_box",
+   "selected": {
+    "fold": "WEIGHT_FOLD",
+    "proj": "PROJ_STREAMED",
+    "con": "CON_1CTA_PACKED4",
+    "out": "OUT_STREAMED"
+   },
+   "sources": [
+    "derived: the class's largest enumerated workload (GPU-filling graph replays of the class itself)",
+    "derived: the representative cell of the first class compiling the signature at the stage",
+    "derived: the smallest legal workload whose admission selects the class"
+   ],
+   "domain": "derived",
+   "obligations": [
+    {
+     "obligation": "memcheck_bitwise",
+     "stage": "con",
+     "signature": "CON_1CTA_PACKED4 C64 D64 outgoing TMA_BOX",
+     "representative": true
+    },
+    {
+     "obligation": "racecheck",
+     "stage": "con",
+     "signature": "CON_1CTA_PACKED4 C64 D64 outgoing TMA_BOX",
+     "representative": true
+    },
+    {
+     "obligation": "stress"
+    },
+    {
+     "obligation": "synccheck",
+     "stage": "con",
+     "signature": "CON_1CTA_PACKED4 C64 D64 outgoing TMA_BOX",
+     "representative": true
+    },
+    {
+     "obligation": "verify_hash"
+    }
+   ]
+  },
+  {
+   "B": 1,
+   "N": 40,
+   "C": 64,
+   "D": 64,
+   "direction": "outgoing",
+   "bias": [
+    0,
+    0,
+    0
+   ],
+   "mask": "all",
+   "adversarial": "none",
+   "key": "64_64_0_1_0_128_1_0_0",
+   "store_mode": "tma_box",
+   "selected": {
+    "fold": "WEIGHT_FOLD",
+    "proj": "PROJ_STREAMED",
+    "con": "CON_1CTA_128",
+    "out": "OUT_STREAMED"
+   },
+   "sources": [
+    "derived: the representative cell of the first class compiling the signature at the stage",
+    "derived: the smallest legal workload whose admission selects the class"
+   ],
+   "domain": "derived",
+   "obligations": [
+    {
+     "obligation": "memcheck_bitwise",
+     "stage": "con",
+     "signature": "CON_1CTA_128 C64 D64 outgoing TMA_BOX",
+     "representative": true
+    },
+    {
+     "obligation": "racecheck",
+     "stage": "con",
+     "signature": "CON_1CTA_128 C64 D64 outgoing TMA_BOX",
+     "representative": true
+    },
+    {
+     "obligation": "synccheck",
+     "stage": "con",
+     "signature": "CON_1CTA_128 C64 D64 outgoing TMA_BOX",
+     "representative": true
+    },
+    {
+     "obligation": "verify_hash"
+    }
+   ]
+  },
+  {
+   "B": 1,
+   "N": 64,
+   "C": 64,
+   "D": 64,
+   "direction": "outgoing",
+   "bias": [
+    0,
+    0,
+    0
+   ],
+   "mask": "all",
+   "adversarial": "none",
+   "key": "64_64_0_1_0_128_1_0_0",
+   "store_mode": "tma_box",
+   "selected": {
+    "fold": "WEIGHT_FOLD",
+    "proj": "PROJ_STREAMED",
+    "con": "CON_1CTA_PACKED2",
+    "out": "OUT_STREAMED"
+   },
+   "sources": [
+    "generic-width cell"
+   ],
+   "domain": "generic",
+   "obligations": [
+    {
+     "obligation": "verify_hash"
+    }
+   ]
+  },
+  {
+   "B": 1,
+   "N": 64,
+   "C": 64,
+   "D": 64,
+   "direction": "outgoing",
+   "bias": [
+    0,
+    0,
+    0
+   ],
+   "mask": "all",
+   "adversarial": "none",
+   "key": "64_64_0_1_0_128_1_0_0",
+   "store_mode": "tma_box",
+   "selected": {
+    "fold": "WEIGHT_FOLD",
+    "proj": "PROJ_STREAMED",
+    "con": "CON_1CTA_PACKED2",
+    "out": "OUT_STREAMED"
+   },
+   "sources": [
+    "derived: the class's largest enumerated workload (GPU-filling graph replays of the class itself)",
+    "derived: the representative cell of the first class compiling the signature at the stage"
+   ],
+   "domain": "derived",
+   "obligations": [
+    {
+     "obligation": "memcheck_bitwise",
+     "stage": "con",
+     "signature": "CON_1CTA_PACKED2 C64 D64 outgoing TMA_BOX",
+     "representative": true
+    },
+    {
+     "obligation": "racecheck",
+     "stage": "con",
+     "signature": "CON_1CTA_PACKED2 C64 D64 outgoing TMA_BOX",
+     "representative": true
+    },
+    {
+     "obligation": "stress"
+    },
+    {
+     "obligation": "synccheck",
+     "stage": "con",
+     "signature": "CON_1CTA_PACKED2 C64 D64 outgoing TMA_BOX",
+     "representative": true
+    }
+   ]
+  },
+  {
+   "B": 1,
+   "N": 384,
+   "C": 64,
+   "D": 64,
+   "direction": "outgoing",
+   "bias": [
+    0,
+    0,
+    0
+   ],
+   "mask": "all",
+   "adversarial": "none",
+   "key": "64_64_0_1_0_128_1_0_0",
+   "store_mode": "tma_box",
+   "selected": {
+    "fold": "WEIGHT_FOLD",
+    "proj": "PROJ_STREAMED",
+    "con": "CON_1CTA_128",
+    "out": "OUT_STREAMED"
+   },
+   "sources": [
+    "derived: the class's largest enumerated workload (GPU-filling graph replays of the class itself)"
+   ],
+   "domain": "derived",
+   "obligations": [
+    {
+     "obligation": "stress"
+    }
+   ]
+  },
+  {
+   "B": 1,
+   "N": 32,
+   "C": 64,
+   "D": 64,
+   "direction": "outgoing",
+   "bias": [
+    0,
+    1,
+    1
+   ],
+   "mask": "all",
+   "adversarial": "none",
+   "key": "64_64_0_1_0_128_1_1_1",
+   "store_mode": "tma_box",
+   "selected": {
+    "fold": "WEIGHT_FOLD",
+    "proj": "PROJ_STREAMED",
+    "con": "CON_1CTA_PACKED4",
+    "out": "OUT_STREAMED"
+   },
+   "sources": [
+    "derived: the class's largest enumerated workload (GPU-filling graph replays of the class itself)",
+    "derived: the smallest legal workload whose admission selects the class"
+   ],
+   "domain": "derived",
+   "obligations": [
+    {
+     "obligation": "stress"
+    },
+    {
+     "obligation": "verify_hash"
+    }
+   ]
+  },
+  {
+   "B": 1,
+   "N": 40,
+   "C": 64,
+   "D": 64,
+   "direction": "outgoing",
+   "bias": [
+    0,
+    1,
+    1
+   ],
+   "mask": "all",
+   "adversarial": "none",
+   "key": "64_64_0_1_0_128_1_1_1",
+   "store_mode": "tma_box",
+   "selected": {
+    "fold": "WEIGHT_FOLD",
+    "proj": "PROJ_STREAMED",
+    "con": "CON_1CTA_128",
+    "out": "OUT_STREAMED"
+   },
+   "sources": [
+    "derived: the smallest legal workload whose admission selects the class"
+   ],
+   "domain": "derived",
+   "obligations": [
+    {
+     "obligation": "verify_hash"
+    }
+   ]
+  },
+  {
+   "B": 1,
+   "N": 64,
+   "C": 64,
+   "D": 64,
+   "direction": "outgoing",
+   "bias": [
+    0,
+    1,
+    1
+   ],
+   "mask": "all",
+   "adversarial": "none",
+   "key": "64_64_0_1_0_128_1_1_1",
+   "store_mode": "tma_box",
+   "selected": {
+    "fold": "WEIGHT_FOLD",
+    "proj": "PROJ_STREAMED",
+    "con": "CON_1CTA_PACKED2",
+    "out": "OUT_STREAMED"
+   },
+   "sources": [
+    "generic-width cell"
+   ],
+   "domain": "generic",
+   "obligations": [
+    {
+     "obligation": "verify_hash"
+    }
+   ]
+  },
+  {
+   "B": 1,
+   "N": 64,
+   "C": 64,
+   "D": 64,
+   "direction": "outgoing",
+   "bias": [
+    0,
+    1,
+    1
+   ],
+   "mask": "all",
+   "adversarial": "none",
+   "key": "64_64_0_1_0_128_1_1_1",
+   "store_mode": "tma_box",
+   "selected": {
+    "fold": "WEIGHT_FOLD",
+    "proj": "PROJ_STREAMED",
+    "con": "CON_1CTA_PACKED2",
+    "out": "OUT_STREAMED"
+   },
+   "sources": [
+    "derived: the class's largest enumerated workload (GPU-filling graph replays of the class itself)"
+   ],
+   "domain": "derived",
+   "obligations": [
+    {
+     "obligation": "stress"
+    }
+   ]
+  },
+  {
+   "B": 1,
+   "N": 384,
+   "C": 64,
+   "D": 64,
+   "direction": "outgoing",
+   "bias": [
+    0,
+    1,
+    1
+   ],
+   "mask": "all",
+   "adversarial": "none",
+   "key": "64_64_0_1_0_128_1_1_1",
+   "store_mode": "tma_box",
+   "selected": {
+    "fold": "WEIGHT_FOLD",
+    "proj": "PROJ_STREAMED",
+    "con": "CON_1CTA_128",
+    "out": "OUT_STREAMED"
+   },
+   "sources": [
+    "derived: the class's largest enumerated workload (GPU-filling graph replays of the class itself)"
+   ],
+   "domain": "derived",
+   "obligations": [
+    {
+     "obligation": "stress"
+    }
+   ]
+  },
+  {
+   "B": 1,
+   "N": 68,
+   "C": 64,
+   "D": 64,
+   "direction": "incoming",
+   "bias": [
+    1,
+    1,
+    1
+   ],
+   "mask": "all",
+   "adversarial": "none",
+   "key": "64_64_1_0_0_128_0_1_1",
+   "store_mode": "direct",
+   "selected": {
+    "fold": "WEIGHT_FOLD",
+    "proj": "PROJ_STREAMED",
+    "con": "CON_1CTA_128",
+    "out": "OUT_STREAMED"
+   },
+   "sources": [
+    "generic-width cell"
+   ],
+   "domain": "generic",
+   "obligations": [
+    {
+     "obligation": "verify_hash"
+    }
+   ]
+  },
+  {
+   "B": 1,
+   "N": 68,
+   "C": 64,
+   "D": 64,
+   "direction": "incoming",
+   "bias": [
+    1,
+    1,
+    1
+   ],
+   "mask": "all",
+   "adversarial": "none",
+   "key": "64_64_1_0_0_128_0_1_1",
+   "store_mode": "direct",
+   "selected": {
+    "fold": "WEIGHT_FOLD",
+    "proj": "PROJ_STREAMED",
+    "con": "CON_1CTA_128",
+    "out": "OUT_STREAMED"
+   },
+   "sources": [
+    "derived: the representative cell of the first class compiling the signature at the stage"
+   ],
+   "domain": "derived",
+   "obligations": [
+    {
+     "obligation": "memcheck_bitwise",
+     "stage": "fold",
+     "signature": "WEIGHT_FOLD C64 D64 hb=1 hv=11",
+     "representative": true
+    },
+    {
+     "obligation": "racecheck",
+     "stage": "fold",
+     "signature": "WEIGHT_FOLD C64 D64 hb=1 hv=11",
+     "representative": true
+    },
+    {
+     "obligation": "synccheck",
+     "stage": "fold",
+     "signature": "WEIGHT_FOLD C64 D64 hb=1 hv=11",
+     "representative": true
+    }
+   ]
+  },
+  {
+   "B": 1,
+   "N": 383,
+   "C": 64,
+   "D": 64,
+   "direction": "incoming",
+   "bias": [
+    1,
+    1,
+    1
+   ],
+   "mask": "all",
+   "adversarial": "none",
+   "key": "64_64_1_0_0_128_0_1_1",
+   "store_mode": "direct",
+   "selected": {
+    "fold": "WEIGHT_FOLD",
+    "proj": "PROJ_STREAMED",
+    "con": "CON_1CTA_128",
+    "out": "OUT_STREAMED"
+   },
+   "sources": [
+    "derived: the class's largest enumerated workload (GPU-filling graph replays of the class itself)"
+   ],
+   "domain": "derived",
+   "obligations": [
+    {
+     "obligation": "stress"
+    }
+   ]
+  },
+  {
+   "B": 1,
+   "N": 64,
+   "C": 64,
+   "D": 64,
+   "direction": "incoming",
+   "bias": [
+    1,
+    1,
+    1
+   ],
+   "mask": "all",
+   "adversarial": "none",
+   "key": "64_64_1_0_0_128_1_1_1",
+   "store_mode": "tma_box",
+   "selected": {
+    "fold": "WEIGHT_FOLD",
+    "proj": "PROJ_STREAMED",
+    "con": "CON_1CTA_128",
+    "out": "OUT_STREAMED"
+   },
+   "sources": [
+    "generic-width cell"
+   ],
+   "domain": "generic",
+   "obligations": [
+    {
+     "obligation": "verify_hash"
+    }
+   ]
+  },
+  {
+   "B": 1,
+   "N": 384,
+   "C": 64,
+   "D": 64,
+   "direction": "incoming",
+   "bias": [
+    1,
+    1,
+    1
+   ],
+   "mask": "all",
+   "adversarial": "none",
+   "key": "64_64_1_0_0_128_1_1_1",
+   "store_mode": "tma_box",
+   "selected": {
+    "fold": "WEIGHT_FOLD",
+    "proj": "PROJ_STREAMED",
+    "con": "CON_1CTA_128",
+    "out": "OUT_STREAMED"
+   },
+   "sources": [
+    "derived: the class's largest enumerated workload (GPU-filling graph replays of the class itself)"
+   ],
+   "domain": "derived",
+   "obligations": [
+    {
+     "obligation": "stress"
+    }
+   ]
+  },
+  {
+   "B": 1,
+   "N": 68,
+   "C": 64,
+   "D": 64,
+   "direction": "outgoing",
+   "bias": [
+    1,
+    1,
+    1
+   ],
+   "mask": "all",
+   "adversarial": "none",
+   "key": "64_64_1_1_0_128_0_1_1",
+   "store_mode": "direct",
+   "selected": {
+    "fold": "WEIGHT_FOLD",
+    "proj": "PROJ_STREAMED",
+    "con": "CON_1CTA_128",
+    "out": "OUT_STREAMED"
+   },
+   "sources": [
+    "generic-width cell"
+   ],
+   "domain": "generic",
+   "obligations": [
+    {
+     "obligation": "verify_hash"
+    }
+   ]
+  },
+  {
+   "B": 1,
+   "N": 383,
+   "C": 64,
+   "D": 64,
+   "direction": "outgoing",
+   "bias": [
+    1,
+    1,
+    1
+   ],
+   "mask": "all",
+   "adversarial": "none",
+   "key": "64_64_1_1_0_128_0_1_1",
+   "store_mode": "direct",
+   "selected": {
+    "fold": "WEIGHT_FOLD",
+    "proj": "PROJ_STREAMED",
+    "con": "CON_1CTA_128",
+    "out": "OUT_STREAMED"
+   },
+   "sources": [
+    "derived: the class's largest enumerated workload (GPU-filling graph replays of the class itself)"
+   ],
+   "domain": "derived",
+   "obligations": [
+    {
+     "obligation": "stress"
+    }
+   ]
+  },
+  {
+   "B": 1,
+   "N": 32,
+   "C": 64,
+   "D": 64,
+   "direction": "outgoing",
+   "bias": [
+    1,
+    1,
+    1
+   ],
+   "mask": "all",
+   "adversarial": "none",
+   "key": "64_64_1_1_0_128_1_1_1",
+   "store_mode": "tma_box",
+   "selected": {
+    "fold": "WEIGHT_FOLD",
+    "proj": "PROJ_STREAMED",
+    "con": "CON_1CTA_PACKED4",
+    "out": "OUT_STREAMED"
+   },
+   "sources": [
+    "derived: the class's largest enumerated workload (GPU-filling graph replays of the class itself)",
+    "derived: the smallest legal workload whose admission selects the class"
+   ],
+   "domain": "derived",
+   "obligations": [
+    {
+     "obligation": "stress"
+    },
+    {
+     "obligation": "verify_hash"
+    }
+   ]
+  },
+  {
+   "B": 1,
+   "N": 40,
+   "C": 64,
+   "D": 64,
+   "direction": "outgoing",
+   "bias": [
+    1,
+    1,
+    1
+   ],
+   "mask": "all",
+   "adversarial": "none",
+   "key": "64_64_1_1_0_128_1_1_1",
+   "store_mode": "tma_box",
+   "selected": {
+    "fold": "WEIGHT_FOLD",
+    "proj": "PROJ_STREAMED",
+    "con": "CON_1CTA_128",
+    "out": "OUT_STREAMED"
+   },
+   "sources": [
+    "derived: the smallest legal workload whose admission selects the class"
+   ],
+   "domain": "derived",
+   "obligations": [
+    {
+     "obligation": "verify_hash"
+    }
+   ]
+  },
+  {
+   "B": 1,
+   "N": 64,
+   "C": 64,
+   "D": 64,
+   "direction": "outgoing",
+   "bias": [
+    1,
+    1,
+    1
+   ],
+   "mask": "all",
+   "adversarial": "none",
+   "key": "64_64_1_1_0_128_1_1_1",
+   "store_mode": "tma_box",
+   "selected": {
+    "fold": "WEIGHT_FOLD",
+    "proj": "PROJ_STREAMED",
+    "con": "CON_1CTA_PACKED2",
+    "out": "OUT_STREAMED"
+   },
+   "sources": [
+    "generic-width cell"
+   ],
+   "domain": "generic",
+   "obligations": [
+    {
+     "obligation": "verify_hash"
+    }
+   ]
+  },
+  {
+   "B": 1,
+   "N": 64,
+   "C": 64,
+   "D": 64,
+   "direction": "outgoing",
+   "bias": [
+    1,
+    1,
+    1
+   ],
+   "mask": "all",
+   "adversarial": "none",
+   "key": "64_64_1_1_0_128_1_1_1",
+   "store_mode": "tma_box",
+   "selected": {
+    "fold": "WEIGHT_FOLD",
+    "proj": "PROJ_STREAMED",
+    "con": "CON_1CTA_PACKED2",
+    "out": "OUT_STREAMED"
+   },
+   "sources": [
+    "derived: the class's largest enumerated workload (GPU-filling graph replays of the class itself)"
+   ],
+   "domain": "derived",
+   "obligations": [
+    {
+     "obligation": "stress"
+    }
+   ]
+  },
+  {
+   "B": 1,
+   "N": 384,
+   "C": 64,
+   "D": 64,
+   "direction": "outgoing",
+   "bias": [
+    1,
+    1,
+    1
+   ],
+   "mask": "all",
+   "adversarial": "none",
+   "key": "64_64_1_1_0_128_1_1_1",
+   "store_mode": "tma_box",
+   "selected": {
+    "fold": "WEIGHT_FOLD",
+    "proj": "PROJ_STREAMED",
+    "con": "CON_1CTA_128",
+    "out": "OUT_STREAMED"
+   },
+   "sources": [
+    "derived: the class's largest enumerated workload (GPU-filling graph replays of the class itself)"
+   ],
+   "domain": "derived",
+   "obligations": [
+    {
+     "obligation": "stress"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1126 @@
+{
+ "blob_bytes": 771320,
+ "blob_sha256": "3fa36ed07eb212a311ed044e6fe6cbf54d7b59b5e26935f7ded2314566d88fb3",
+ "certificate": {
+  "sm_count": 212
+ },
+ "codec": "FATBIN",
+ "compress_mode": "size",
+ "library_source_sha": "5569de3126e6bf27918c0e91dc243f7d2e0327280c8707150a0f11d5231330a1",
+ "raw_bytes": 4632504,
+ "recipes": {
+  "lineinfo": {
+   "e_flags": 151022338,
+   "merc.finalizer_options": "2e235d74685642f04079774b1e0115bb3544ee884029fc9dee5bf4941c42eea0",
+   "tkinfo": "7f9190c25a7c91d37ffd8215fa95f45d554d2dbfe1a081ce515014edba7cb162"
+  },
+  "shipped": {
+   "e_flags": 100690690,
+   "merc.finalizer_options": "8f6e1738f2c91457c45bd17da2b8a521f5beb8c5de308e0abba74e45580bf7ea",
+   "tkinfo": "944cacdb92ebe06792727fabdfb82d43ce3840cfa7940f952b2eeeaca70930a5"
+  }
+ },
+ "runtime_sha": "883eb9fa8e6a54f9b9454baf1ef5a7d7804d959fd092b7c4945f238b936feb9a",
+ "schema": "trimul-sm107-launch-plan/3",
+ "toolchain": {
+  "compiler": {
+   "compiler_fingerprint": "b1028f94367830c6857f97987432eff0526b57a9b6f717553fb7a69da274ad89",
+   "compiler_flavor": "cu13",
+   "compiler_module": "_cutlass_ir.cu13.cpython-312-x86_64-linux-gnu.so",
+   "compiler_sha256": "f325e99ecfd4e49411d694bf7b08f3d9aa4f3e8fa1f0da9d3b456038fa4c0d32",
+   "distribution_record_sha256": "73113cc8cdcfa1aa7730f8fe890586cc2db2b4586cf343d8fb697dbc1a69bcad",
+   "dsl": "4.8.0",
+   "runtime_libraries": [
+    {
+     "path": "nvidia_cutlass_dsl/cu13/lib/libcute_dsl_runtime.so",
+     "sha256": "e1fd67130827e49253c43c0a9997712eff78c82f1a066d80d583c439424fefd5"
+    }
+   ]
+  },
+  "compiler_backend": "default",
+  "compiler_shipped": {
+   "compiler_fingerprint": "b1028f94367830c6857f97987432eff0526b57a9b6f717553fb7a69da274ad89",
+   "compiler_flavor": "cu13",
+   "compiler_module": "_cutlass_ir.cu13.cpython-312-x86_64-linux-gnu.so",
+   "compiler_sha256": "f325e99ecfd4e49411d694bf7b08f3d9aa4f3e8fa1f0da9d3b456038fa4c0d32",
+   "distribution_record_sha256": "73113cc8cdcfa1aa7730f8fe890586cc2db2b4586cf343d8fb697dbc1a69bcad",
+   "dsl": "4.8.0",
+   "runtime_libraries": [
+    {
+     "path": "nvidia_cutlass_dsl/cu13/lib/libcute_dsl_runtime.so",
+     "sha256": "e1fd67130827e49253c43c0a9997712eff78c82f1a066d80d583c439424fefd5"
+    }
+   ]
+  },
+  "descriptor_word1_or": "0x2",
+  "dsl": "4.8.0",
+  "gpu_arch": "sm_107a",
+  "option_vector": {
+   "CollectCompilerDiagnostics": false,
+   "DeviceTarget": false,
+   "DisableCuteExtCompile": false,
+   "DumpDir": "",
+   "EnableAssertions": false,
+   "EnablePYIR": false,
+   "EnableTVMFFI": false,
+   "ExtraCompilerOpts": "",
+   "FlattenLocsOutputJsonPath": "",
+   "FrontendNext": false,
+   "GPUArch": "sm_107a",
+   "GenerateLineInfo": true,
+   "HostTarget": "",
+   "KeepCUBIN": true,
+   "KeepPTX": true,
+   "KeepSASS": false,
+   "LinkLibraries": "",
+   "NvdisasmOptions": "-g -c",
+   "OptLevel": 3,
+   "PtxasOptions": "",
+   "RDC": false,
+   "RemarkFilter": "",
+   "RemarkOutput": "",
+   "WarningsFilter": "",
+   "debug_selectors": [],
+   "ptxas_diagnostics": false
+  },
+  "options": "--gpu-arch sm_107a --generate-line-info",
+  "tensor_map_encoder": "DRIVER_API",
+  "word_template_forms": []
+ },
+ "tools": {
+  "cuobjdump": {
+   "name": "cuobjdump",
+   "version": "Cuda compilation tools, release 13.4, V13.4.49"
+  },
+  "fatbinary": {
+   "name": "fatbinary",
+   "version": "Cuda compilation tools, release 13.4, V13.4.59"
+  }
+ },
+ "unit_budget_bytes": 16777216,
+ "units": [
+  {
+   "bytes": 13232,
+   "chunk_sha256": "a453deb4c914d85aa2bcf07e38082969826ee0b020a1f16cb12c5dfa5df4e16d",
+   "crc32c": 3666491220,
+   "id": "0205da6c054da488d85998eb6053f17c7fac17aa3574d07546b4776bf786f25d",
+   "index": 0,
+   "offset": 0,
+   "raw_bytes": 114840,
+   "raw_sha256": "92729c83ba3ad9546727b2681e4092ee9296ddfb9af8d91823f32d5f2b91e87f",
+   "stage": "con",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagescontractionContract_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25625616_TVLayoutA2_0",
+     "f979d6e1417854c83904b3c1aec8b9440664d825e9f33ce50ac6aefb793cce3a"
+    ],
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagescontractionContract_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25625616_TVLayoutA2_1",
+     "f95a23d6aea9c2ed01a7d2714edd58b998ea80b2b7ed0081e961f7ba2fd815e5"
+    ],
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagescontractionContract_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25625616_TVLayoutA2_2",
+     "a8933c2e4b2edb8bbf27d4a70933d3c117df78eeaef0f740d17e69ad93448627"
+    ]
+   ]
+  },
+  {
+   "bytes": 3104,
+   "chunk_sha256": "db7ae2b991f229e2b881fc9cd6f4c7a094a99ed54588b5a609692f0d9bd5ab77",
+   "crc32c": 3028560772,
+   "id": "089355d43685af55cee51c1156eea607d52c222d05f4abd84495597565b88418",
+   "index": 1,
+   "offset": 13248,
+   "raw_bytes": 15248,
+   "raw_sha256": "f23c05fa742f89fa37db26d6e879a78a27ce7081a19ee71bca1d39e2c105e743",
+   "stage": "fold",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesweight_foldWFold_object_at__tensorptrbf16gmemalign16o512256i64div81_tensorptrbf16gmemalign16o512256i64div81_tensorptrbf16gm_0",
+     "3d58ec9240e46089b66c2071e2c1a2466afd8b4eae14570a9c1a11a2fb5d3059"
+    ]
+   ]
+  },
+  {
+   "bytes": 13800,
+   "chunk_sha256": "51fc030eee3255af9ff8095de7994ac12332fda96154f910ad4907ba965d9700",
+   "crc32c": 3010398842,
+   "id": "0ad83261cbc71b661d095198ee964dc128a26a4452b185e822bb42c425dfdf80",
+   "index": 2,
+   "offset": 16384,
+   "raw_bytes": 76344,
+   "raw_sha256": "3d4547e555917d54b0a86e2494b31658e8d70c66cb2f3a5ed66e528ea27c50ab",
+   "stage": "out",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesoutput_gemmOutGemmAR_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25612816_TVLayoutA_0",
+     "e139e51f0074b0249f14ada75ae41d124883d562b88ee56060be6b5a6b1004b5"
+    ]
+   ]
+  },
+  {
+   "bytes": 4624,
+   "chunk_sha256": "1cfd662842e12dd13ad97d2bc3f9038f2b18f7b0ee83221b5deecdd53021b213",
+   "crc32c": 2996975032,
+   "id": "18277b846f586756ee476c0cd78d7a786b71d36353a416e9a620dae4ed5d3c19",
+   "index": 3,
+   "offset": 30208,
+   "raw_bytes": 20352,
+   "raw_sha256": "5bd707a9c42b982d4743118795577f8094dcadc9c517e743a95b2baf8a87779c",
+   "stage": "fold",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesweight_foldWFold_object_at__tensorptrbf16gmemalign16o1024512i64div81_tensorptrbf16gmemalign16o1024512i64div81_tensorptrbf16_0",
+     "ffcf0cbc57880e63d1527775d8078c4e0e4d18b00ede451c358aaf7f8388bde4"
+    ]
+   ]
+  },
+  {
+   "bytes": 16696,
+   "chunk_sha256": "4dbfcb36078ed51dd037513fe6d162be02d5922ea212f6da7b1f790176002c9e",
+   "crc32c": 1968093364,
+   "id": "1b0d4e96d45295d509b69ee1317da1e50909da7d47e18236c6a19198562cdcc7",
+   "index": 4,
+   "offset": 34880,
+   "raw_bytes": 93768,
+   "raw_sha256": "0ec1541c2b62ded652bed18ed3dd788b331232f73b43b7015c98ad39d48ed44c",
+   "stage": "proj",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesprojectionProjGemmAR_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25612816_TVLayoutA_0",
+     "2163ed49929a5996eb1570c4dd4e347e610ff16837ad9ec1023f3ccd13fff8ac"
+    ]
+   ]
+  },
+  {
+   "bytes": 12768,
+   "chunk_sha256": "47a9be3dd8450a19e157a04ca869d3289f9599a6dbed61725a731acd158b4e6d",
+   "crc32c": 686774076,
+   "id": "1c606e7a6c52c75c6f9dbc6cd240ad48e14f3070309b3935650547fec2de4fb4",
+   "index": 5,
+   "offset": 51584,
+   "raw_bytes": 74152,
+   "raw_sha256": "d09ab03cde38ee2ea4fa19cdad1dc7a0789c8211e8be6346c192f65e72f8670e",
+   "stage": "out",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesoutput_gemmOutGemmAR_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25612816_TVLayoutA_0",
+     "ad7fcb82e6bbcc5364ed719e132dc5e65d0b1cc015e15e99e75a54bc5da32256"
+    ]
+   ]
+  },
+  {
+   "bytes": 3536,
+   "chunk_sha256": "6d959ee19fba049098f9fb5ee1ef0b45bd5de55112d3d9c112d183a8bcf67490",
+   "crc32c": 384768847,
+   "id": "1e15f6876a7bc01bf7bea9e88b10c7a06baed157075aeb9a86e0b074bee8495e",
+   "index": 6,
+   "offset": 64384,
+   "raw_bytes": 16296,
+   "raw_sha256": "96b18742786b43ce9e3df94abfe6fc6d7a021690278274642db2f29387674760",
+   "stage": "fold",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesweight_foldWFold_object_at__tensorptrbf16gmemalign16o512256i64div81_tensorptrbf16gmemalign16o512256i64div81_tensorptrbf16gm_0",
+     "1e5278de6a2759f63ac7734d8c1d246efcf63e24c00acdf7050a435d5d6d3e12"
+    ]
+   ]
+  },
+  {
+   "bytes": 23504,
+   "chunk_sha256": "48cf63845c9def2ffeb1e451b6af0f96e51771f521a9a5aeb6a07630d0baca26",
+   "crc32c": 721579052,
+   "id": "207bf8d28168270438ba4c1e108a74dff4917fe235e10ac8862b4ddd3d918d6e",
+   "index": 7,
+   "offset": 67968,
+   "raw_bytes": 118896,
+   "raw_sha256": "dd6e8a8925df6754db1728be11b21c44160e82e19aa01def148eae0f535e1501",
+   "stage": "out",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesoutput_gemmOutGemmStreamed_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25612816_TVL_0",
+     "f3038bae224d6b42e7500102f3d27248706148fa97fbf9c2fd433e723e1829ca"
+    ],
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesoutput_rpOutGemmRP_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25612816_TVLayoutA21_1",
+     "515c477ccb69178fedbe9fc28a001ac94bf6933cd8399731573837bbc441a82c"
+    ]
+   ]
+  },
+  {
+   "bytes": 15016,
+   "chunk_sha256": "faefb61bb403911152167c79752cbb0c279c48d6d40773e164f242861f4ac453",
+   "crc32c": 2835676182,
+   "id": "2fd80ac7e70b0194119fb2321e75e5508edb597daab2364b74ceacdb89349e40",
+   "index": 8,
+   "offset": 91520,
+   "raw_bytes": 194232,
+   "raw_sha256": "eef4a3b4d65e6924b87d96fbbb5ebda61dd017d59bb867918d0dd203bb78222f",
+   "stage": "con",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagescontractionContract_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25625616_TVLayoutA2_0",
+     "e08c417f985ac875655dcf310055426db6ad720140a047cd50832f109b2ba566"
+    ],
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagescontractionContract_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25625616_TVLayoutA2_1",
+     "6d34c5a9c0955440a7e187c6273acaf3b06be8ff4215dd1fe4a152f30ea03050"
+    ]
+   ]
+  },
+  {
+   "bytes": 26208,
+   "chunk_sha256": "8d4146652ff93d613b84721d457a142e6325e8ea9f8fdb5c1e127b1431ae274c",
+   "crc32c": 247726186,
+   "id": "3883774e83693b25545a1fdd096bcceb65082fdfdbcee3ae36d86cc06e052d9f",
+   "index": 9,
+   "offset": 106560,
+   "raw_bytes": 176584,
+   "raw_sha256": "07bf279132db621c8ddeac08caae7875594df99c4efdad02c671a85bebc8c394",
+   "stage": "proj",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesprojectionProjGemmAR_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25612816_TVLayoutA_0",
+     "5f207cee4ad21cf9b0344be0e1b654baed0fc5ca734eecaf22ff935fdd080743"
+    ],
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesprojection_gProjGemmARG_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25612816_TVLayo_1",
+     "5714c53e1ffc70071d7e3b28da60b62cb0cc2bf1fefde1fd80d9bb59e94b46dc"
+    ]
+   ]
+  },
+  {
+   "bytes": 9488,
+   "chunk_sha256": "da887bc5f9407390d46d7cf87d65a70bb17994dbcdef83609f453ece56a8e69e",
+   "crc32c": 1558647560,
+   "id": "3ea4c360d475b2f1e5d0b987ca51e4bb223c73ee7300436c2770221c98e5e008",
+   "index": 10,
+   "offset": 132800,
+   "raw_bytes": 67152,
+   "raw_sha256": "09c593430502c68a659084628fd713e5a27ae19d84e34aa8c1c1e71966c6ceab",
+   "stage": "con",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagescontractionContract_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25619216_TVLayoutA2_0",
+     "0a43b161d4acf1f51e4d786b9837430449c872a6021ccd3350a491ea7c53ce68"
+    ]
+   ]
+  },
+  {
+   "bytes": 19392,
+   "chunk_sha256": "8b2c4e36d518208a501314d71ca72bd2ae9c4a4dbde8dd89c0d326fd36031cc8",
+   "crc32c": 3194147614,
+   "id": "424e0de8e763c6b6f7c81d506174fb3a4843414ed3457f02775e028c8b13569c",
+   "index": 11,
+   "offset": 142336,
+   "raw_bytes": 101672,
+   "raw_sha256": "62376e0087920953cdd7ee5c7139644d17dba10a61f24499a46f8920f10cd3ed",
+   "stage": "proj",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesprojectionProjGemmAR_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25612816_TVLayoutA_0",
+     "2564687ba5b933a7fd873262dc92668669958be1c751c37f58a8dc252575fd95"
+    ]
+   ]
+  },
+  {
+   "bytes": 12432,
+   "chunk_sha256": "0fca9883d08a9fb59751d46856a126debdca45c48f24137f2b5615620ee94a73",
+   "crc32c": 1113994401,
+   "id": "424f58f68b85aa96b2d581f8af499d0f31d286ece9c4b018d19eb376eebe829d",
+   "index": 12,
+   "offset": 161728,
+   "raw_bytes": 54352,
+   "raw_sha256": "bba15b59b146142852c56fcbff495fc0ad0a107846e94626947f982afe236987",
+   "stage": "out",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesoutput_gemmOutGemmStreamed_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25612816_TVL_0",
+     "f3038bae224d6b42e7500102f3d27248706148fa97fbf9c2fd433e723e1829ca"
+    ]
+   ]
+  },
+  {
+   "bytes": 15784,
+   "chunk_sha256": "55a92655942023e63bb2116ba811d70a5da1e653547ed519fbd41d90aedfcb37",
+   "crc32c": 3563405822,
+   "id": "487b6b4f20f355a0a88d28fb9ac7e429cd5192c82667c13d2024e0f729505322",
+   "index": 13,
+   "offset": 174208,
+   "raw_bytes": 71104,
+   "raw_sha256": "bdd3d78f74ad2f9110ff21c5c17ee6f6e7d4e9fe663ec389e05301219920d2c9",
+   "stage": "proj",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesprojection_wsProjGemmWS_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25612816_TVLayo_0",
+     "90e0b2e5235e7794c8c4e052a5d3b681571dc6e5afa8d55b64338e8a70ebcc09"
+    ]
+   ]
+  },
+  {
+   "bytes": 15544,
+   "chunk_sha256": "dcdd88aa21e49c7d86f5f6327ce898bbd4cc6239c6dab7b3f229d35db7573cfb",
+   "crc32c": 704022130,
+   "id": "501a93399d9a012eeae6f1861108cfdc582fbb93004aad11ef9dc933eef510ee",
+   "index": 14,
+   "offset": 190016,
+   "raw_bytes": 69680,
+   "raw_sha256": "563f4b5f450c7cc74c3be797ae6d8c35f29b8b736246f15c8b8e2a54f49664a8",
+   "stage": "proj",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesprojectionProjGemmAR_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25612816_TVLayoutA_0",
+     "5440f8eef41a3c85dd8d75d2e48c8436e6da1c8b4d7d16aa5e661053bfdbe48b"
+    ]
+   ]
+  },
+  {
+   "bytes": 15272,
+   "chunk_sha256": "0a5d5c7ce1449541627cbf44640c9be1454ca3500008265eb02c72ead978fc65",
+   "crc32c": 993315137,
+   "id": "58037555b862a08fb4f97314a0d261deb77f0c6d102bea58763e8041b2897282",
+   "index": 15,
+   "offset": 205568,
+   "raw_bytes": 71880,
+   "raw_sha256": "8a92ed91359c9107538bd3f48f684da8657254d238fdad4638468eab7e967098",
+   "stage": "proj",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesprojectionProjGemmAR_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25612816_TVLayoutA_0",
+     "5f207cee4ad21cf9b0344be0e1b654baed0fc5ca734eecaf22ff935fdd080743"
+    ]
+   ]
+  },
+  {
+   "bytes": 19928,
+   "chunk_sha256": "d4e2e17c951640b0c07f6b2d3843d698cb867df8d7ceefa088be0af664aef905",
+   "crc32c": 4089500691,
+   "id": "6b47a42b2957068e50932606993acd1a5ace7711c33969996fc9fe94f32b40ac",
+   "index": 16,
+   "offset": 220864,
+   "raw_bytes": 101944,
+   "raw_sha256": "563e6d979dae7bbf003b5bc83a184e381100412403b6dbb8f634c713f4433c82",
+   "stage": "proj",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesprojectionProjGemmAR_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25612816_TVLayoutA_0",
+     "23d7b3526a91b1acef9c123e81efc4fd9a6ed49afc3de35f7393457bee987374"
+    ]
+   ]
+  },
+  {
+   "bytes": 23232,
+   "chunk_sha256": "87539f307d98af5be8eb9a9ec21c6627d47885d5a1e7d5b35ddfd3949ad7886e",
+   "crc32c": 1658158057,
+   "id": "6fee09ab8216f9d20d20ca6d167078b72283e6d0ef55953dbba529949964c661",
+   "index": 17,
+   "offset": 240832,
+   "raw_bytes": 118824,
+   "raw_sha256": "b8d7ea1e06b58591f0f90cc84385b3ba735d8c879749e88722df4b38eb608d2e",
+   "stage": "out",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesoutput_gemmOutGemmStreamed_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25612816_TVL_0",
+     "f3038bae224d6b42e7500102f3d27248706148fa97fbf9c2fd433e723e1829ca"
+    ],
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesoutput_rpOutGemmRP_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25612816_TVLayoutA21_1",
+     "ac1492f1d8deb0b3e0bc8d481bf2f786b2abeddacd139d24a7525c5c055f7a19"
+    ]
+   ]
+  },
+  {
+   "bytes": 3600,
+   "chunk_sha256": "65106aa23d2fa719ef6bdb9e1bfe2930107317bfc76073bfede62502ca5a1658",
+   "crc32c": 911653284,
+   "id": "7229ad83861acaf1027cb7f9254f74b5b38474bdf6e39004d63d0dd4117642f5",
+   "index": 18,
+   "offset": 264064,
+   "raw_bytes": 19432,
+   "raw_sha256": "7ab5cb1273e0e9bec8b0a27ee81c0a8ed11e1bba0470672699748d55f23660b6",
+   "stage": "fold",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesweight_foldWFold_object_at__tensorptrbf16gmemalign16o256128i64div81_tensorptrbf16gmemalign16o256128i64div81_tensorptrbf16gm_0",
+     "507a21c130f8a698c74802c56cf2409ac78d2bfc08869b50c8e2d85fe6d2c8dc"
+    ]
+   ]
+  },
+  {
+   "bytes": 20304,
+   "chunk_sha256": "db4cc235a8b20e9b9bcdf0ad1c37091cb6dfe27635b114330306cfcd6fea74b9",
+   "crc32c": 386340976,
+   "id": "7289022dfca1268ab9216c3ec80b5d190cb163d27f1bf340b045cc0ea2ff19b5",
+   "index": 19,
+   "offset": 267712,
+   "raw_bytes": 104792,
+   "raw_sha256": "adbe4062da05318af36d1b71e27d470a2fce4ace38af66e49fa792aea49cf04f",
+   "stage": "out",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesoutput_gemmOutGemmAR_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25612816_TVLayoutA_0",
+     "8a27732bf2a13826151ac4197e4a58abd6c63ea27c10d15d880d3e18f1bf60e3"
+    ],
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesoutput_gemmOutGemmStreamed_object_at__TiledMMA_ThrLayoutVMNK11110000_PermutationMNK____MMAAtom_ThrID10_ShapeMNK12812816_TVL_1",
+     "ba2f87bd171b5cd7d102330d2942b3dc6c75733d0af260aa1d8fc0819c2355d2"
+    ]
+   ]
+  },
+  {
+   "bytes": 3520,
+   "chunk_sha256": "9af6b3d978f7d0f2fe825adbddbc90c745928d7075ca6efca791f72ec0f38ffd",
+   "crc32c": 2075283690,
+   "id": "743977564e5206b0c7e06d165b2ac6cf158a72c1dacae035a1c7255c7633e0e1",
+   "index": 20,
+   "offset": 288064,
+   "raw_bytes": 18256,
+   "raw_sha256": "f7f0eceab22281c798c8d60b8fe91cc19eea2c4af910c332eacf8043379bbd58",
+   "stage": "fold",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesweight_foldWFold_object_at__tensorptrbf16gmemalign16o256128i64div81_tensorptrbf16gmemalign16o256128i64div81_tensorptrbf16gm_0",
+     "5cd71aa75a0299d20dd82dd70ff10a37986c48a1f5885125a48111fa7993a840"
+    ]
+   ]
+  },
+  {
+   "bytes": 4048,
+   "chunk_sha256": "6d02dba23032841a346fa358886ecd0535338236abf1c6168f6f9e44c458814d",
+   "crc32c": 510867467,
+   "id": "7dc8007f7678a7c6dde444684a2d261bab4c42b60d239773670935fb7794729a",
+   "index": 21,
+   "offset": 291584,
+   "raw_bytes": 17872,
+   "raw_sha256": "021d2f0ae7a8edc638cee69405984203e066d1786e0e1c814a4709412aa2d03b",
+   "stage": "fold",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesweight_foldWFold_object_at__tensorptrbf16gmemalign16o512256i64div81_tensorptrbf16gmemalign16o512256i64div81_tensorptrbf16gm_0",
+     "de74eb03b9f3072fd9ca2b60f697ab2dd36df3539a75019b8baf2daa81d8d5f9"
+    ]
+   ]
+  },
+  {
+   "bytes": 16152,
+   "chunk_sha256": "a6a56c530318cacd8dbf6c03e6a6aa2037e18a6f078795bf89dd2a765a76649d",
+   "crc32c": 1726754699,
+   "id": "7e31de861d2ba265f7754a39499e99bf4035ee2e2cc4f91390d10df66b55d43c",
+   "index": 22,
+   "offset": 295680,
+   "raw_bytes": 93672,
+   "raw_sha256": "99dd4a75b11fa19b15f98a7d704de4492eeed19755f4355ab485dfff9a7b96d1",
+   "stage": "proj",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesprojectionProjGemmAR_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25612816_TVLayoutA_0",
+     "ed18af8fec6e61322dfc957b8a5dd7e12d73829ea497c11b8b94fd047163b178"
+    ]
+   ]
+  },
+  {
+   "bytes": 5208,
+   "chunk_sha256": "22b11d1d92af303766fc094e7a835fd9ce4b912a86943fded20959e8d6e43c8f",
+   "crc32c": 1095591971,
+   "id": "7fcae3f41c66859002e50f2223d42dc526d52965a7abc3a7b6767ceb6db8436d",
+   "index": 23,
+   "offset": 311872,
+   "raw_bytes": 24488,
+   "raw_sha256": "f9117ed5e356c0a5daff23fbb96028527743d97fecc2e77c749f3a5b14858002",
+   "stage": "fold",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesweight_foldWFold_object_at__tensorptrbf16gmemalign16o512384i64div81_tensorptrbf16gmemalign16o512384i64div81_tensorptrbf16gm_0",
+     "e1bc97211b4b982abbe433bfa8625ead77c173d8d943fcfdef53263fb2ac8983"
+    ]
+   ]
+  },
+  {
+   "bytes": 9408,
+   "chunk_sha256": "05807b550169ba3ffd55165dbe82ad5448257bf61ff5902a461a05e7220ab4d0",
+   "crc32c": 2573802518,
+   "id": "86c37ae6d3f7702a192605bd1c4ea26b88a30c02cdc800397c25bead2b7b8007",
+   "index": 24,
+   "offset": 317120,
+   "raw_bytes": 65840,
+   "raw_sha256": "0355a34e3405f60c9728c03d2a12286396e87a4176e240175c8c6a04e2c3cd91",
+   "stage": "con",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagescontractionContract_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25619216_TVLayoutA2_0",
+     "62659a2a5e20aaaa5cb0fabf55ebfbf6f30f9a03996d9b705d9dc82b755d0184"
+    ]
+   ]
+  },
+  {
+   "bytes": 7760,
+   "chunk_sha256": "36984da0f5c75e1781e9fecaf6174e28599f5904e237cc88a703f68c38e2b220",
+   "crc32c": 2469107521,
+   "id": "97c5c0b9a58a493f3e3a5a5d88b4ba22c0a861ee3b9d5a4b30d20978d90b2459",
+   "index": 25,
+   "offset": 326528,
+   "raw_bytes": 33696,
+   "raw_sha256": "6e454537aee0527df4cb85da1863f3978de93aab599d46ab5f2e1065ea8f173e",
+   "stage": "con",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagescontractionContract_object_at__TiledMMA_ThrLayoutVMNK11110000_PermutationMNK____MMAAtom_ThrID10_ShapeMNK12812816_TVLayoutA1_0",
+     "942d75536eaf5173713e0f1258cb99315eb519c44be60ac02e1f503010587ee4"
+    ]
+   ]
+  },
+  {
+   "bytes": 5608,
+   "chunk_sha256": "b5c9e82c24b40a15935853859f9634d12a76e846fcee2fbe49a1a8f615eb746e",
+   "crc32c": 2318096045,
+   "id": "9fefd521fc0d5a4cdb2060c812ecb300b6bb2711b6fa14f288935671d3d3eecf",
+   "index": 26,
+   "offset": 334336,
+   "raw_bytes": 27320,
+   "raw_sha256": "9ee50cf5e186e35f650d046bad0289ca31f3005450466c15021a784b39e150ee",
+   "stage": "fold",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesweight_foldWFold_object_at__tensorptrbf16gmemalign16o512384i64div81_tensorptrbf16gmemalign16o512384i64div81_tensorptrbf16gm_0",
+     "2c9d1bb8dfa68bb371110769fb818b24e7faf35b4268d26599d7987d797037e2"
+    ]
+   ]
+  },
+  {
+   "bytes": 18984,
+   "chunk_sha256": "4cb16cc4dba4f7d64b6675d145981b63fa56819a7b8d355bff221c16a14c1c13",
+   "crc32c": 3075592976,
+   "id": "a09c3a57c07a7574d4944921811633bf31af6069ea20af9b9b481f128139b827",
+   "index": 27,
+   "offset": 339968,
+   "raw_bytes": 103624,
+   "raw_sha256": "c8013ceb958458ebb2e90df70fe4d66925449443b23728ec9838783a2f1b7e81",
+   "stage": "proj",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesprojectionProjGemmAR_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25612816_TVLayoutA_0",
+     "45cb5e664f514abce3c5f94df4e42870921e3aaf4d9d2d0dbbf1c1a84206caff"
+    ]
+   ]
+  },
+  {
+   "bytes": 14960,
+   "chunk_sha256": "37d8c1c655a21109f33e6806543d7899c84a5248218006fbfcda53b468c6f641",
+   "crc32c": 3568264768,
+   "id": "a1b5e6688b72c69f4cbcd9a8d1e23e412d21c233953e02e7cc6ffa4ed9d7292a",
+   "index": 28,
+   "offset": 358976,
+   "raw_bytes": 193080,
+   "raw_sha256": "f2669521857d86e4b2443b11f5e7e839879dbe482e7487d403f05e9f7c8139b2",
+   "stage": "con",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagescontractionContract_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25625616_TVLayoutA2_0",
+     "9644dd437773bf10ecdecba0b6df0fba40dfdb222fb137bc8ef05d4580f71bac"
+    ],
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagescontractionContract_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25625616_TVLayoutA2_1",
+     "fa4d6353a6d51fa23c41b35b9016067e05531c29d8ea52b6569a39805437600f"
+    ]
+   ]
+  },
+  {
+   "bytes": 13240,
+   "chunk_sha256": "829429f987326628da52e9407c513879937b3f99f4206f435647bb653b701803",
+   "crc32c": 2282538353,
+   "id": "a658e07cc9b2c72f6048c1a3e1cc65ec469f73250c5492d31bfbb4245476119c",
+   "index": 29,
+   "offset": 373952,
+   "raw_bytes": 115032,
+   "raw_sha256": "67177c64380d885d5e0c426359814b315fa9d23397f94c43568c6259a642c35a",
+   "stage": "con",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagescontractionContract_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25625616_TVLayoutA2_0",
+     "f70a6163f3f125b5249d674c7cc3db13077621a4ffe1bfb8959b7a0fd230c6f2"
+    ],
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagescontractionContract_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25625616_TVLayoutA2_1",
+     "b19c2513f7b565a760684a99f2e330be1221b11e0db9edec6aaeef2578121af0"
+    ],
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagescontractionContract_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25625616_TVLayoutA2_2",
+     "af5bc09a7728cdd8a817eb31c94de50f2b2d0b7831659b58416c7402ccadf77e"
+    ]
+   ]
+  },
+  {
+   "bytes": 5680,
+   "chunk_sha256": "63e5a9ecd8bb30174f14d3ad4963d977c74483909eb5a86f209913de9cf80da5",
+   "crc32c": 3721435563,
+   "id": "abb81bef0c3b911bc435cb16cdc610ebd9514734ca2653fd1aea53d8c2eca583",
+   "index": 30,
+   "offset": 387200,
+   "raw_bytes": 25984,
+   "raw_sha256": "a02438026cff5f615fadaeb00106f78dfc6c91dd3a8f1a5aaa2784e38ecf7d3e",
+   "stage": "fold",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesweight_foldWFold_object_at__tensorptrbf16gmemalign16o512384i64div81_tensorptrbf16gmemalign16o512384i64div81_tensorptrbf16gm_0",
+     "f5b5c2c71e3caa62796bf53fca44af18ecbd3f6a6591947d5814a395299e6c21"
+    ]
+   ]
+  },
+  {
+   "bytes": 10512,
+   "chunk_sha256": "654e64e925b58439f8c942c55e50f050793abbf0b15511d50ae1ac0c02bd56c3",
+   "crc32c": 3714008131,
+   "id": "abd456960a7a6b36fbaa78da2299704a970f5937e45bf068b609f5ebe006a393",
+   "index": 31,
+   "offset": 392896,
+   "raw_bytes": 82056,
+   "raw_sha256": "b1a256e81b208a42b433f8dd6a6fa2de1df0ec789e10faf86fb1ed65941bcf47",
+   "stage": "con",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagescontractionContract_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25625616_TVLayoutA2_0",
+     "f70a6163f3f125b5249d674c7cc3db13077621a4ffe1bfb8959b7a0fd230c6f2"
+    ],
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagescontractionContract_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25625616_TVLayoutA2_1",
+     "af5bc09a7728cdd8a817eb31c94de50f2b2d0b7831659b58416c7402ccadf77e"
+    ]
+   ]
+  },
+  {
+   "bytes": 4008,
+   "chunk_sha256": "4a4aeb5dece77c1d3706f422eb851cfbdf6235fe369a45802409c4de54471dfe",
+   "crc32c": 668614058,
+   "id": "ac478eb4ca7b1999a0a035ba5cb76f79d3dcdf9b0ea6483894af79279c3380c1",
+   "index": 32,
+   "offset": 403456,
+   "raw_bytes": 17336,
+   "raw_sha256": "fcad5fb9e7b87e7950140c8876e6d2ff2193d7e2f26cfcdd46441f220b481275",
+   "stage": "fold",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesweight_foldWFold_object_at__tensorptrbf16gmemalign16o512256i64div81_tensorptrbf16gmemalign16o512256i64div81_tensorptrbf16gm_0",
+     "cefaad782378106dc3e7388d2b8d512bf111be2dc4359613dae4a164de111e19"
+    ]
+   ]
+  },
+  {
+   "bytes": 15640,
+   "chunk_sha256": "b9c83bf623fe01e88727faca5a9dd6ec681042386d96d6647b9caa867a248acc",
+   "crc32c": 1852467664,
+   "id": "ae3f68a0d6ca9143d4bbaa6fc094c80ebff20b27389e65586e2487ae90e20c08",
+   "index": 33,
+   "offset": 407488,
+   "raw_bytes": 71088,
+   "raw_sha256": "70f0bbbed70d5de3544d5f1936c7dfd3257519adbca942b8faee919f8ffff985",
+   "stage": "proj",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesprojection_wsProjGemmWS_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25612816_TVLayo_0",
+     "2952996cc2f3d7c5b353315809e099fc29ce6e01c4271cd3f54fb166ed6c4505"
+    ]
+   ]
+  },
+  {
+   "bytes": 5824,
+   "chunk_sha256": "53c7f9fd36c28a86103afc060f2a650c6f12b058927c6194df444b111bba286c",
+   "crc32c": 394971853,
+   "id": "b52907d4259712b117c48e77dac778c8da4a46e8c066e60643a822c1f118f160",
+   "index": 34,
+   "offset": 423168,
+   "raw_bytes": 25824,
+   "raw_sha256": "e0408b863030162d0cc54d3fab2b1b86bdac9a04f63cd0d0959d3bb5902d2b2c",
+   "stage": "fold",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesweight_foldWFold_object_at__tensorptrbf16gmemalign16o512384i64div81_tensorptrbf16gmemalign16o512384i64div81_tensorptrbf16gm_0",
+     "11cc98af138c2510a7678567a0d12ff25d2a924db169b2988291af003ccb4688"
+    ]
+   ]
+  },
+  {
+   "bytes": 20744,
+   "chunk_sha256": "f87820983f05d030d1dde3f911899e64dbcc2b2cfa7e6efe6feea0412af888b5",
+   "crc32c": 1203633971,
+   "id": "b72fd64a92ea47e2772b9f876c53238467d47d914fec5ebd86cb916740fbefd3",
+   "index": 35,
+   "offset": 428992,
+   "raw_bytes": 105880,
+   "raw_sha256": "9417804307f5a15b3488402c21c17be413c9ded3dfb7ff3741b6b5b3e2b7505b",
+   "stage": "out",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesoutput_gemmOutGemmAR_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25612816_TVLayoutA_0",
+     "a5d1ca56c51c8b80cafee8bcfe5315e6714cfbc5af2a3910116c22dcacb4a425"
+    ],
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesoutput_gemmOutGemmStreamed_object_at__TiledMMA_ThrLayoutVMNK11110000_PermutationMNK____MMAAtom_ThrID10_ShapeMNK12812816_TVL_1",
+     "ba2f87bd171b5cd7d102330d2942b3dc6c75733d0af260aa1d8fc0819c2355d2"
+    ]
+   ]
+  },
+  {
+   "bytes": 31568,
+   "chunk_sha256": "a89f35609c57fe9c0249e509734c68b8abd1a4b4876bee44eb47f714b53c7966",
+   "crc32c": 2032816624,
+   "id": "b7549510b360e7f352a5511b928335ac314a5e3f35bd2dc5049867e044ec93e1",
+   "index": 36,
+   "offset": 449792,
+   "raw_bytes": 199384,
+   "raw_sha256": "6c89f2d3873cf26c55915ce55403a5fa4d5b51797f36d975629780002e4b5f55",
+   "stage": "out",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesoutput_gemmOutGemmAR_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25612816_TVLayoutA_0",
+     "228f9d31b9a0495d69a119a19b93af88bc89f502c687a497f1d9f6752cf10da6"
+    ],
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesoutput_gemmOutGemmWT_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25612816_TVLayoutA_1",
+     "ab3e591912cff8ac9e79ce9c0900f36906cf8a5f7c78dc81009d7076ecce902d"
+    ],
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesoutput_gemmOutGemmAR_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25612816_TVLayoutA_2",
+     "c83c2a615b30aae17e24080974d564603f9513422445dd31fd9c97f907e835f9"
+    ]
+   ]
+  },
+  {
+   "bytes": 37088,
+   "chunk_sha256": "f3bb35836715b1e870d9319f7e31b2500c91c322b26f1515609192d79fdfb535",
+   "crc32c": 2984024174,
+   "id": "b8d4e382810946fa0190b7742197c2259954788ba01b8c68baba1993a24549fa",
+   "index": 37,
+   "offset": 481408,
+   "raw_bytes": 233240,
+   "raw_sha256": "204620b06e608e5bbb0bf130467589b1817d77b6fa707c2a1772b256926ff9fb",
+   "stage": "proj",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesprojection_wsProjGemmWS_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25612816_TVLayo_0",
+     "33e3c71c3a31398192e985671702d6ee7fc783a6323eb2753bc246a7617592b7"
+    ],
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesprojectionProjGemmStreamed_object_at__TiledMMA_ThrLayoutVMNK11110000_PermutationMNK____MMAAtom_ThrID10_ShapeMNK12825616_TVL_1",
+     "406cfa3982ac699875c788e49bb34de795ac4b1bd6b73b3a858d3c6bd76c5127"
+    ]
+   ]
+  },
+  {
+   "bytes": 5536,
+   "chunk_sha256": "c16792358d7dba347e802c90bbed4f05db8bd4ac2092fc1982e59b246aefcd41",
+   "crc32c": 3761538607,
+   "id": "c36993a68e9f6f6cb47ea905fd1f47f9a609497d99d15d5d9ce72d8c32241752",
+   "index": 38,
+   "offset": 518528,
+   "raw_bytes": 27848,
+   "raw_sha256": "7c6922fd4aa2fa39e9a022667500497f5d6a009e9599e6c93e563311929bb311",
+   "stage": "fold",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesweight_foldWFold_object_at__tensorptrbf16gmemalign16o512384i64div81_tensorptrbf16gmemalign16o512384i64div81_tensorptrbf16gm_0",
+     "c8b0c23d996ef6ba851dfd924f1e50bb925687c3a86f4e24284914dd466cbe37"
+    ]
+   ]
+  },
+  {
+   "bytes": 32840,
+   "chunk_sha256": "c301c113afc6e0cfb1cb4c31f4ab9aa3cf1c13b8d6af11413efb01bb1e7dc201",
+   "crc32c": 723131697,
+   "id": "c5eefa7de7b2cb6db43c3478aed745ef5007dabbb6e134ff93ab6f1c2d7fb123",
+   "index": 39,
+   "offset": 524096,
+   "raw_bytes": 200512,
+   "raw_sha256": "9411e8f75dd10f654c17112e4d20770f200ba1011179be7a51f41b9f080217d3",
+   "stage": "out",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesoutput_gemmOutGemmAR_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25612816_TVLayoutA_0",
+     "34c30668015fcdb56a76062c315c6aca92ca4580356bad950dd1177b2056f4e0"
+    ],
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesoutput_gemmOutGemmWT_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25612816_TVLayoutA_1",
+     "9ba370653a8c2d29c54e597cd2583595da3af8ddd7f70c136ed8fc19715bf097"
+    ],
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesoutput_gemmOutGemmAR_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25612816_TVLayoutA_2",
+     "6ae639d928aa59c39faebabe0af835174e896dd93f68dfc7783be0ef83690e9c"
+    ]
+   ]
+  },
+  {
+   "bytes": 16096,
+   "chunk_sha256": "c411b56591add08fe499a6d855099eaa8cbc6a99ab48b0b44b4b3359cddaf680",
+   "crc32c": 1918668097,
+   "id": "c62b9bd679e637d548b79817bfc62a24c32293b3633361e0968085877085c253",
+   "index": 40,
+   "offset": 556992,
+   "raw_bytes": 70792,
+   "raw_sha256": "b1f84d6ba68831fb06e01979d09b8f79a0562e0c000b84f3b91ea89d9ac10e5f",
+   "stage": "proj",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesprojectionProjGemmAR_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25612816_TVLayoutA_0",
+     "5e7af9ff5a8e0c387285b1bd8d5dc044e90895c7ee446e1281b8bc8f3d3c0bf0"
+    ]
+   ]
+  },
+  {
+   "bytes": 11624,
+   "chunk_sha256": "5364064963fa6af18fb57c995a6837cc8cb09bde78fca622fe4f7b2d70df75a7",
+   "crc32c": 4058086872,
+   "id": "c96eb11bf72ac3ae8a8834639527447c2a48b73f6fbab01f9da96dc9f9d37f1e",
+   "index": 41,
+   "offset": 573120,
+   "raw_bytes": 61480,
+   "raw_sha256": "0ef6c0efb038b28105dfe3b5fe880da043acc25b53e5e15756f20d78dcefbd12",
+   "stage": "con",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagescontractionContract_object_at__TiledMMA_ThrLayoutVMNK11110000_PermutationMNK____MMAAtom_ThrID10_ShapeMNK12812816_TVLayoutA1_0",
+     "4c3446896ee01398b0543eee2bbbc74642851bdbe54b43ad9b75b6b5ab7b1c9f"
+    ]
+   ]
+  },
+  {
+   "bytes": 14632,
+   "chunk_sha256": "bc3cd74048a9965d26500db53a04c8c506cada68f819c2d5b22c61eb2b0ddc89",
+   "crc32c": 810285917,
+   "id": "cc54eca0435660d4133edaeced91fb27a6d4a9ce8ca6c7f9ea2fcc7fcc774356",
+   "index": 42,
+   "offset": 584768,
+   "raw_bytes": 70752,
+   "raw_sha256": "a5e8f40589bc32bc0a5e739c2fe541baf23cfc137e5eb3cedd2ac684adbbd56a",
+   "stage": "proj",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesprojectionProjGemmAR_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25612816_TVLayoutA_0",
+     "a368a0f38924b2aaa93af360e45a937ac6840c148a3ad07b5a8350e6b0fa43d3"
+    ]
+   ]
+  },
+  {
+   "bytes": 4784,
+   "chunk_sha256": "ed27f008af8f8c44db0ee001f3d4c2d8c39a29f6add6a94419cd7fbf976a51ef",
+   "crc32c": 4051145444,
+   "id": "db51f4656f7bbf5f7baee55f33ad22f62430fd3837df47aa57bccd48a1523be6",
+   "index": 43,
+   "offset": 599424,
+   "raw_bytes": 21720,
+   "raw_sha256": "0f26865237320039a3d09a15919a8a96d0cb48050d63ae603f106e4f6c6709ea",
+   "stage": "fold",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesweight_foldWFold_object_at__tensorptrbf16gmemalign16o1024512i64div81_tensorptrbf16gmemalign16o1024512i64div81_tensorptrbf16_0",
+     "1bd3eb9a976e41b106f6d78b1f06bbbf20266122c8cc7e15dbb91903f4e4b0bc"
+    ]
+   ]
+  },
+  {
+   "bytes": 11672,
+   "chunk_sha256": "6024fd7f18fd34a733603feea0dd39b3b9d690a72616836aac38418e71ac2033",
+   "crc32c": 883241730,
+   "id": "e2eb876236fac33e973d8d13d982a826575172d041e74845936e8a2e4da9659c",
+   "index": 44,
+   "offset": 604224,
+   "raw_bytes": 62568,
+   "raw_sha256": "bb64fd1fcbf352e8b4323894a64e0c238fc506e3e658c6a411ca555c985d7b06",
+   "stage": "con",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagescontractionContract_object_at__TiledMMA_ThrLayoutVMNK11110000_PermutationMNK____MMAAtom_ThrID10_ShapeMNK12812816_TVLayoutA1_0",
+     "ef9f0245041837839e28cde1e1e3f48ad431a3f8d6f1bedf92aa659ce923a203"
+    ]
+   ]
+  },
+  {
+   "bytes": 3696,
+   "chunk_sha256": "552d66335a64422cfe79de2ab759f7ac69d5000d13291b060ef9d370f16dd77b",
+   "crc32c": 790230165,
+   "id": "ec46804abb5338e5c162eccdf14d17776e5f689bcb01b9e1e5d186ebc3cc135e",
+   "index": 45,
+   "offset": 615936,
+   "raw_bytes": 16296,
+   "raw_sha256": "106ad99d65e7173af94ebf17596dd39a111e5da5e42c6f4a4dbea035bec2efa7",
+   "stage": "fold",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesweight_foldWFold_object_at__tensorptrbf16gmemalign16o512256i64div81_tensorptrbf16gmemalign16o512256i64div81_tensorptrbf16gm_0",
+     "7ef6c1a4aafed02c5fe7d55d0621d2e972aba62682fdc665c5b365a3523b9aa6"
+    ]
+   ]
+  },
+  {
+   "bytes": 3936,
+   "chunk_sha256": "108ab65f353368a760fc5c06f3de73e815e841b7ed31afe7a98aec8e4c0ba9a5",
+   "crc32c": 3793365574,
+   "id": "eccc68407f7011915375b3121402caa0d5018d96ade125d92df924c47ee8fcd9",
+   "index": 46,
+   "offset": 619648,
+   "raw_bytes": 19832,
+   "raw_sha256": "fe433e17e2784e056d1cf949a89ee3c061501de9a7f266b8be19d8c2621121ec",
+   "stage": "fold",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesweight_foldWFold_object_at__tensorptrbf16gmemalign16o256128i64div81_tensorptrbf16gmemalign16o256128i64div81_tensorptrbf16gm_0",
+     "682a1dd17d94a66fcf4c65fd85567ef5a6934268bfa9c5b6bc2313b804d45318"
+    ]
+   ]
+  },
+  {
+   "bytes": 20672,
+   "chunk_sha256": "26e3657f17a7dbfe3df5b4343aa0a5b9826a6f254def9a95c1d70b369a049490",
+   "crc32c": 1817289011,
+   "id": "ed3ec83aeab12896fe385aedf0b69b0e7a4476bf8615fc1b440d91d6f090d8a9",
+   "index": 47,
+   "offset": 623616,
+   "raw_bytes": 126248,
+   "raw_sha256": "f18689ba5aa2b01a2be845ddfa729601d530e85f6d3de41fdec86e2f30633a79",
+   "stage": "proj",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesprojectionProjGemmAR_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25612816_TVLayoutA_0",
+     "abcde0cfd329f26b857b0304f2623d568a4d9ac377153be1d6f0f65daa3ffb63"
+    ]
+   ]
+  },
+  {
+   "bytes": 24736,
+   "chunk_sha256": "6644217a9429a0ac78b709f74e72c7643fab9fc6db86f5c0da9a10d0fa87a9f2",
+   "crc32c": 1598751545,
+   "id": "ef32c7bcf4a1b8b7a5b673ecfa27ea6e5908fd1b6a830248a98fdb3be0bc1c3e",
+   "index": 48,
+   "offset": 644288,
+   "raw_bytes": 172472,
+   "raw_sha256": "eed21c8ad467ae223e429a0202797809486c120ffe6f049e8b92cd1a45848d71",
+   "stage": "proj",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesprojectionProjGemmAR_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25612816_TVLayoutA_0",
+     "a368a0f38924b2aaa93af360e45a937ac6840c148a3ad07b5a8350e6b0fa43d3"
+    ],
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesprojection_gProjGemmARG_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25612816_TVLayo_1",
+     "1fb534731fd4d23a581a189f0edefa6f76d13271a2bb11822287754772b59af0"
+    ]
+   ]
+  },
+  {
+   "bytes": 10776,
+   "chunk_sha256": "f03f73075b5e31195fb3026972b810d8ceca6d1e1ee73bcac9833326fb181daa",
+   "crc32c": 742514699,
+   "id": "efd67f169c503bf6b40760fbcb8a6bb3c89db5fcb3d65f29c91266fe5b051b24",
+   "index": 49,
+   "offset": 669056,
+   "raw_bytes": 80296,
+   "raw_sha256": "f7291a7ea0f48292385b7e09381800a184dfe2d135dae15d2813a23b1aba0a81",
+   "stage": "con",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagescontractionContract_object_at__TiledMMA_ThrLayoutVMNK11110000_PermutationMNK____MMAAtom_ThrID10_ShapeMNK12812816_TVLayoutA1_0",
+     "01136b4bcc57dd764e012eca5508fb539a7bbd8720eae1d11c66975a10101b55"
+    ],
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagescontractionContract_object_at__TiledMMA_ThrLayoutVMNK11110000_PermutationMNK____MMAAtom_ThrID10_ShapeMNK12812816_TVLayoutA1_1",
+     "9098c05906a72409de0ff2176b02c110b4dd48087122b3f0db8acba7e1190a28"
+    ],
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagescontractionContract_object_at__TiledMMA_ThrLayoutVMNK11110000_PermutationMNK____MMAAtom_ThrID10_ShapeMNK12812816_TVLayoutA1_2",
+     "b962309414e4dbc4a396e842138075829de03a0d26b4840e9cfb4ed2f614bfd9"
+    ]
+   ]
+  },
+  {
+   "bytes": 37216,
+   "chunk_sha256": "c1dec00d498bb4a3cc4e9178f1ff45dc6fb40c548d6b9b786ea80ab5a410b16e",
+   "crc32c": 4146715937,
+   "id": "f59aca46daa04cf918c610e2f5f014759b722c1285dfb696d12633672aa2ca80",
+   "index": 50,
+   "offset": 679872,
+   "raw_bytes": 234296,
+   "raw_sha256": "e12e7574da3eb43098a1cbf3a01d198eebd28ed6079759bf382e5196a6fb4d66",
+   "stage": "proj",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesprojection_wsProjGemmWS_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25612816_TVLayo_0",
+     "0ca7c0246c3f94e0a63a11395136d73dbec0eadc800dd2b7c203ad38f74a6dc3"
+    ],
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesprojectionProjGemmStreamed_object_at__TiledMMA_ThrLayoutVMNK11110000_PermutationMNK____MMAAtom_ThrID10_ShapeMNK12825616_TVL_1",
+     "406cfa3982ac699875c788e49bb34de795ac4b1bd6b73b3a858d3c6bd76c5127"
+    ]
+   ]
+  },
+  {
+   "bytes": 20232,
+   "chunk_sha256": "bdb7021c993fec7398dc85ce3d171cc35f2d5dcd3800ad83359fe2714d5b2fb9",
+   "crc32c": 657027726,
+   "id": "f89c737a27f22863113b3ce4505071742d41abe4b09957962699b196a17d8ada",
+   "index": 51,
+   "offset": 717120,
+   "raw_bytes": 125784,
+   "raw_sha256": "c7ab2ef768607753bfb39a161526d8a03ee136a472648c0e99805a9202edfd67",
+   "stage": "proj",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesprojectionProjGemmAR_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25612816_TVLayoutA_0",
+     "5e0d72797a76f5ba93045360bde8035bb4a98bcccf8580a431bfa32fa709115e"
+    ]
+   ]
+  },
+  {
+   "bytes": 5024,
+   "chunk_sha256": "e0988e830651dd564ae6b342666c0cda8015d9d4f33e1361c0a3ff779b875088",
+   "crc32c": 11995299,
+   "id": "fc9b7515097edc4e0295c0f65e79016e6a6ef5342a4da83a242e7cd7815c85ff",
+   "index": 52,
+   "offset": 737408,
+   "raw_bytes": 22256,
+   "raw_sha256": "f44c5e8e583def183499b4f6dfde5029fab77e62c395c149aa76d82cbec2cd8b",
+   "stage": "fold",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesweight_foldWFold_object_at__tensorptrbf16gmemalign16o1024512i64div81_tensorptrbf16gmemalign16o1024512i64div81_tensorptrbf16_0",
+     "4a4de2bc31da16f2203c183a41e89d0f881dd10a8a5e7279a3f8ecd3fa7540e1"
+    ]
+   ]
+  },
+  {
+   "bytes": 10480,
+   "chunk_sha256": "ec31dee2530706798bbe7d3f394959a578e4c3299a16735015d6ede23f8e7300",
+   "crc32c": 2365020016,
+   "id": "fe61c828700442d662a946a218db4e4bcc504d4ddc2a000659ebd98f72c413e4",
+   "index": 53,
+   "offset": 742464,
+   "raw_bytes": 81928,
+   "raw_sha256": "2c7f275d165c224c41f2f6e88424eae303ef4d810bfc0d71d368fc2ba8b813b9",
+   "stage": "con",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagescontractionContract_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25625616_TVLayoutA2_0",
+     "f979d6e1417854c83904b3c1aec8b9440664d825e9f33ce50ac6aefb793cce3a"
+    ],
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagescontractionContract_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25625616_TVLayoutA2_1",
+     "a8933c2e4b2edb8bbf27d4a70933d3c117df78eeaef0f740d17e69ad93448627"
+    ]
+   ]
+  },
+  {
+   "bytes": 18360,
+   "chunk_sha256": "d4cb08bacc6b3ac76c102f3875e32958fa6294ae2546cf3ab1069a798a4f86cb",
+   "crc32c": 334746318,
+   "id": "ff2d98fd043978a8567778bc9b1b2563f368cefc0a9690db9eb8ebfd0d65314c",
+   "index": 54,
+   "offset": 752960,
+   "raw_bytes": 102208,
+   "raw_sha256": "ad89a9c07c80bc416060444e75a5f949ad716525e9ca542d67566d867fd01caf",
+   "stage": "proj",
+   "symbols": [
+    [
+     "kernel_cutlass_kernel_cuequivariance_ops_torchtrimul_sm107stagesprojectionProjGemmAR_object_at__TiledMMA_ThrLayoutVMNK21111000_PermutationMNK____MMAAtom_ThrID21_ShapeMNK25612816_TVLayoutA_0",
+     "608a661c7588ce1d8f7c15a50d59ac0b2fdc9015a91d45422dce5fe3728f065e"
+    ]
+   ]
+  }
+ ]
+}

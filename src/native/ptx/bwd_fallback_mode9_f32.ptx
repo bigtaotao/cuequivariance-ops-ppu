@@ -1,0 +1,614 @@
+.visible .entry _ZN13kernelcatcher14tensor_product40fused_tensor_product_fallback_bwd_kernelIfffffLNS0_15ConnectionModeTE9ELi8EEEvNS0_31fused_tensor_product_bwd_paramsIT_T0_T1_T2_EENS0_7tp_infoIT3_EESB_SB_NS0_13tp_data_sizesE(
+.param .align 16 .b8 _ZN13kernelcatcher14tensor_product40fused_tensor_product_fallback_bwd_kernelIfffffLNS0_15ConnectionModeTE9ELi8EEEvNS0_31fused_tensor_product_bwd_paramsIT_T0_T1_T2_EENS0_7tp_infoIT3_EESB_SB_NS0_13tp_data_sizesE_param_0[64],
+.param .align 16 .b8 _ZN13kernelcatcher14tensor_product40fused_tensor_product_fallback_bwd_kernelIfffffLNS0_15ConnectionModeTE9ELi8EEEvNS0_31fused_tensor_product_bwd_paramsIT_T0_T1_T2_EENS0_7tp_infoIT3_EESB_SB_NS0_13tp_data_sizesE_param_1[32],
+.param .align 16 .b8 _ZN13kernelcatcher14tensor_product40fused_tensor_product_fallback_bwd_kernelIfffffLNS0_15ConnectionModeTE9ELi8EEEvNS0_31fused_tensor_product_bwd_paramsIT_T0_T1_T2_EENS0_7tp_infoIT3_EESB_SB_NS0_13tp_data_sizesE_param_2[32],
+.param .align 16 .b8 _ZN13kernelcatcher14tensor_product40fused_tensor_product_fallback_bwd_kernelIfffffLNS0_15ConnectionModeTE9ELi8EEEvNS0_31fused_tensor_product_bwd_paramsIT_T0_T1_T2_EENS0_7tp_infoIT3_EESB_SB_NS0_13tp_data_sizesE_param_3[32],
+.param .align 16 .b8 _ZN13kernelcatcher14tensor_product40fused_tensor_product_fallback_bwd_kernelIfffffLNS0_15ConnectionModeTE9ELi8EEEvNS0_31fused_tensor_product_bwd_paramsIT_T0_T1_T2_EENS0_7tp_infoIT3_EESB_SB_NS0_13tp_data_sizesE_param_4[32]
+)
+{
+.reg .pred %p<53>;
+.reg .b16 %rs<4>;
+.reg .b32 %r<151>;
+.reg .b64 %rd<142>;
+
+ld.param.b32 %r1, [_ZN13kernelcatcher14tensor_product40fused_tensor_product_fallback_bwd_kernelIfffffLNS0_15ConnectionModeTE9ELi8EEEvNS0_31fused_tensor_product_bwd_paramsIT_T0_T1_T2_EENS0_7tp_infoIT3_EESB_SB_NS0_13tp_data_sizesE_param_2+24];
+ld.param.b32 %r2, [_ZN13kernelcatcher14tensor_product40fused_tensor_product_fallback_bwd_kernelIfffffLNS0_15ConnectionModeTE9ELi8EEEvNS0_31fused_tensor_product_bwd_paramsIT_T0_T1_T2_EENS0_7tp_infoIT3_EESB_SB_NS0_13tp_data_sizesE_param_3+24];
+ld.param.v2.b64 {%rd31, %rd32}, [_ZN13kernelcatcher14tensor_product40fused_tensor_product_fallback_bwd_kernelIfffffLNS0_15ConnectionModeTE9ELi8EEEvNS0_31fused_tensor_product_bwd_paramsIT_T0_T1_T2_EENS0_7tp_infoIT3_EESB_SB_NS0_13tp_data_sizesE_param_0+32];
+ld.param.v2.b64 {%rd29, %rd30}, [_ZN13kernelcatcher14tensor_product40fused_tensor_product_fallback_bwd_kernelIfffffLNS0_15ConnectionModeTE9ELi8EEEvNS0_31fused_tensor_product_bwd_paramsIT_T0_T1_T2_EENS0_7tp_infoIT3_EESB_SB_NS0_13tp_data_sizesE_param_0+16];
+ld.param.v2.b64 {%rd27, %rd28}, [_ZN13kernelcatcher14tensor_product40fused_tensor_product_fallback_bwd_kernelIfffffLNS0_15ConnectionModeTE9ELi8EEEvNS0_31fused_tensor_product_bwd_paramsIT_T0_T1_T2_EENS0_7tp_infoIT3_EESB_SB_NS0_13tp_data_sizesE_param_0];
+ld.param.v2.b32 {%r10, %r11}, [_ZN13kernelcatcher14tensor_product40fused_tensor_product_fallback_bwd_kernelIfffffLNS0_15ConnectionModeTE9ELi8EEEvNS0_31fused_tensor_product_bwd_paramsIT_T0_T1_T2_EENS0_7tp_infoIT3_EESB_SB_NS0_13tp_data_sizesE_param_1+24];
+ld.param.b64 %rd5, [_ZN13kernelcatcher14tensor_product40fused_tensor_product_fallback_bwd_kernelIfffffLNS0_15ConnectionModeTE9ELi8EEEvNS0_31fused_tensor_product_bwd_paramsIT_T0_T1_T2_EENS0_7tp_infoIT3_EESB_SB_NS0_13tp_data_sizesE_param_1+16];
+ld.param.v2.b64 {%rd33, %rd34}, [_ZN13kernelcatcher14tensor_product40fused_tensor_product_fallback_bwd_kernelIfffffLNS0_15ConnectionModeTE9ELi8EEEvNS0_31fused_tensor_product_bwd_paramsIT_T0_T1_T2_EENS0_7tp_infoIT3_EESB_SB_NS0_13tp_data_sizesE_param_1];
+ld.param.v2.b64 {%rd6, %rd7}, [_ZN13kernelcatcher14tensor_product40fused_tensor_product_fallback_bwd_kernelIfffffLNS0_15ConnectionModeTE9ELi8EEEvNS0_31fused_tensor_product_bwd_paramsIT_T0_T1_T2_EENS0_7tp_infoIT3_EESB_SB_NS0_13tp_data_sizesE_param_2];
+ld.param.b64 %rd8, [_ZN13kernelcatcher14tensor_product40fused_tensor_product_fallback_bwd_kernelIfffffLNS0_15ConnectionModeTE9ELi8EEEvNS0_31fused_tensor_product_bwd_paramsIT_T0_T1_T2_EENS0_7tp_infoIT3_EESB_SB_NS0_13tp_data_sizesE_param_2+16];
+ld.param.v2.b64 {%rd9, %rd10}, [_ZN13kernelcatcher14tensor_product40fused_tensor_product_fallback_bwd_kernelIfffffLNS0_15ConnectionModeTE9ELi8EEEvNS0_31fused_tensor_product_bwd_paramsIT_T0_T1_T2_EENS0_7tp_infoIT3_EESB_SB_NS0_13tp_data_sizesE_param_3];
+ld.param.b64 %rd11, [_ZN13kernelcatcher14tensor_product40fused_tensor_product_fallback_bwd_kernelIfffffLNS0_15ConnectionModeTE9ELi8EEEvNS0_31fused_tensor_product_bwd_paramsIT_T0_T1_T2_EENS0_7tp_infoIT3_EESB_SB_NS0_13tp_data_sizesE_param_3+16];
+ld.param.b32 %r3, [_ZN13kernelcatcher14tensor_product40fused_tensor_product_fallback_bwd_kernelIfffffLNS0_15ConnectionModeTE9ELi8EEEvNS0_31fused_tensor_product_bwd_paramsIT_T0_T1_T2_EENS0_7tp_infoIT3_EESB_SB_NS0_13tp_data_sizesE_param_4+24];
+ld.param.v2.b32 {%r13, %r14}, [_ZN13kernelcatcher14tensor_product40fused_tensor_product_fallback_bwd_kernelIfffffLNS0_15ConnectionModeTE9ELi8EEEvNS0_31fused_tensor_product_bwd_paramsIT_T0_T1_T2_EENS0_7tp_infoIT3_EESB_SB_NS0_13tp_data_sizesE_param_4+16];
+ld.param.b32 %r12, [_ZN13kernelcatcher14tensor_product40fused_tensor_product_fallback_bwd_kernelIfffffLNS0_15ConnectionModeTE9ELi8EEEvNS0_31fused_tensor_product_bwd_paramsIT_T0_T1_T2_EENS0_7tp_infoIT3_EESB_SB_NS0_13tp_data_sizesE_param_4+12];
+ld.param.v2.b8 {%rs1, %rs2}, [_ZN13kernelcatcher14tensor_product40fused_tensor_product_fallback_bwd_kernelIfffffLNS0_15ConnectionModeTE9ELi8EEEvNS0_31fused_tensor_product_bwd_paramsIT_T0_T1_T2_EENS0_7tp_infoIT3_EESB_SB_NS0_13tp_data_sizesE_param_4+8];
+ld.param.b8 %rs3, [_ZN13kernelcatcher14tensor_product40fused_tensor_product_fallback_bwd_kernelIfffffLNS0_15ConnectionModeTE9ELi8EEEvNS0_31fused_tensor_product_bwd_paramsIT_T0_T1_T2_EENS0_7tp_infoIT3_EESB_SB_NS0_13tp_data_sizesE_param_4+10];
+cvta.to.global.u64 %rd1, %rd27;
+cvta.to.global.u64 %rd2, %rd28;
+cvta.to.global.u64 %rd3, %rd30;
+cvta.to.global.u64 %rd4, %rd31;
+mov.u32 %r15, %ctaid.x;
+cvt.u64.u32 %rd12, %r15;
+setp.eq.b64 %p1, %rd29, 0;
+@%p1 bra $L__BB28_10;
+setp.eq.b16 %p2, %rs3, 0;
+@%p2 bra $L__BB28_6;
+mov.u32 %r16, %tid.x;
+shr.u32 %r133, %r16, 5;
+setp.ge.s32 %p3, %r133, %r2;
+@%p3 bra $L__BB28_10;
+$L__BB28_3:
+.pragma "nounroll";
+mul.wide.u32 %rd37, %r133, 4;
+add.s64 %rd35, %rd9, %rd37;
+
+{
+.reg .u64 %tmp;
+createpolicy.fractional.L2::evict_last.b64 %tmp;
+ld.global.L2::cache_hint.L1::evict_last.u32 %r134, [%rd35], %tmp;
+}
+
+add.s64 %rd36, %rd35, 4;
+
+{
+.reg .u64 %tmp;
+createpolicy.fractional.L2::evict_last.b64 %tmp;
+ld.global.L2::cache_hint.L1::evict_last.u32 %r17, [%rd36], %tmp;
+}
+
+setp.ge.s32 %p4, %r134, %r17;
+@%p4 bra $L__BB28_5;
+$L__BB28_4:
+.pragma "nounroll";
+shl.b32 %r27, %r134, 3;
+mul.wide.s32 %rd41, %r27, 4;
+add.s64 %rd38, %rd10, %rd41;
+
+{
+.reg .u64 %tmp;
+createpolicy.fractional.L2::evict_last.b64 %tmp;
+ld.global.L2::cache_hint.L1::evict_last.v4.u32 {%r18, %r19, %r20, %r21}, [%rd38], %tmp;
+}
+
+add.s64 %rd39, %rd38, 16;
+
+{
+.reg .u64 %tmp;
+createpolicy.fractional.L2::evict_last.b64 %tmp;
+ld.global.L2::cache_hint.L1::evict_last.v4.u32 {%r22, %r23, %r24, %r25}, [%rd39], %tmp;
+}
+
+mul.wide.s32 %rd42, %r134, 4;
+add.s64 %rd40, %rd11, %rd42;
+
+{
+.reg .u64 %tmp;
+createpolicy.fractional.L2::evict_last.b64 %tmp;
+ld.global.L2::cache_hint.L1::evict_last.u32 %r26, [%rd40], %tmp;
+}
+
+add.s32 %r134, %r134, 1;
+setp.ne.b32 %p5, %r134, %r17;
+@%p5 bra $L__BB28_4;
+$L__BB28_5:
+add.s32 %r133, %r133, 8;
+setp.lt.s32 %p6, %r133, %r2;
+@%p6 bra $L__BB28_3;
+bra.uni $L__BB28_10;
+$L__BB28_6:
+mov.u32 %r28, %tid.x;
+shr.u32 %r135, %r28, 5;
+setp.ge.s32 %p7, %r135, %r2;
+@%p7 bra $L__BB28_10;
+$L__BB28_7:
+.pragma "nounroll";
+mul.wide.u32 %rd45, %r135, 4;
+add.s64 %rd43, %rd9, %rd45;
+
+{
+.reg .u64 %tmp;
+createpolicy.fractional.L2::evict_last.b64 %tmp;
+ld.global.L2::cache_hint.L1::evict_last.u32 %r136, [%rd43], %tmp;
+}
+
+add.s64 %rd44, %rd43, 4;
+
+{
+.reg .u64 %tmp;
+createpolicy.fractional.L2::evict_last.b64 %tmp;
+ld.global.L2::cache_hint.L1::evict_last.u32 %r29, [%rd44], %tmp;
+}
+
+setp.ge.s32 %p8, %r136, %r29;
+@%p8 bra $L__BB28_9;
+$L__BB28_8:
+.pragma "nounroll";
+shl.b32 %r39, %r136, 3;
+mul.wide.s32 %rd49, %r39, 4;
+add.s64 %rd46, %rd10, %rd49;
+
+{
+.reg .u64 %tmp;
+createpolicy.fractional.L2::evict_last.b64 %tmp;
+ld.global.L2::cache_hint.L1::evict_last.v4.u32 {%r30, %r31, %r32, %r33}, [%rd46], %tmp;
+}
+
+add.s64 %rd47, %rd46, 16;
+
+{
+.reg .u64 %tmp;
+createpolicy.fractional.L2::evict_last.b64 %tmp;
+ld.global.L2::cache_hint.L1::evict_last.v4.u32 {%r34, %r35, %r36, %r37}, [%rd47], %tmp;
+}
+
+mul.wide.s32 %rd50, %r136, 4;
+add.s64 %rd48, %rd11, %rd50;
+
+{
+.reg .u64 %tmp;
+createpolicy.fractional.L2::evict_last.b64 %tmp;
+ld.global.L2::cache_hint.L1::evict_last.u32 %r38, [%rd48], %tmp;
+}
+
+add.s32 %r136, %r136, 1;
+setp.ne.b32 %p9, %r136, %r29;
+@%p9 bra $L__BB28_8;
+$L__BB28_9:
+add.s32 %r135, %r135, 8;
+setp.lt.s32 %p10, %r135, %r2;
+@%p10 bra $L__BB28_7;
+$L__BB28_10:
+setp.eq.b64 %p11, %rd27, 0;
+cvt.s64.s32 %rd51, %r3;
+mul.lo.s64 %rd13, %rd51, %rd12;
+shl.b64 %rd52, %rd13, 2;
+add.s64 %rd14, %rd3, %rd52;
+@%p11 bra $L__BB28_26;
+bar.sync 0;
+setp.eq.b16 %p12, %rs1, 0;
+cvt.s64.s32 %rd53, %r12;
+mul.lo.s64 %rd54, %rd53, %rd12;
+selp.b64 %rd15, %rd54, 0, %p12;
+setp.eq.b16 %p13, %rs2, 0;
+cvt.s64.s32 %rd55, %r13;
+mul.lo.s64 %rd56, %rd55, %rd12;
+selp.b64 %rd57, %rd56, 0, %p13;
+cvta.to.global.u64 %rd58, %rd32;
+shl.b64 %rd59, %rd57, 2;
+add.s64 %rd16, %rd58, %rd59;
+@%p12 bra $L__BB28_19;
+mov.u32 %r40, %tid.x;
+shr.u32 %r137, %r40, 5;
+setp.ge.s32 %p14, %r137, %r10;
+@%p14 bra $L__BB28_26;
+$L__BB28_13:
+.pragma "nounroll";
+mul.wide.u32 %rd62, %r137, 4;
+add.s64 %rd60, %rd33, %rd62;
+
+{
+.reg .u64 %tmp;
+createpolicy.fractional.L2::evict_last.b64 %tmp;
+ld.global.L2::cache_hint.L1::evict_last.u32 %r138, [%rd60], %tmp;
+}
+
+add.s64 %rd61, %rd60, 4;
+
+{
+.reg .u64 %tmp;
+createpolicy.fractional.L2::evict_last.b64 %tmp;
+ld.global.L2::cache_hint.L1::evict_last.u32 %r41, [%rd61], %tmp;
+}
+
+setp.ge.s32 %p15, %r138, %r41;
+@%p15 bra $L__BB28_18;
+$L__BB28_14:
+.pragma "nounroll";
+shl.b32 %r51, %r138, 3;
+mul.wide.s32 %rd66, %r51, 4;
+add.s64 %rd63, %rd34, %rd66;
+
+{
+.reg .u64 %tmp;
+createpolicy.fractional.L2::evict_last.b64 %tmp;
+ld.global.L2::cache_hint.L1::evict_last.v4.u32 {%r42, %r43, %r44, %r45}, [%rd63], %tmp;
+}
+
+add.s64 %rd64, %rd63, 16;
+
+{
+.reg .u64 %tmp;
+createpolicy.fractional.L2::evict_last.b64 %tmp;
+ld.global.L2::cache_hint.L1::evict_last.v4.u32 {%r46, %r47, %r48, %r49}, [%rd64], %tmp;
+}
+
+mul.wide.s32 %rd67, %r138, 4;
+add.s64 %rd65, %rd5, %rd67;
+
+{
+.reg .u64 %tmp;
+createpolicy.fractional.L2::evict_last.b64 %tmp;
+ld.global.L2::cache_hint.L1::evict_last.u32 %r50, [%rd65], %tmp;
+}
+
+
+mov.s32 %r139, %laneid;
+
+setp.ge.s32 %p16, %r139, %r46;
+@%p16 bra $L__BB28_17;
+mul.wide.s32 %rd68, %r43, 4;
+add.s64 %rd69, %rd16, %rd68;
+ld.global.b32 %r52, [%rd69];
+cvt.s64.s32 %rd70, %r42;
+add.s64 %rd17, %rd15, %rd70;
+mul.f32 %r4, %r52, %r50;
+cvt.s64.s32 %rd18, %r45;
+$L__BB28_16:
+.pragma "nounroll";
+cvt.s64.s32 %rd71, %r139;
+add.s64 %rd72, %rd71, %rd18;
+shl.b64 %rd73, %rd72, 2;
+add.s64 %rd74, %rd14, %rd73;
+ld.global.b32 %r53, [%rd74];
+mul.f32 %r54, %r4, %r53;
+add.s64 %rd75, %rd17, %rd71;
+shl.b64 %rd76, %rd75, 2;
+add.s64 %rd77, %rd1, %rd76;
+atom.global.add.f32 %r55, [%rd77], %r54;
+add.s32 %r139, %r139, 32;
+setp.lt.s32 %p17, %r139, %r46;
+@%p17 bra $L__BB28_16;
+$L__BB28_17:
+add.s32 %r138, %r138, 1;
+setp.ne.b32 %p18, %r138, %r41;
+@%p18 bra $L__BB28_14;
+$L__BB28_18:
+add.s32 %r137, %r137, 8;
+setp.lt.s32 %p19, %r137, %r10;
+@%p19 bra $L__BB28_13;
+bra.uni $L__BB28_26;
+$L__BB28_19:
+mov.u32 %r56, %tid.x;
+shr.u32 %r140, %r56, 5;
+setp.ge.s32 %p20, %r140, %r10;
+@%p20 bra $L__BB28_26;
+$L__BB28_20:
+.pragma "nounroll";
+mul.wide.u32 %rd80, %r140, 4;
+add.s64 %rd78, %rd33, %rd80;
+
+{
+.reg .u64 %tmp;
+createpolicy.fractional.L2::evict_last.b64 %tmp;
+ld.global.L2::cache_hint.L1::evict_last.u32 %r141, [%rd78], %tmp;
+}
+
+add.s64 %rd79, %rd78, 4;
+
+{
+.reg .u64 %tmp;
+createpolicy.fractional.L2::evict_last.b64 %tmp;
+ld.global.L2::cache_hint.L1::evict_last.u32 %r57, [%rd79], %tmp;
+}
+
+setp.ge.s32 %p21, %r141, %r57;
+@%p21 bra $L__BB28_25;
+$L__BB28_21:
+.pragma "nounroll";
+shl.b32 %r67, %r141, 3;
+mul.wide.s32 %rd84, %r67, 4;
+add.s64 %rd81, %rd34, %rd84;
+
+{
+.reg .u64 %tmp;
+createpolicy.fractional.L2::evict_last.b64 %tmp;
+ld.global.L2::cache_hint.L1::evict_last.v4.u32 {%r58, %r59, %r60, %r61}, [%rd81], %tmp;
+}
+
+add.s64 %rd82, %rd81, 16;
+
+{
+.reg .u64 %tmp;
+createpolicy.fractional.L2::evict_last.b64 %tmp;
+ld.global.L2::cache_hint.L1::evict_last.v4.u32 {%r62, %r63, %r64, %r65}, [%rd82], %tmp;
+}
+
+mul.wide.s32 %rd85, %r141, 4;
+add.s64 %rd83, %rd5, %rd85;
+
+{
+.reg .u64 %tmp;
+createpolicy.fractional.L2::evict_last.b64 %tmp;
+ld.global.L2::cache_hint.L1::evict_last.u32 %r66, [%rd83], %tmp;
+}
+
+
+mov.s32 %r142, %laneid;
+
+setp.ge.s32 %p22, %r142, %r62;
+@%p22 bra $L__BB28_24;
+mul.wide.s32 %rd86, %r59, 4;
+add.s64 %rd87, %rd16, %rd86;
+ld.global.b32 %r68, [%rd87];
+cvt.s64.s32 %rd88, %r58;
+add.s64 %rd19, %rd15, %rd88;
+mul.f32 %r5, %r68, %r66;
+cvt.s64.s32 %rd20, %r61;
+$L__BB28_23:
+.pragma "nounroll";
+cvt.s64.s32 %rd89, %r142;
+add.s64 %rd90, %rd89, %rd20;
+shl.b64 %rd91, %rd90, 2;
+add.s64 %rd92, %rd14, %rd91;
+ld.global.b32 %r69, [%rd92];
+add.s64 %rd93, %rd19, %rd89;
+shl.b64 %rd94, %rd93, 2;
+add.s64 %rd95, %rd1, %rd94;
+ld.global.b32 %r70, [%rd95];
+fma.rn.f32 %r71, %r5, %r69, %r70;
+st.global.b32 [%rd95], %r71;
+add.s32 %r142, %r142, 32;
+setp.lt.s32 %p23, %r142, %r62;
+@%p23 bra $L__BB28_23;
+$L__BB28_24:
+add.s32 %r141, %r141, 1;
+setp.ne.b32 %p24, %r141, %r57;
+@%p24 bra $L__BB28_21;
+$L__BB28_25:
+add.s32 %r140, %r140, 8;
+setp.lt.s32 %p25, %r140, %r10;
+@%p25 bra $L__BB28_20;
+$L__BB28_26:
+setp.eq.b64 %p26, %rd28, 0;
+@%p26 bra $L__BB28_48;
+bar.sync 0;
+setp.eq.b16 %p27, %rs1, 0;
+cvt.s64.s32 %rd96, %r12;
+mul.lo.s64 %rd97, %rd96, %rd12;
+selp.b64 %rd21, %rd97, 0, %p27;
+setp.eq.b16 %p28, %rs2, 0;
+cvt.s64.s32 %rd98, %r13;
+mul.lo.s64 %rd99, %rd98, %rd12;
+selp.b64 %rd22, %rd99, 0, %p28;
+@%p28 bra $L__BB28_38;
+mov.u32 %r72, %tid.x;
+shr.u32 %r143, %r72, 5;
+setp.ge.s32 %p29, %r143, %r1;
+@%p29 bra $L__BB28_48;
+shl.b64 %rd100, %rd21, 2;
+add.s64 %rd23, %rd4, %rd100;
+$L__BB28_30:
+.pragma "nounroll";
+mul.wide.u32 %rd103, %r143, 4;
+add.s64 %rd101, %rd6, %rd103;
+
+{
+.reg .u64 %tmp;
+createpolicy.fractional.L2::evict_last.b64 %tmp;
+ld.global.L2::cache_hint.L1::evict_last.u32 %r144, [%rd101], %tmp;
+}
+
+add.s64 %rd102, %rd101, 4;
+
+{
+.reg .u64 %tmp;
+createpolicy.fractional.L2::evict_last.b64 %tmp;
+ld.global.L2::cache_hint.L1::evict_last.u32 %r73, [%rd102], %tmp;
+}
+
+setp.ge.s32 %p30, %r144, %r73;
+@%p30 bra $L__BB28_37;
+$L__BB28_31:
+.pragma "nounroll";
+shl.b32 %r83, %r144, 3;
+mul.wide.s32 %rd107, %r83, 4;
+add.s64 %rd104, %rd7, %rd107;
+
+{
+.reg .u64 %tmp;
+createpolicy.fractional.L2::evict_last.b64 %tmp;
+ld.global.L2::cache_hint.L1::evict_last.v4.u32 {%r74, %r75, %r76, %r77}, [%rd104], %tmp;
+}
+
+add.s64 %rd105, %rd104, 16;
+
+{
+.reg .u64 %tmp;
+createpolicy.fractional.L2::evict_last.b64 %tmp;
+ld.global.L2::cache_hint.L1::evict_last.v4.u32 {%r78, %r79, %r80, %r81}, [%rd105], %tmp;
+}
+
+mul.wide.s32 %rd108, %r144, 4;
+add.s64 %rd106, %rd8, %rd108;
+
+{
+.reg .u64 %tmp;
+createpolicy.fractional.L2::evict_last.b64 %tmp;
+ld.global.L2::cache_hint.L1::evict_last.u32 %r82, [%rd106], %tmp;
+}
+
+
+mov.s32 %r6, %laneid;
+
+setp.ge.s32 %p31, %r6, %r78;
+mov.b32 %r146, 0f00000000;
+@%p31 bra $L__BB28_34;
+cvt.s64.s32 %rd24, %r77;
+cvt.s64.s32 %rd25, %r74;
+mov.b32 %r146, 0f00000000;
+mov.b32 %r145, %r6;
+$L__BB28_33:
+.pragma "nounroll";
+cvt.s64.s32 %rd109, %r145;
+add.s64 %rd110, %rd109, %rd25;
+shl.b64 %rd111, %rd110, 2;
+add.s64 %rd112, %rd23, %rd111;
+ld.global.b32 %r84, [%rd112];
+add.s64 %rd113, %rd109, %rd24;
+shl.b64 %rd114, %rd113, 2;
+add.s64 %rd115, %rd14, %rd114;
+ld.global.b32 %r85, [%rd115];
+fma.rn.f32 %r146, %r84, %r85, %r146;
+add.s32 %r145, %r145, 32;
+setp.lt.s32 %p32, %r145, %r78;
+@%p32 bra $L__BB28_33;
+$L__BB28_34:
+add.s32 %r86, %r6, 16;
+shfl.sync.idx.b32 %r87|%p33, %r146, %r86, 31, -1;
+add.f32 %r88, %r146, %r87;
+add.s32 %r89, %r6, 8;
+shfl.sync.idx.b32 %r90|%p34, %r88, %r89, 31, -1;
+add.f32 %r91, %r88, %r90;
+add.s32 %r92, %r6, 4;
+shfl.sync.idx.b32 %r93|%p35, %r91, %r92, 31, -1;
+add.f32 %r94, %r91, %r93;
+add.s32 %r95, %r6, 2;
+shfl.sync.idx.b32 %r96|%p36, %r94, %r95, 31, -1;
+add.f32 %r97, %r94, %r96;
+add.s32 %r98, %r6, 1;
+shfl.sync.idx.b32 %r99|%p37, %r97, %r98, 31, -1;
+add.f32 %r100, %r97, %r99;
+mul.f32 %r7, %r100, %r82;
+setp.ne.b32 %p38, %r6, 0;
+@%p38 bra $L__BB28_36;
+cvt.s64.s32 %rd116, %r75;
+add.s64 %rd117, %rd22, %rd116;
+shl.b64 %rd118, %rd117, 2;
+add.s64 %rd119, %rd2, %rd118;
+atom.global.add.f32 %r101, [%rd119], %r7;
+$L__BB28_36:
+add.s32 %r144, %r144, 1;
+setp.ne.b32 %p39, %r144, %r73;
+@%p39 bra $L__BB28_31;
+$L__BB28_37:
+add.s32 %r143, %r143, 8;
+setp.lt.s32 %p40, %r143, %r1;
+@%p40 bra $L__BB28_30;
+bra.uni $L__BB28_48;
+$L__BB28_38:
+mov.u32 %r102, %tid.x;
+shr.u32 %r147, %r102, 5;
+setp.ge.s32 %p41, %r147, %r1;
+@%p41 bra $L__BB28_48;
+shl.b64 %rd120, %rd21, 2;
+add.s64 %rd26, %rd4, %rd120;
+$L__BB28_40:
+.pragma "nounroll";
+mul.wide.u32 %rd123, %r147, 4;
+add.s64 %rd121, %rd6, %rd123;
+
+{
+.reg .u64 %tmp;
+createpolicy.fractional.L2::evict_last.b64 %tmp;
+ld.global.L2::cache_hint.L1::evict_last.u32 %r148, [%rd121], %tmp;
+}
+
+add.s64 %rd122, %rd121, 4;
+
+{
+.reg .u64 %tmp;
+createpolicy.fractional.L2::evict_last.b64 %tmp;
+ld.global.L2::cache_hint.L1::evict_last.u32 %r103, [%rd122], %tmp;
+}
+
+setp.ge.s32 %p42, %r148, %r103;
+@%p42 bra $L__BB28_47;
+$L__BB28_41:
+.pragma "nounroll";
+shl.b32 %r113, %r148, 3;
+mul.wide.s32 %rd127, %r113, 4;
+add.s64 %rd124, %rd7, %rd127;
+
+{
+.reg .u64 %tmp;
+createpolicy.fractional.L2::evict_last.b64 %tmp;
+ld.global.L2::cache_hint.L1::evict_last.v4.u32 {%r104, %r105, %r106, %r107}, [%rd124], %tmp;
+}
+
+add.s64 %rd125, %rd124, 16;
+
+{
+.reg .u64 %tmp;
+createpolicy.fractional.L2::evict_last.b64 %tmp;
+ld.global.L2::cache_hint.L1::evict_last.v4.u32 {%r108, %r109, %r110, %r111}, [%rd125], %tmp;
+}
+
+mul.wide.s32 %rd128, %r148, 4;
+add.s64 %rd126, %rd8, %rd128;
+
+{
+.reg .u64 %tmp;
+createpolicy.fractional.L2::evict_last.b64 %tmp;
+ld.global.L2::cache_hint.L1::evict_last.u32 %r112, [%rd126], %tmp;
+}
+
+
+mov.s32 %r8, %laneid;
+
+setp.ge.s32 %p43, %r8, %r108;
+mov.b32 %r150, 0f00000000;
+@%p43 bra $L__BB28_44;
+cvt.s64.s32 %rd129, %r8;
+cvt.s64.s32 %rd130, %r107;
+add.s64 %rd131, %rd130, %rd129;
+shl.b64 %rd132, %rd131, 2;
+add.s64 %rd141, %rd14, %rd132;
+cvt.s64.s32 %rd133, %r104;
+add.s64 %rd134, %rd133, %rd129;
+shl.b64 %rd135, %rd134, 2;
+add.s64 %rd140, %rd26, %rd135;
+mov.b32 %r150, 0f00000000;
+mov.b32 %r149, %r8;
+$L__BB28_43:
+.pragma "nounroll";
+ld.global.b32 %r114, [%rd140];
+ld.global.b32 %r115, [%rd141];
+fma.rn.f32 %r150, %r114, %r115, %r150;
+add.s32 %r149, %r149, 32;
+add.s64 %rd141, %rd141, 128;
+add.s64 %rd140, %rd140, 128;
+setp.lt.s32 %p44, %r149, %r108;
+@%p44 bra $L__BB28_43;
+$L__BB28_44:
+add.s32 %r116, %r8, 16;
+shfl.sync.idx.b32 %r117|%p45, %r150, %r116, 31, -1;
+add.f32 %r118, %r150, %r117;
+add.s32 %r119, %r8, 8;
+shfl.sync.idx.b32 %r120|%p46, %r118, %r119, 31, -1;
+add.f32 %r121, %r118, %r120;
+add.s32 %r122, %r8, 4;
+shfl.sync.idx.b32 %r123|%p47, %r121, %r122, 31, -1;
+add.f32 %r124, %r121, %r123;
+add.s32 %r125, %r8, 2;
+shfl.sync.idx.b32 %r126|%p48, %r124, %r125, 31, -1;
+add.f32 %r127, %r124, %r126;
+add.s32 %r128, %r8, 1;
+shfl.sync.idx.b32 %r129|%p49, %r127, %r128, 31, -1;
+add.f32 %r130, %r127, %r129;
+mul.f32 %r9, %r130, %r112;
+setp.ne.b32 %p50, %r8, 0;
+@%p50 bra $L__BB28_46;
+cvt.s64.s32 %rd136, %r105;
+add.s64 %rd137, %rd22, %rd136;
+shl.b64 %rd138, %rd137, 2;
+add.s64 %rd139, %rd2, %rd138;
+ld.global.b32 %r131, [%rd139];
+add.f32 %r132, %r9, %r131;
+st.global.b32 [%rd139], %r132;
+$L__BB28_46:
+add.s32 %r148, %r148, 1;
+setp.ne.b32 %p51, %r148, %r103;
+@%p51 bra $L__BB28_41;
+$L__BB28_47:
+add.s32 %r147, %r147, 8;
+setp.lt.s32 %p52, %r147, %r1;
+@%p52 bra $L__BB28_40;
+$L__BB28_48:
+ret;
+
+}

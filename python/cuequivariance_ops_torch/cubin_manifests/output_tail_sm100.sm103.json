@@ -1,0 +1,198 @@
+{
+  "compile_host": {
+    "machine": "x86_64",
+    "python": "3.12.10",
+    "system": "Linux",
+    "timestamp_utc": "2026-09-08T09:43:02.517000+00:00"
+  },
+  "format": "cueq-trimul-output-tail-cubin-v1",
+  "generator_sha256": "f56632c055f3ae4b29842c50bd6a482865f868797fc29e6b73d37d533d2290ff",
+  "kernel": {
+    "arch": "sm103",
+    "block": [
+      576,
+      1,
+      1
+    ],
+    "campaign": "kaw1gnqevd20k0q6rz88dxad7r",
+    "cubin_bytes": 56032,
+    "cubin_sha256": "bc795d9d29f60da571f65711922879bdc3636f99e4c8ca80bad79be2118d7f29",
+    "cutlass_version": "4.7.0",
+    "dynamic_smem_bytes": 229504,
+    "family": "output_tail_sm100",
+    "gpu_arch": "sm_103a",
+    "kernel_attrs": {
+      "max_dynamic_shared_size_bytes": -1,
+      "non_portable_cluster_size_allowed": 1
+    },
+    "kernel_symbol": "kernel_cutlass__kernel_TiledMMA_ThrLayoutVMNK11110000_PermutationMNK____MMAAtom_ThrID10_ShapeMNK12812816_TVLayoutA1128161281128_TVLayoutB1128161281128_TVLayoutC11281281281128_cutlasscuten_0",
+    "launch_abi": "trimul_output_tail_sm100_v1",
+    "launch_attributes": {
+      "2": [
+        0
+      ],
+      "4": [
+        1,
+        1,
+        1
+      ],
+      "6": [
+        0
+      ]
+    },
+    "max_smem_per_sm_offline": 233472,
+    "namespace": "cueq::trimul::output_tail_sm100",
+    "params": [
+      {
+        "align": 16,
+        "bytes": 32,
+        "index": 0,
+        "kind": "struct"
+      },
+      {
+        "align": 64,
+        "bytes": 128,
+        "index": 1,
+        "kind": "struct"
+      },
+      {
+        "align": 4,
+        "bytes": 8,
+        "index": 2,
+        "kind": "struct"
+      },
+      {
+        "align": 64,
+        "bytes": 128,
+        "index": 3,
+        "kind": "struct"
+      },
+      {
+        "align": 4,
+        "bytes": 8,
+        "index": 4,
+        "kind": "struct"
+      },
+      {
+        "align": 64,
+        "bytes": 128,
+        "index": 5,
+        "kind": "struct"
+      },
+      {
+        "align": 4,
+        "bytes": 8,
+        "index": 6,
+        "kind": "struct"
+      },
+      {
+        "align": 64,
+        "bytes": 128,
+        "index": 7,
+        "kind": "struct"
+      },
+      {
+        "align": 4,
+        "bytes": 8,
+        "index": 8,
+        "kind": "struct"
+      },
+      {
+        "align": 8,
+        "bytes": 16,
+        "index": 9,
+        "kind": "struct"
+      },
+      {
+        "align": 8,
+        "bytes": 16,
+        "index": 10,
+        "kind": "struct"
+      },
+      {
+        "align": 8,
+        "bytes": 16,
+        "index": 11,
+        "kind": "struct"
+      },
+      {
+        "align": 8,
+        "bytes": 24,
+        "index": 12,
+        "kind": "struct"
+      },
+      {
+        "align": 8,
+        "bytes": 24,
+        "index": 13,
+        "kind": "struct"
+      },
+      {
+        "align": 4,
+        "bytes": 4,
+        "index": 14,
+        "kind": "u32"
+      }
+    ],
+    "ptx_directives": {
+      "reqntid": [
+        576,
+        1,
+        1
+      ]
+    },
+    "ptx_sha256": "672873808da98cecffafe9b568e4ee1857c0519dfd4f10ec4fa0d4ea223179a5",
+    "source_sha256": "bf0cc86fa285fb20aa8dae007a5323306bbc07764919cbae3fa4a5c64d31542c",
+    "target_sm": 103,
+    "tma_descriptors": [
+      {
+        "box_cols": 64,
+        "box_rows": 128,
+        "cols": 384,
+        "dynamic_shape_leaves": 2,
+        "dynamic_stride_leaves": 1,
+        "flags": "0x46512",
+        "host_arg": "%arg2",
+        "operand": "gate_weight",
+        "rows_static": 384,
+        "trials": 64
+      },
+      {
+        "box_cols": 64,
+        "box_rows": 128,
+        "cols": 256,
+        "dynamic_shape_leaves": 2,
+        "dynamic_stride_leaves": 1,
+        "flags": "0x46512",
+        "host_arg": "%arg3",
+        "operand": "update_weight",
+        "rows_static": 384,
+        "trials": 64
+      },
+      {
+        "box_cols": 64,
+        "box_rows": 128,
+        "cols": 384,
+        "dynamic_shape_leaves": 2,
+        "dynamic_stride_leaves": 1,
+        "flags": "0x46512",
+        "host_arg": "%arg0",
+        "operand": "x0",
+        "rows_static": null,
+        "trials": 64
+      },
+      {
+        "box_cols": 64,
+        "box_rows": 128,
+        "cols": 256,
+        "dynamic_shape_leaves": 2,
+        "dynamic_stride_leaves": 1,
+        "flags": "0x46512",
+        "host_arg": "%arg1",
+        "operand": "x1",
+        "rows_static": null,
+        "trials": 64
+      }
+    ]
+  }
+}

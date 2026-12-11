@@ -1,0 +1,162 @@
+{
+  "compile_host": {
+    "machine": "x86_64",
+    "python": "3.12.10",
+    "system": "Linux",
+    "timestamp_utc": "2026-09-08T09:43:06.626444+00:00"
+  },
+  "format": "cueq-trimul-output-tail-cubin-v1",
+  "generator_sha256": "f56632c055f3ae4b29842c50bd6a482865f868797fc29e6b73d37d533d2290ff",
+  "kernel": {
+    "arch": "sm120",
+    "block": [
+      288,
+      1,
+      1
+    ],
+    "campaign": "shs8wgs5w93c9513mgn425bbhg",
+    "cubin_bytes": 152616,
+    "cubin_sha256": "02099f600c9a6de3016261608375729da2e0c8aeec1534a192ac108080e8fb3e",
+    "cutlass_version": "4.7.0",
+    "dynamic_smem_bytes": 100352,
+    "family": "output_tail_sm120",
+    "gpu_arch": "sm_120a",
+    "kernel_attrs": {
+      "max_dynamic_shared_size_bytes": -1,
+      "non_portable_cluster_size_allowed": 1
+    },
+    "kernel_symbol": "kernel_cutlass_kernel_output_tail_sm120_kernelPostLn2Kernel_object_at__CopyAtom_ThrID10_TVLayoutSrc1409601_TVLayoutDst1409601_Valuetypebf16_tensor00odiv643841110_CopyAtom_ThrID10_TVLayout_0",
+    "launch_abi": "trimul_output_tail_sm120_v1",
+    "launch_attributes": {
+      "2": [
+        0
+      ],
+      "4": [
+        1,
+        1,
+        1
+      ],
+      "6": [
+        0
+      ]
+    },
+    "max_smem_per_sm_offline": 102400,
+    "namespace": "cueq::trimul::output_tail_sm120",
+    "params": [
+      {
+        "align": 64,
+        "bytes": 128,
+        "index": 0,
+        "kind": "struct"
+      },
+      {
+        "align": 4,
+        "bytes": 4,
+        "index": 1,
+        "kind": "struct"
+      },
+      {
+        "align": 64,
+        "bytes": 128,
+        "index": 2,
+        "kind": "struct"
+      },
+      {
+        "align": 4,
+        "bytes": 4,
+        "index": 3,
+        "kind": "struct"
+      },
+      {
+        "align": 64,
+        "bytes": 128,
+        "index": 4,
+        "kind": "struct"
+      },
+      {
+        "align": 64,
+        "bytes": 128,
+        "index": 5,
+        "kind": "struct"
+      },
+      {
+        "align": 8,
+        "bytes": 8,
+        "index": 6,
+        "kind": "struct"
+      },
+      {
+        "align": 8,
+        "bytes": 8,
+        "index": 7,
+        "kind": "struct"
+      },
+      {
+        "align": 8,
+        "bytes": 16,
+        "index": 8,
+        "kind": "struct"
+      }
+    ],
+    "ptx_directives": {
+      "reqntid": [
+        288,
+        1,
+        1
+      ]
+    },
+    "ptx_sha256": "4d731a37fee6aa4b37fe41c2c5db7de85e4537486a7ee88f27a92982d144802c",
+    "source_sha256": "caa74ffb8c1f0ad88439b9d8c7b8e326f7617fa22f6a53a9c88fcc67aab1c1f9",
+    "target_sm": 120,
+    "tma_descriptors": [
+      {
+        "box_cols": 64,
+        "box_rows": 64,
+        "cols": 384,
+        "dynamic_shape_leaves": 1,
+        "dynamic_stride_leaves": 0,
+        "flags": "0x46512",
+        "host_arg": "%arg0",
+        "operand": "x0",
+        "rows_static": null,
+        "trials": 64
+      },
+      {
+        "box_cols": 64,
+        "box_rows": 64,
+        "cols": 256,
+        "dynamic_shape_leaves": 1,
+        "dynamic_stride_leaves": 0,
+        "flags": "0x46512",
+        "host_arg": "%arg1",
+        "operand": "x1",
+        "rows_static": null,
+        "trials": 64
+      },
+      {
+        "box_cols": 64,
+        "box_rows": 64,
+        "cols": 384,
+        "dynamic_shape_leaves": 0,
+        "dynamic_stride_leaves": 0,
+        "flags": "0x46512",
+        "host_arg": "%arg2",
+        "operand": "gate_weight",
+        "rows_static": 384,
+        "trials": 64
+      },
+      {
+        "box_cols": 64,
+        "box_rows": 64,
+        "cols": 256,
+        "dynamic_shape_leaves": 0,
+        "dynamic_stride_leaves": 0,
+        "flags": "0x46512",
+        "host_arg": "%arg3",
+        "operand": "update_weight",
+        "rows_static": 384,
+        "trials": 64
+      }
+    ]
+  }
+}

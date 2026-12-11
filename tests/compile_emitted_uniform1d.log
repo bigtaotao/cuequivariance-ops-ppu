@@ -1,0 +1,20 @@
+# Compile check of the CUDA source emitted by src/codegen/uniform1d_codegen.py
+# generated 2026-12-10T11:29:16Z
+# nvcc: Cuda compilation tools, release 13.5, V13.5.79
+
+## emit    : python3  ->  /tmp/u1d_emit2/<case>.cu
+## compile : nvcc -std=c++17 -ptx -arch=sm_90 <case>.cu -o <case>.ptx
+
+  OK    problem_a_shared            1503 bytes PTX  1 kernels
+  OK    problem_b_batched           2482 bytes PTX  1 kernels
+  OK    problem_c_indexed           2482 bytes PTX  1 kernels
+  OK    problem_d_mixed             2847 bytes PTX  1 kernels
+  OK    problem_e_multi_output      3183 bytes PTX  1 kernels
+  OK    problem_f_scalar            2161 bytes PTX  1 kernels
+  OK    problem_g_zero_paths         403 bytes PTX  1 kernels
+  OK    problem_h_two_axes          2699 bytes PTX  1 kernels
+  OK    problem_i_scalar_output     2615 bytes PTX  1 kernels
+  OK    problem_j_int64_index       2038 bytes PTX  1 kernels
+  OK    problem_k_fp16              3998 bytes PTX  1 kernels
+
+summary: 11 ok, 0 failed

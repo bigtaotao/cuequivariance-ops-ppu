@@ -1,0 +1,302 @@
+torch 2.6.0+cpu | numpy 2.5.5 | upstream core oracle: available
+
+[1] fused_tensor_product: all ConnectionModeT modes
+
+[2] fused_tensor_product: analytic backward vs autograd + gradcheck
+
+[3] fused_tensor_product: fp16 / bf16 and leading batch dims
+
+[3b] fused_tensor_product: per-path varying (u, v) sizes
+
+[4] segmented_transpose
+
+[5] indexed_linear (kUVV / kUUV, shared / indexed / batched)
+
+[6] layer_norm_transpose (all 13 layouts)
+
+[7] fused_sigmoid_gated_dual_gemm (fwd + analytic bwd)
+
+[8] triangle_multiplicative_update (outgoing/incoming, mask/gate)
+
+[9] attention_pair_bias
+
+[10] triangle_attention (+ aux)
+
+[11] trimul_triangle_attention (AF2 triangle attention block)
+
+[12] fp16 / bf16 smoke: trimul, attention_pair_bias, triangle_attention
+
+====================================================================================================
+MODE / CASE COVERAGE MATRIX
+====================================================================================================
+
+fused_tensor_product  (18/18 distinct cases passed)
+    [ok ] u_u_u (UUU)
+    [ok ] u_v_uv (UVUV)
+    [ok ] u_uv_v (UUVV)
+    [ok ] u__u (U1U1)
+    [ok ] _v_v (1V1V)
+    [ok ] u__u_u (UVU)
+    [ok ] u__uw_w (U1W)
+    [ok ] u__uv_v (U1W)
+    [ok ] _v_vw_w (1VW)
+    [ok ] u_v_uv_u (UVU)
+    [ok ] u_v_uv_v (UVV)
+    [ok ] u_u_uw_w (UUW)
+    [ok ] u_v_uvw_w (UVW)
+    [ok ] u_v_uv_u torch.float16
+    [ok ] u_v_uv_u torch.bfloat16
+    [ok ] u_uv_v 3-D batch
+    [ok ] varying dims
+    [ok ] rejects inconsistent spec
+
+fused_tensor_product(numpy)  (14/14 distinct cases passed)
+    [ok ] u_u_u (UUU)
+    [ok ] u_v_uv (UVUV)
+    [ok ] u_uv_v (UUVV)
+    [ok ] u__u (U1U1)
+    [ok ] _v_v (1V1V)
+    [ok ] u__u_u (UVU)
+    [ok ] u__uw_w (U1W)
+    [ok ] u__uv_v (U1W)
+    [ok ] _v_vw_w (1VW)
+    [ok ] u_v_uv_u (UVU)
+    [ok ] u_v_uv_v (UVV)
+    [ok ] u_u_uw_w (UUW)
+    [ok ] u_v_uvw_w (UVW)
+    [ok ] varying dims
+
+fused_tensor_product(core)  (13/13 distinct cases passed)
+    [ok ] u_u_u (UUU)
+    [ok ] u_v_uv (UVUV)
+    [ok ] u_uv_v (UUVV)
+    [ok ] u__u (U1U1)
+    [ok ] _v_v (1V1V)
+    [ok ] u__u_u (UVU)
+    [ok ] u__uw_w (U1W)
+    [ok ] u__uv_v (U1W)
+    [ok ] _v_vw_w (1VW)
+    [ok ] u_v_uv_u (UVU)
+    [ok ] u_v_uv_v (UVV)
+    [ok ] u_u_uw_w (UUW)
+    [ok ] u_v_uvw_w (UVW)
+
+fused_tensor_product.bwd  (34/34 distinct cases passed)
+    [ok ] u_u_u (UUU) d_in0
+    [ok ] u_u_u (UUU) d_in1
+    [ok ] u_v_uv (UVUV) d_in0
+    [ok ] u_v_uv (UVUV) d_in1
+    [ok ] u_uv_v (UUVV) d_in0
+    [ok ] u_uv_v (UUVV) d_in1
+    [ok ] u__u (U1U1) d_in0
+    [ok ] u__u (U1U1) d_in1
+    [ok ] _v_v (1V1V) d_in0
+    [ok ] _v_v (1V1V) d_in1
+    [ok ] u__u_u (UVU) d_in0
+    [ok ] u__u_u (UVU) d_in1
+    [ok ] u__u_u (UVU) d_in2
+    [ok ] u__uw_w (U1W) d_in0
+    [ok ] u__uw_w (U1W) d_in1
+    [ok ] u__uw_w (U1W) d_in2
+    [ok ] u__uv_v (U1W) d_in0
+    [ok ] u__uv_v (U1W) d_in1
+    [ok ] u__uv_v (U1W) d_in2
+    [ok ] _v_vw_w (1VW) d_in0
+    [ok ] _v_vw_w (1VW) d_in1
+    [ok ] _v_vw_w (1VW) d_in2
+    [ok ] u_v_uv_u (UVU) d_in0
+    [ok ] u_v_uv_u (UVU) d_in1
+    [ok ] u_v_uv_u (UVU) d_in2
+    [ok ] u_v_uv_v (UVV) d_in0
+    [ok ] u_v_uv_v (UVV) d_in1
+    [ok ] u_v_uv_v (UVV) d_in2
+    [ok ] u_u_uw_w (UUW) d_in0
+    [ok ] u_u_uw_w (UUW) d_in1
+    [ok ] u_u_uw_w (UUW) d_in2
+    [ok ] u_v_uvw_w (UVW) d_in0
+    [ok ] u_v_uvw_w (UVW) d_in1
+    [ok ] u_v_uvw_w (UVW) d_in2
+
+fused_tensor_product.gradcheck  (13/13 distinct cases passed)
+    [ok ] u_u_u (UUU)
+    [ok ] u_v_uv (UVUV)
+    [ok ] u_uv_v (UUVV)
+    [ok ] u__u (U1U1)
+    [ok ] _v_v (1V1V)
+    [ok ] u__u_u (UVU)
+    [ok ] u__uw_w (U1W)
+    [ok ] u__uv_v (U1W)
+    [ok ] _v_vw_w (1VW)
+    [ok ] u_v_uv_u (UVU)
+    [ok ] u_v_uv_v (UVV)
+    [ok ] u_u_uw_w (UUW)
+    [ok ] u_v_uvw_w (UVW)
+
+segmented_transpose  (4/4 distinct cases passed)
+    [ok ] contiguous->transposed
+    [ok ] roundtrip
+    [ok ] transposed->contiguous
+    [ok ] backward
+
+indexed_linear  (11/11 distinct cases passed)
+    [ok ] B (kUVV) Cuv
+    [ok ] B (kUVV) Cvu
+    [ok ] C (kUUV)
+    [ok ] shared
+    [ok ] batched
+    [ok ] dispatch ('uv', 'u', 'v')
+    [ok ] dispatch ('uv', 'v', 'u')
+    [ok ] dispatch ('u', 'uv', 'v')
+    [ok ] dispatch ('u', 'vu', 'v')
+    [ok ] dispatch ('u', 'v', 'vu')
+    [ok ] dispatch ('u', 'v', 'uv')
+
+indexed_linear.bwd  (4/4 distinct cases passed)
+    [ok ] B dA
+    [ok ] B dB
+    [ok ] C dA
+    [ok ] C dB
+
+layer_norm_transpose  (27/27 distinct cases passed)
+    [ok ] nd->nd
+    [ok ] nd->nd affine=False
+    [ok ] nd->dn
+    [ok ] nd->dn affine=False
+    [ok ] dn->nd
+    [ok ] dn->nd affine=False
+    [ok ] bnd->bnd
+    [ok ] bnd->bnd affine=False
+    [ok ] bnd->bdn
+    [ok ] bnd->bdn affine=False
+    [ok ] bdn->bnd
+    [ok ] bdn->bnd affine=False
+    [ok ] dbn->bnd
+    [ok ] dbn->bnd affine=False
+    [ok ] bnd->dbn
+    [ok ] bnd->dbn affine=False
+    [ok ] bijd->bijd
+    [ok ] bijd->bijd affine=False
+    [ok ] bijd->bdij
+    [ok ] bijd->bdij affine=False
+    [ok ] bdij->bijd
+    [ok ] bdij->bijd affine=False
+    [ok ] dbij->bijd
+    [ok ] dbij->bijd affine=False
+    [ok ] bijd->dbij
+    [ok ] bijd->dbij affine=False
+    [ok ] fp16 bnd->bnd
+
+gated_dual_gemm  (4/4 distinct cases passed)
+    [ok ] transpose_out=False
+    [ok ] transpose_out=True
+    [ok ] torch.float16 fwd
+    [ok ] torch.bfloat16 fwd
+
+gated_dual_gemm.bwd  (7/7 distinct cases passed)
+    [ok ] dx1
+    [ok ] dx2
+    [ok ] dw1
+    [ok ] dw2
+    [ok ] db1
+    [ok ] db2
+    [ok ] dmask
+
+triangle_multiplicative_update  (11/11 distinct cases passed)
+    [ok ] outgoing mask=False bias=True
+    [ok ] outgoing mask=True bias=True
+    [ok ] incoming mask=False bias=True
+    [ok ] incoming mask=True bias=True
+    [ok ] outgoing mask=False bias=False
+    [ok ] outgoing mask=True bias=False
+    [ok ] incoming mask=False bias=False
+    [ok ] incoming mask=True bias=False
+    [ok ] precision kw accepted
+    [ok ] torch.float16 fwd
+    [ok ] torch.bfloat16 fwd
+
+triangle_multiplicative_update.bwd  (13/13 distinct cases passed)
+    [ok ] dx
+    [ok ] norm_in_weight
+    [ok ] norm_in_bias
+    [ok ] p_in_weight
+    [ok ] g_in_weight
+    [ok ] norm_out_weight
+    [ok ] norm_out_bias
+    [ok ] p_out_weight
+    [ok ] g_out_weight
+    [ok ] p_in_bias
+    [ok ] g_in_bias
+    [ok ] p_out_bias
+    [ok ] g_out_bias
+
+triangle_multiplicative_update.gradcheck  (1/1 distinct cases passed)
+    [ok ] incoming tiny
+
+attention_pair_bias  (7/7 distinct cases passed)
+    [ok ] bias=True M=2
+    [ok ] bias=True M=2 z_proj
+    [ok ] cached z_proj
+    [ok ] bias=False M=2
+    [ok ] bias=False M=2 z_proj
+    [ok ] torch.float16 fwd
+    [ok ] torch.bfloat16 fwd
+
+attention_pair_bias.bwd  (15/15 distinct cases passed)
+    [ok ] dsingle
+    [ok ] dpair
+    [ok ] w_ln_a
+    [ok ] b_ln_a
+    [ok ] w_proj_q
+    [ok ] b_proj_q
+    [ok ] w_proj_k
+    [ok ] w_proj_v
+    [ok ] w_proj_g
+    [ok ] w_proj_o
+    [ok ] w_proj_z
+    [ok ] w_ln_z
+    [ok ] b_ln_z
+    [ok ] b_proj_z
+    [ok ] b_proj_o
+
+triangle_attention  (7/7 distinct cases passed)
+    [ok ] no mask
+    [ok ] mask+scale
+    [ok ] kv_lengths
+    [ok ] aux lse
+    [ok ] aux max
+    [ok ] torch.float16 fwd
+    [ok ] torch.bfloat16 fwd
+
+triangle_attention.bwd  (4/4 distinct cases passed)
+    [ok ] dq
+    [ok ] dk
+    [ok ] dv
+    [ok ] dbias
+
+trimul_triangle_attention  (4/4 distinct cases passed)
+    [ok ] mask=False incoming=False
+    [ok ] mask=False incoming=True
+    [ok ] mask=True incoming=False
+    [ok ] mask=True incoming=True
+
+====================================================================================================
+CONNECTION MODE MATRIX (fused_tensor_product)
+====================================================================================================
+mode string   ConnectionModeT  int  fwd  bwd  gradchk core oracle
+u_u_u         UUU                0  PASS ok   PASS    PASS
+u_v_uv        UVUV               1  PASS ok   PASS    PASS
+u_uv_v        UUVV               2  PASS ok   PASS    PASS
+u__u          U1U1               3  PASS ok   PASS    PASS
+_v_v          1V1V               4  PASS ok   PASS    PASS
+u__u_u        UVU                9  PASS ok   PASS    PASS
+u__uw_w       U1W                7  PASS ok   PASS    PASS
+u__uv_v       U1W                7  PASS ok   PASS    PASS
+_v_vw_w       1VW                8  PASS ok   PASS    PASS
+u_v_uv_u      UVU                9  PASS ok   PASS    PASS
+u_v_uv_v      UVV               10  PASS ok   PASS    PASS
+u_u_uw_w      UUW               11  PASS ok   PASS    PASS
+u_v_uvw_w     UVW               12  PASS ok   PASS    PASS
+
+====================================================================================================
+TOTAL: 308 checks, 308 passed, 0 failed
+====================================================================================================

@@ -1,0 +1,468 @@
+{
+  "compile_host": {
+    "machine": "x86_64",
+    "python": "3.12.10",
+    "system": "Linux",
+    "timestamp_utc": "2026-09-09T02:47:55.041272+00:00",
+    "torch": "2.11.0+cpu"
+  },
+  "format": "cueq-apb-cutedsl-cubin-v1",
+  "generator": {
+    "file": "generate_cubins.py",
+    "sha256": "a6df9701f64be69a179579e26961ce6ae98ef684e396dd28d677c17fa3e85f5e"
+  },
+  "kernels": [
+    {
+      "cubin_bytes": 36824,
+      "cubin_sha256": "fd19a6f8b67602a90ead2a7342e917562fa04023c5becc2ffe5a5ae42201df41",
+      "cutlass_version": "4.7.0",
+      "dynamic_smem_bytes": 22272,
+      "kernel_attrs": {
+        "max_dynamic_shared_size_bytes": -1,
+        "non_portable_cluster_size_allowed": 1,
+        "preferred_shared_memory_carveout": 39
+      },
+      "kernel_symbol": "kernel_cutlass_pair_finalize_kernel_tensorptrf32gmemalign16o441_tensorptrbf16gmemalign16o441_tensorptrf32gmemalign16o441_tensorptrbf16gmemalign16odiv81_tensorptri8gmemalign16odiv81_tensor_0",
+      "launch_abi": "apb_block_sm100_kf_v1",
+      "launch_attributes": {
+        "2": 0,
+        "6": 0
+      },
+      "name": "pair_finalize",
+      "params": [
+        {
+          "align": 8,
+          "bytes": 16,
+          "host_type": "!llvm.struct<(ptr<1>, struct<(i32, struct<()>)>)>",
+          "index": 0,
+          "kind": "struct"
+        },
+        {
+          "align": 8,
+          "bytes": 16,
+          "host_type": "!llvm.struct<(ptr<1>, struct<(i32, struct<()>)>)>",
+          "index": 1,
+          "kind": "struct"
+        },
+        {
+          "align": 8,
+          "bytes": 16,
+          "host_type": "!llvm.struct<(ptr<1>, struct<(i32, struct<()>)>)>",
+          "index": 2,
+          "kind": "struct"
+        },
+        {
+          "align": 8,
+          "bytes": 16,
+          "host_type": "!llvm.struct<(ptr<1>, struct<(i32, struct<()>)>)>",
+          "index": 3,
+          "kind": "struct"
+        },
+        {
+          "align": 8,
+          "bytes": 16,
+          "host_type": "!llvm.struct<(ptr<1>, struct<(i32, struct<()>)>)>",
+          "index": 4,
+          "kind": "struct"
+        },
+        {
+          "align": 8,
+          "bytes": 16,
+          "host_type": "!llvm.struct<(ptr<1>, struct<(i32, struct<()>)>)>",
+          "index": 5,
+          "kind": "struct"
+        },
+        {
+          "align": 8,
+          "bytes": 16,
+          "host_type": "!llvm.struct<(ptr<1>, struct<(i32, struct<()>)>)>",
+          "index": 6,
+          "kind": "struct"
+        },
+        {
+          "align": 4,
+          "bytes": 4,
+          "host_type": "i32",
+          "index": 7,
+          "kind": "u32"
+        },
+        {
+          "align": 4,
+          "bytes": 4,
+          "host_type": "i32",
+          "index": 8,
+          "kind": "u32"
+        }
+      ],
+      "pdl": false,
+      "ptx_directives": {
+        "maxntid": [
+          128,
+          1,
+          1
+        ],
+        "minnctapersm": [
+          4
+        ]
+      },
+      "ptx_sha256": "241430844fd7d1341b15337a8392ff11f97a51eac24c208b007fb4e52df3c9b1",
+      "sm100_max_shared_memory_per_multiprocessor": 233472,
+      "target_arch": "sm_100a",
+      "target_sm": 100,
+      "variant_id": "553439046cb1b0ad0b63"
+    },
+    {
+      "cubin_bytes": 9688,
+      "cubin_sha256": "d56d653feae75cdbc04be59158108e8dc6bf9856408876d396b08231a59db57b",
+      "cutlass_version": "4.7.0",
+      "dynamic_smem_bytes": 0,
+      "kernel_attrs": {
+        "max_dynamic_shared_size_bytes": -1,
+        "non_portable_cluster_size_allowed": 1
+      },
+      "kernel_symbol": "kernel_cutlass_single_rms_kernel_tensorptrf32gmemalign16o441_tensorptrf32gmemalign16odiv81_tensorptrbf16gmemalign16o441__0",
+      "launch_abi": "apb_block_sm100_kf_v1",
+      "launch_attributes": {
+        "2": 0,
+        "6": 0
+      },
+      "name": "single_rms",
+      "params": [
+        {
+          "align": 8,
+          "bytes": 16,
+          "host_type": "!llvm.struct<(ptr<1>, struct<(i32, struct<()>)>)>",
+          "index": 0,
+          "kind": "struct"
+        },
+        {
+          "align": 8,
+          "bytes": 16,
+          "host_type": "!llvm.struct<(ptr<1>, struct<(i32, struct<()>)>)>",
+          "index": 1,
+          "kind": "struct"
+        },
+        {
+          "align": 8,
+          "bytes": 16,
+          "host_type": "!llvm.struct<(ptr<1>, struct<(i32, struct<()>)>)>",
+          "index": 2,
+          "kind": "struct"
+        },
+        {
+          "align": 4,
+          "bytes": 4,
+          "host_type": "i32",
+          "index": 3,
+          "kind": "u32"
+        }
+      ],
+      "pdl": false,
+      "ptx_directives": {
+        "reqntid": [
+          256,
+          1,
+          1
+        ]
+      },
+      "ptx_sha256": "85ad36a5173e730909b16c22c9746b041010efae52e5ca086c06f5dd755ba06d",
+      "sm100_max_shared_memory_per_multiprocessor": 233472,
+      "target_arch": "sm_100a",
+      "target_sm": 100,
+      "variant_id": "b7949f0d9e460670f910"
+    },
+    {
+      "cubin_bytes": 52320,
+      "cubin_sha256": "fa49f96996f91690bed9fd2ec146b23835dc57b400588f78ea801755e239525c",
+      "cutlass_version": "4.7.0",
+      "dynamic_smem_bytes": 98304,
+      "kernel_attrs": {
+        "max_dynamic_shared_size_bytes": -1,
+        "non_portable_cluster_size_allowed": 1
+      },
+      "kernel_symbol": "kernel_cutlass_gemm_kernel_tensorptrbf16gmemalign16o7687681_tensorptrbf16gmemalign16o30727687681_tensorptrf32gmemalign16o64307201_tensorptrbf16gmemalign16o307230721_S333o0o886416451210_Ti_0",
+      "launch_abi": "apb_block_sm100_kf_v1",
+      "launch_attributes": {
+        "2": 0,
+        "6": 1
+      },
+      "name": "gemm_qkv_gate",
+      "params": [
+        {
+          "align": 8,
+          "bytes": 16,
+          "host_type": "!llvm.struct<(ptr<1>, struct<(i32, struct<()>)>)>",
+          "index": 0,
+          "kind": "struct"
+        },
+        {
+          "align": 8,
+          "bytes": 8,
+          "host_type": "!llvm.struct<(ptr<1>, struct<(struct<()>, struct<()>)>)>",
+          "index": 1,
+          "kind": "struct"
+        },
+        {
+          "align": 8,
+          "bytes": 8,
+          "host_type": "!llvm.struct<(ptr<1>, struct<(struct<()>, struct<()>)>)>",
+          "index": 2,
+          "kind": "struct"
+        },
+        {
+          "align": 8,
+          "bytes": 16,
+          "host_type": "!llvm.struct<(ptr<1>, struct<(i32, struct<()>)>)>",
+          "index": 3,
+          "kind": "struct"
+        }
+      ],
+      "pdl": true,
+      "ptx_directives": {
+        "reqntid": [
+          128,
+          1,
+          1
+        ]
+      },
+      "ptx_sha256": "620c85594b732b9837184b6c30b9852964d213fb8e34c379d67bbeb420263dff",
+      "sm100_max_shared_memory_per_multiprocessor": 233472,
+      "target_arch": "sm_100a",
+      "target_sm": 100,
+      "variant_id": "bf2f22c63b249f85f878"
+    },
+    {
+      "cubin_bytes": 13880,
+      "cubin_sha256": "1b523b6a1609487fd87f8dcf2b3e642ec1dd1afa4a486bad00737b07b23c1244",
+      "cutlass_version": "4.7.0",
+      "dynamic_smem_bytes": 0,
+      "kernel_attrs": {
+        "max_dynamic_shared_size_bytes": -1,
+        "non_portable_cluster_size_allowed": 1
+      },
+      "kernel_symbol": "kernel_cutlass_qkv_kernel_tensorptrbf16gmemalign16o881_tensorptrf32gmemalign16odiv81_tensorptrf32gmemalign16odiv81_tensorptrbf16gmemalign16o881_tensorptrbf16gmemalign16o881___0",
+      "launch_abi": "apb_block_sm100_kf_v1",
+      "launch_attributes": {
+        "2": 0,
+        "6": 1
+      },
+      "name": "qkv",
+      "params": [
+        {
+          "align": 8,
+          "bytes": 16,
+          "host_type": "!llvm.struct<(ptr<1>, struct<(i32, struct<()>)>)>",
+          "index": 0,
+          "kind": "struct"
+        },
+        {
+          "align": 8,
+          "bytes": 16,
+          "host_type": "!llvm.struct<(ptr<1>, struct<(i32, struct<()>)>)>",
+          "index": 1,
+          "kind": "struct"
+        },
+        {
+          "align": 8,
+          "bytes": 16,
+          "host_type": "!llvm.struct<(ptr<1>, struct<(i32, struct<()>)>)>",
+          "index": 2,
+          "kind": "struct"
+        },
+        {
+          "align": 8,
+          "bytes": 16,
+          "host_type": "!llvm.struct<(ptr<1>, struct<(i32, struct<()>)>)>",
+          "index": 3,
+          "kind": "struct"
+        },
+        {
+          "align": 8,
+          "bytes": 16,
+          "host_type": "!llvm.struct<(ptr<1>, struct<(i32, struct<()>)>)>",
+          "index": 4,
+          "kind": "struct"
+        },
+        {
+          "align": 4,
+          "bytes": 4,
+          "host_type": "i32",
+          "index": 5,
+          "kind": "u32"
+        },
+        {
+          "align": 4,
+          "bytes": 4,
+          "host_type": "i32",
+          "index": 6,
+          "kind": "u32"
+        }
+      ],
+      "pdl": true,
+      "ptx_directives": {
+        "reqntid": [
+          32,
+          1,
+          1
+        ]
+      },
+      "ptx_sha256": "1f4b1b42df13a5b62d95efd2a4c3a489c9fd6a3653e043ab0be1cccdb0ef5993",
+      "sm100_max_shared_memory_per_multiprocessor": 233472,
+      "target_arch": "sm_100a",
+      "target_sm": 100,
+      "variant_id": "b11e08e01854c4dc84d8"
+    },
+    {
+      "cubin_bytes": 35872,
+      "cubin_sha256": "9086f7aaae362414939a88620406a9b32d55fa3a59481af676e21e44da17b532",
+      "cutlass_version": "4.7.0",
+      "dynamic_smem_bytes": 59392,
+      "kernel_attrs": {
+        "max_dynamic_shared_size_bytes": -1,
+        "non_portable_cluster_size_allowed": 1
+      },
+      "kernel_symbol": "kernel_cutlass_attn_kernel_tensorptrbf16gmemalign16o12div6464div8div8641_tensorptrbf16gmemalign16o12div6464div8div8641_tensorptrbf16gmemalign16o12div6464div86430721_tensorptrbf16gmemalign_0",
+      "launch_abi": "apb_block_sm100_kf_v1",
+      "launch_attributes": {
+        "2": 0,
+        "6": 1
+      },
+      "name": "attn",
+      "params": [
+        {
+          "align": 8,
+          "bytes": 24,
+          "host_type": "!llvm.struct<(ptr<1>, struct<(struct<(i32, i32)>, struct<(i32, i32)>)>)>",
+          "index": 0,
+          "kind": "struct"
+        },
+        {
+          "align": 8,
+          "bytes": 24,
+          "host_type": "!llvm.struct<(ptr<1>, struct<(struct<(i32, i32)>, struct<(i32, i32)>)>)>",
+          "index": 1,
+          "kind": "struct"
+        },
+        {
+          "align": 8,
+          "bytes": 24,
+          "host_type": "!llvm.struct<(ptr<1>, struct<(struct<(i32, i32)>, i32)>)>",
+          "index": 2,
+          "kind": "struct"
+        },
+        {
+          "align": 8,
+          "bytes": 32,
+          "host_type": "!llvm.struct<(ptr<1>, struct<(struct<(i32, i32, i32)>, struct<(i32, i32, i32)>)>)>",
+          "index": 3,
+          "kind": "struct"
+        },
+        {
+          "align": 8,
+          "bytes": 24,
+          "host_type": "!llvm.struct<(ptr<1>, struct<(struct<(i32, i32)>, i32)>)>",
+          "index": 4,
+          "kind": "struct"
+        },
+        {
+          "align": 8,
+          "bytes": 24,
+          "host_type": "!llvm.struct<(ptr<1>, struct<(struct<(i32, i32)>, i32)>)>",
+          "index": 5,
+          "kind": "struct"
+        },
+        {
+          "align": 4,
+          "bytes": 4,
+          "host_type": "i32",
+          "index": 6,
+          "kind": "u32"
+        },
+        {
+          "align": 4,
+          "bytes": 4,
+          "host_type": "f32",
+          "index": 7,
+          "kind": "f32"
+        }
+      ],
+      "pdl": true,
+      "ptx_directives": {
+        "reqntid": [
+          128,
+          1,
+          1
+        ]
+      },
+      "ptx_sha256": "805b8133131ac443a25fae03da4f64e76ed0dba3b6e69cc30b292b91359615fa",
+      "sm100_max_shared_memory_per_multiprocessor": 233472,
+      "target_arch": "sm_100a",
+      "target_sm": 100,
+      "variant_id": "1cf5c3928a1fd8b62e81"
+    },
+    {
+      "cubin_bytes": 40288,
+      "cubin_sha256": "97b70cfe02f3c027a0cf1d26a9cea95435fff23c7b2a67dcaa048ad1aef10ccd",
+      "cutlass_version": "4.7.0",
+      "dynamic_smem_bytes": 98304,
+      "kernel_attrs": {
+        "max_dynamic_shared_size_bytes": -1,
+        "non_portable_cluster_size_allowed": 1
+      },
+      "kernel_symbol": "kernel_cutlass_gemm_kernel_tensorptrbf16gmemalign16o7687681_tensorptrbf16gmemalign16o7687687681_tensorptrf32gmemalign16o6476801_tensorptrbf16gmemalign16o7687681_S333o0o886416451210_TiledC_0",
+      "launch_abi": "apb_block_sm100_kf_v1",
+      "launch_attributes": {
+        "2": 0,
+        "6": 1
+      },
+      "name": "gemm_out",
+      "params": [
+        {
+          "align": 8,
+          "bytes": 16,
+          "host_type": "!llvm.struct<(ptr<1>, struct<(i32, struct<()>)>)>",
+          "index": 0,
+          "kind": "struct"
+        },
+        {
+          "align": 8,
+          "bytes": 8,
+          "host_type": "!llvm.struct<(ptr<1>, struct<(struct<()>, struct<()>)>)>",
+          "index": 1,
+          "kind": "struct"
+        },
+        {
+          "align": 8,
+          "bytes": 8,
+          "host_type": "!llvm.struct<(ptr<1>, struct<(struct<()>, struct<()>)>)>",
+          "index": 2,
+          "kind": "struct"
+        },
+        {
+          "align": 8,
+          "bytes": 16,
+          "host_type": "!llvm.struct<(ptr<1>, struct<(i32, struct<()>)>)>",
+          "index": 3,
+          "kind": "struct"
+        }
+      ],
+      "pdl": true,
+      "ptx_directives": {
+        "reqntid": [
+          128,
+          1,
+          1
+        ]
+      },
+      "ptx_sha256": "146deb8180b76a8b4ccda8a3898e91e2a8bde1f91311cf8f630afd661ddaf101",
+      "sm100_max_shared_memory_per_multiprocessor": 233472,
+      "target_arch": "sm_100a",
+      "target_sm": 100,
+      "variant_id": "530eccd590a2928b75a5"
+    }
+  ],
+  "source": {
+    "file": "apb_block_sm100_cutedsl.py",
+    "sha256": "e9060c41e4af156a3e1b6132353fd0a0046c118c70fe3695d4d938396354674b"
+  }
+}

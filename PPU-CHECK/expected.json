@@ -1,0 +1,33 @@
+{
+  "kit_version": "1.0",
+  "built_for": "cuequivariance-ops 0.14.0 (cu13) / cuequivariance-ops-torch 0.14.0",
+  "wheels": {
+    "cuequivariance_ops_cu13-0.14.0-py3-none-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": "ac5b0394d71200874667fa0273e3da3acdec2f019de9489c1fff1ba583ffe0d8",
+    "cuequivariance_ops_torch_cu13-0.14.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": "d39ee13a1205574df7882c5abdf815f9a12bc5f43e8191f1e0123145820506cf"
+  },
+  "expected": {
+    "libcue_ops_exported_symbols": 109,
+    "kernel_symbols_in_original_fatbin": 998,
+    "reconstructed_kernel_counts": {
+      "fused_tensor_product.cu": 165,
+      "segmented_transpose.cu": 34,
+      "indexed_linear.cu": 1
+    },
+    "reconstructed_exported_entries": 34,
+    "abi_smoke": "exit 0, 'missing 0 critical' (74 optional: cudnn_fmha 443 个 + std:: 弱实例)",
+    "tp_gpu_conformance": "prints 'RESULT: PASS', exit 0",
+    "uniform1d_generator": "prints 'RESULT: PASS'",
+    "torch_fallback": "308 checks, 0 failed (CPU, 不需要 PPU)"
+  },
+  "hard_requirements": {
+    "warp_size": 32,
+    "cuda_api_compat": ">= 12.x (SAIL SDK 2.1 claims CUDA 13.0 APIs)",
+    "fp32_accumulate": "kernels accumulate in MathT=float for fp16/bf16 storage",
+    "zerofill_outputs": "fused_tensor_product_* accumulates into the output; the shipped 0.14.0 API requires the caller to zero it (our port also zeroes defensively)"
+  },
+  "known_ppu_deviations": [
+    "inline-PTX L2 eviction hints are ignored (kc_port.h drops them)",
+    "f16/bf16 atomicAdd may fall back to CAS: bwd numerics will differ in the last bits",
+    "FP32 GEMM via acBLAS uses tensor cores by default: export PPU_FP32_TENSOR_OVERRIDE=0 for strict FP32-FMA behaviour"
+  ]
+}

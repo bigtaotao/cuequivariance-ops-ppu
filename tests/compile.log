@@ -1,0 +1,41 @@
+compile_check.sh -- 2026-12-10T11:38:25Z
+nvcc:   Cuda compilation tools, release 13.5, V13.5.79
+archs:  90 80
+root:   /home/lyt/work/cueq/portkit
+
+=== arch sm_90 ===
+$ nvcc -std=c++17 -ptx -arch=sm_90 -I /home/lyt/work/cueq/portkit/src/native/include -I /home/lyt/work/cueq/portkit/src/native/include/equivariance -I /home/lyt/work/cueq/portkit/src/native/src src/native/src/fused_tensor_product.cu -o /home/lyt/work/cueq/portkit/build/compile_check/fused_tensor_product_sm90.ptx
+  OK   fused_tensor_product                      14480 ms   3894719 bytes  165 kernels
+
+$ nvcc -std=c++17 -ptx -arch=sm_90 -I /home/lyt/work/cueq/portkit/src/native/include -I /home/lyt/work/cueq/portkit/src/native/include/equivariance -I /home/lyt/work/cueq/portkit/src/native/src src/native/src/segmented_transpose.cu -o /home/lyt/work/cueq/portkit/build/compile_check/segmented_transpose_sm90.ptx
+  OK   segmented_transpose                        1333 ms    178905 bytes   34 kernels
+
+$ nvcc -std=c++17 -ptx -arch=sm_90 -I /home/lyt/work/cueq/portkit/src/native/include -I /home/lyt/work/cueq/portkit/src/native/include/equivariance -I /home/lyt/work/cueq/portkit/src/native/src src/native/src/indexed_linear.cu -o /home/lyt/work/cueq/portkit/build/compile_check/indexed_linear_sm90.ptx
+/home/lyt/work/cueq/portkit/src/native/include/equivariance/indexed_linear.hh(15): remark #20200-D: #pragma message: "indexed_linear functions require cuBLAS support. Set CUEQUIVARIANCE_OPS_WITH_CUBLAS=1 environment variable before building to enable indexed_linear functionality. When cuBLAS is disabled, indexed_linear functions will return error codes."
+  #pragma message( "indexed_linear functions require cuBLAS support. Set CUEQUIVARIANCE_OPS_WITH_CUBLAS=1 environment variable before building to enable indexed_linear functionality. When cuBLAS is disabled, indexed_linear functions will return error codes.")
+                                                                                                                                                                                                                                                                   ^
+
+  OK   indexed_linear                              730 ms     27071 bytes    1 kernels
+
+$ nvcc -std=c++17 -ptx -arch=sm_90 -I /home/lyt/work/cueq/portkit/src/native/include -I /home/lyt/work/cueq/portkit/src/native/include/equivariance -I /home/lyt/work/cueq/portkit/src/native/src src/native/src/uniform1d_reference.cu -o /home/lyt/work/cueq/portkit/build/compile_check/uniform1d_reference_sm90.ptx
+  OK   uniform1d_reference                         615 ms       201 bytes    0 kernels
+
+=== arch sm_80 ===
+$ nvcc -std=c++17 -ptx -arch=sm_80 -I /home/lyt/work/cueq/portkit/src/native/include -I /home/lyt/work/cueq/portkit/src/native/include/equivariance -I /home/lyt/work/cueq/portkit/src/native/src src/native/src/fused_tensor_product.cu -o /home/lyt/work/cueq/portkit/build/compile_check/fused_tensor_product_sm80.ptx
+  OK   fused_tensor_product                      14134 ms   3894373 bytes  165 kernels
+
+$ nvcc -std=c++17 -ptx -arch=sm_80 -I /home/lyt/work/cueq/portkit/src/native/include -I /home/lyt/work/cueq/portkit/src/native/include/equivariance -I /home/lyt/work/cueq/portkit/src/native/src src/native/src/segmented_transpose.cu -o /home/lyt/work/cueq/portkit/build/compile_check/segmented_transpose_sm80.ptx
+  OK   segmented_transpose                        1243 ms    178905 bytes   34 kernels
+
+$ nvcc -std=c++17 -ptx -arch=sm_80 -I /home/lyt/work/cueq/portkit/src/native/include -I /home/lyt/work/cueq/portkit/src/native/include/equivariance -I /home/lyt/work/cueq/portkit/src/native/src src/native/src/indexed_linear.cu -o /home/lyt/work/cueq/portkit/build/compile_check/indexed_linear_sm80.ptx
+/home/lyt/work/cueq/portkit/src/native/include/equivariance/indexed_linear.hh(15): remark #20200-D: #pragma message: "indexed_linear functions require cuBLAS support. Set CUEQUIVARIANCE_OPS_WITH_CUBLAS=1 environment variable before building to enable indexed_linear functionality. When cuBLAS is disabled, indexed_linear functions will return error codes."
+  #pragma message( "indexed_linear functions require cuBLAS support. Set CUEQUIVARIANCE_OPS_WITH_CUBLAS=1 environment variable before building to enable indexed_linear functionality. When cuBLAS is disabled, indexed_linear functions will return error codes.")
+                                                                                                                                                                                                                                                                   ^
+
+  OK   indexed_linear                              728 ms     27071 bytes    1 kernels
+
+$ nvcc -std=c++17 -ptx -arch=sm_80 -I /home/lyt/work/cueq/portkit/src/native/include -I /home/lyt/work/cueq/portkit/src/native/include/equivariance -I /home/lyt/work/cueq/portkit/src/native/src src/native/src/uniform1d_reference.cu -o /home/lyt/work/cueq/portkit/build/compile_check/uniform1d_reference_sm80.ptx
+  OK   uniform1d_reference                         590 ms       201 bytes    0 kernels
+
+----------------------------------------------------------------
+summary: 8 target(s) OK, 0 target(s) FAILED

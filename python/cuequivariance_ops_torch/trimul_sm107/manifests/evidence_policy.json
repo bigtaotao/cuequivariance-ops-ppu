@@ -1,0 +1,83 @@
+{
+ "schema": "trimul-sm107-evidence-policy/11",
+ "obligation_scopes": {
+  "verify_hash": {"level": "class", "forms": ["eager", "graph"], "transfer": {"within_backend": false}},
+  "racecheck": {"level": "stage_instance", "forms": ["eager"], "transfer": {"within_backend": true}},
+  "synccheck": {"level": "stage_instance", "forms": ["eager"], "transfer": {"within_backend": true}},
+  "memcheck_bitwise": {"level": "stage_instance", "forms": ["eager", "graph"], "transfer": {"within_backend": true}},
+  "resource": {"level": "key", "forms": [], "transfer": {"within_backend": true}},
+  "stress": {"level": "class", "forms": ["graph"], "transfer": {"within_backend": true}},
+  "ab_locked_forward": {"level": "timing_cells", "forms": ["graph"], "transfer": {"within_backend": false}}
+ },
+ "failure_resolution": {
+  "unit": "the same key, kernel chain, cell, obligation, execution form, stage, signature, mask and adversarial input; for the timing obligations the same comparison and a verdict that comparison permits at the class (passed or waived; a retention's not applicable at an exempt row) of the accepted timing policy under its regime, a timing failure deciding only where its comparison is required",
+  "by_scope_level": {"stage_instance": "pass_counted_for_artifact", "class": "direct_pass_on_artifact", "key": "direct_pass_on_artifact", "timing_cells": "direct_pass_on_artifact"},
+  "waiver_resolves": false,
+  "no_artifact": "direct_pass_on_any_named_artifact"
+ },
+ "timing_cells": "the gate-cell manifest's ab_locked_* cells; a class without one has no timing requirement",
+ "verification_envelope": {
+  "dtype": "bf16",
+  "bound": "ratio<=1.30,floor=2e-3,abs<0.015",
+  "superseded": ["ratio<=1.25,floor=2e-3,abs<0.015"],
+  "derivation": "the ratio bound is the observed maximum of the pooled kernel-to-reference error ratio (the kernel's relative L2 against the FP32 / FP64 reference over the bf16 reference's) across every verification and stress record with a stored pair, plus a 3 % margin rounded up to 0.05: the pool of 2026-10-31 holds 29,100 records -> 8,698 distinct cell measurements (about 4,350 distinct instances; the JIT / native twins are bitwise) over [128,128], [256,256], [384,256], [512,512] and the generic widths, seeds 1729-1732; mean 0.952, std 0.062, p99 1.107, p99.9 1.183, maximum 1.2547 (the [128,128] B1 N1962 bias-off instance in both directions; 0.97-1.11 under three other seeds); the tail is instance-specific (seed x shape) and heavier than normal (a normal fit expects 0.007 records above 1.25, 4 observed); 1.2547 x 1.03 = 1.292 -> 1.30, 5.6 sigma above the pooled mean; the floor (2e-3) and absolute (0.015) terms are unchanged",
+  "re_derivation": "tools/trimul_sm107/envelope_ratios.py over the record files of every width lane (correctness.kernel_error / baseline_error rel_l2) and the receipt ledgers (the pair in a row's notes), deduplicated per (width, backend, mode, seed, cell, key, pair), cells with a direction and bias state only; a wider pool re-derives the bound as its maximum + 3 % rounded up to 0.05, and the constant in ledger.py moves with it -- the number is never edited by hand; the pooled data of the derivation is retained with the evidence (the pool's rows, re-read by envelope_ratios.py --pool), and the same report states the sensitivity per production width (`sensitivity_by_width`), refusing a pool without a measurement of one",
+  "sensitivity": "measured under the full predicate (both relative L2 errors below the absolute bound 0.015, the kernel's at most 1.30 x the bf16 reference's or the floor 2e-3; envelope_ratios.py --envelope, the sensitivity block of the retained pool) over the 8,698 pooled measurements, where neither the floor nor the absolute bound binds a measurement (reference rel_l2 0.0029-0.0052, kernel 0.0018-0.0052): a systematic 1.2x inflation of the kernel's error fails 2.8 % of measurements, 1.3x 20.4 %, 1.5x 91.9 % (at the superseded 1.25: 7.6 % / 42.7 % / 98.1 %); the smallest inflation the bound detects per measurement is min 1.036 (at the pooled maximum ratio 1.2547), p10 1.259, median 1.368, p90 1.486, max 2.130 (at the pooled minimum 0.610); these are the bound's limits over the pool -- no class-level admission probability is claimed: a class's measurements are not independent and no class outcome under an inflation was measured",
+  "alternative_considered": "a fixed multi-seed re-verification of a cell over the bound (every seed of a fixed set must pass, per-seed record): it passes the N1962 pair (0.97-1.11 under seeds 1730-1732) but adds a second mechanism for a tail the margin already covers -- not adopted",
+  "sensitivity_by_width": {
+   "128x128": {"measurements": 1452, "instances": 680, "seeds": [1729, 1730, 1731, 1732], "unseeded": 62, "max_ratio": 1.2547, "derived_bound": 1.3, "floor_binding": 0, "abs_binding": 0, "rejected": {"1.2": 0.066, "1.3": 0.282, "1.5": 0.933}, "detection_limit": {"min": 1.036, "p10": 1.218, "median": 1.361, "p90": 1.475, "max": 1.595}, "weakly_sensitive": false},
+   "256x256": {"measurements": 5940, "instances": 1278, "seeds": [], "unseeded": 5940, "max_ratio": 1.1281, "derived_bound": 1.2, "floor_binding": 0, "abs_binding": 0, "rejected": {"1.2": 0.016, "1.3": 0.164, "1.5": 0.904}, "detection_limit": {"min": 1.152, "p10": 1.275, "median": 1.378, "p90": 1.496, "max": 2.13}, "weakly_sensitive": false},
+   "384x256": {"measurements": 210, "instances": 110, "seeds": [1729], "unseeded": 11, "max_ratio": 1.066, "derived_bound": 1.1, "floor_binding": 0, "abs_binding": 0, "rejected": {"1.2": 0.0, "1.3": 0.148, "1.5": 0.99}, "detection_limit": {"min": 1.22, "p10": 1.276, "median": 1.346, "p90": 1.432, "max": 1.51}, "weakly_sensitive": false},
+   "512x512": {"measurements": 972, "instances": 486, "seeds": [1729], "unseeded": 0, "max_ratio": 1.1367, "derived_bound": 1.2, "floor_binding": 0, "abs_binding": 0, "rejected": {"1.2": 0.037, "1.3": 0.333, "1.5": 0.996}, "detection_limit": {"min": 1.144, "p10": 1.241, "median": 1.329, "p90": 1.411, "max": 1.512}, "weakly_sensitive": false}
+  },
+  "superseded_receipts": "a receipt judged under a superseded envelope is admitted: a pass is a pass under the current bound (monotone, it keeps its envelope string); a failure is re-judged under the current numeric terms only when its notes carry the stored pair -- finite, failing the superseded terms and passing the current ones -- AND preserve every other condition of its gate as passed (replay_stable=True and the positive control rejected=True for a verify row; stress_equals_validated=True besides for a stress row) with no recorded False anywhere in the notes; it then carries the current envelope string; otherwise the failure stands until a fresh passing receipt"
+ },
+ "waivers": [],
+ "exclusions": [],
+ "timing_acceptance": {
+  "regime": "lock",
+  "timing_policy_sha256": "86f385bf0610da203ae718870df7a3adf781a1f655322404123e4376e315f695",
+  "decided_by": "the user's decision of 2026-11-01",
+  "comparisons": [
+   {"name": "native_vs_jit", "widths": [[128, 128], [256, 256], [384, 256], [512, 512]], "candidate_backend": "native"},
+   {"name": "c256_vs_929", "widths": [[256, 256]], "candidate_backend": "native"},
+   {"name": "store_topology", "widths": [[128, 128], [256, 256], [384, 256], [512, 512]], "candidate_backend": "jit", "store_mode": "tma_box", "rows": ["CON_1CTA_128", "CON_PAIR_192", "CON_PAIR_256", "CON_PAIR_256_DEEP"], "exempt_rows": ["CON_PAIR_256_DEEP_PER_WARP"]}
+  ],
+  "status": "decided: the timing policy whose verdict records the timing obligations count (schema trimul-sm107-timing-policy/1 -- the regimes' clock windows, the comparisons with their bounds and A/A limits, the retention rule, the named waivers; the builds are a separate arms file), by its sha256, its verdicts taken under the regime named here; a verdict of another timing policy or regime meets nothing; a timing cell requires a meeting verdict of every comparison listed for it (`comparisons`: of a listed width, under the required scope of its candidate's backend, of the stated store mode and, where rows are stated, contraction row -- passed or waived; at an exempt row, where the candidate already is the baseline's topology, a retention's not_applicable alone)"
+ },
+ "stress_substitutes": {
+  "protocol": "two_sets_two_buffers",
+  "reason": "at [384, 256] B16 N2040 / N2047 the full stress protocol (two input sets, an output buffer per set, back-to-back graph replays) needs 288.25 / 290.25 GiB with the harness's 2 GiB margin, above the 277.99 GiB free on the device of record; B15 is the largest batch at which it fits (270.36 / 272.24 GiB) -- one route cell class with the bound cell, at the same N, direction, bias state and store mode -- and it ran there (N2047: 1,000 graph replays passed, 0.710 s per replay, measured peak 270.3 GiB). The bound cell keeps its verify obligation at B16: the chunked FP64 reference, the twin and the replay stability fit there (264.32 / 266.15 GiB)",
+  "authority": "the user's decision of 2026-10-31",
+  "bindings": [
+   {"key": "384_256_0_0_1_256_0_0_0", "cell": {"B": 16, "N": 2047, "direction": "incoming", "bias": [0, 0, 0]}, "substitute_B": 15},
+   {"key": "384_256_0_0_1_256_0_0_1", "cell": {"B": 16, "N": 2047, "direction": "incoming", "bias": [0, 0, 1]}, "substitute_B": 15},
+   {"key": "384_256_0_0_1_256_0_1_0", "cell": {"B": 16, "N": 2047, "direction": "incoming", "bias": [0, 1, 0]}, "substitute_B": 15},
+   {"key": "384_256_0_0_1_256_0_1_1", "cell": {"B": 16, "N": 2047, "direction": "incoming", "bias": [0, 1, 1]}, "substitute_B": 15},
+   {"key": "384_256_0_0_1_256_1_0_0", "cell": {"B": 16, "N": 2040, "direction": "incoming", "bias": [0, 0, 0]}, "substitute_B": 15},
+   {"key": "384_256_0_0_1_256_1_0_1", "cell": {"B": 16, "N": 2040, "direction": "incoming", "bias": [0, 0, 1]}, "substitute_B": 15},
+   {"key": "384_256_0_0_1_256_1_1_0", "cell": {"B": 16, "N": 2040, "direction": "incoming", "bias": [0, 1, 0]}, "substitute_B": 15},
+   {"key": "384_256_0_0_1_256_1_1_1", "cell": {"B": 16, "N": 2040, "direction": "incoming", "bias": [0, 1, 1]}, "substitute_B": 15},
+   {"key": "384_256_0_1_1_256_0_0_0", "cell": {"B": 16, "N": 2047, "direction": "outgoing", "bias": [0, 0, 0]}, "substitute_B": 15},
+   {"key": "384_256_0_1_1_256_0_0_1", "cell": {"B": 16, "N": 2047, "direction": "outgoing", "bias": [0, 0, 1]}, "substitute_B": 15},
+   {"key": "384_256_0_1_1_256_0_1_0", "cell": {"B": 16, "N": 2047, "direction": "outgoing", "bias": [0, 1, 0]}, "substitute_B": 15},
+   {"key": "384_256_0_1_1_256_0_1_1", "cell": {"B": 16, "N": 2047, "direction": "outgoing", "bias": [0, 1, 1]}, "substitute_B": 15},
+   {"key": "384_256_0_1_1_256_1_0_0", "cell": {"B": 16, "N": 2040, "direction": "outgoing", "bias": [0, 0, 0]}, "substitute_B": 15},
+   {"key": "384_256_0_1_1_256_1_0_1", "cell": {"B": 16, "N": 2040, "direction": "outgoing", "bias": [0, 0, 1]}, "substitute_B": 15},
+   {"key": "384_256_0_1_1_256_1_1_0", "cell": {"B": 16, "N": 2040, "direction": "outgoing", "bias": [0, 1, 0]}, "substitute_B": 15},
+   {"key": "384_256_0_1_1_256_1_1_1", "cell": {"B": 16, "N": 2040, "direction": "outgoing", "bias": [0, 1, 1]}, "substitute_B": 15},
+   {"key": "384_256_1_0_1_256_0_1_1", "cell": {"B": 16, "N": 2047, "direction": "incoming", "bias": [1, 1, 1]}, "substitute_B": 15},
+   {"key": "384_256_1_0_1_256_1_1_1", "cell": {"B": 16, "N": 2040, "direction": "incoming", "bias": [1, 1, 1]}, "substitute_B": 15},
+   {"key": "384_256_1_1_1_256_0_1_1", "cell": {"B": 16, "N": 2047, "direction": "outgoing", "bias": [1, 1, 1]}, "substitute_B": 15},
+   {"key": "384_256_1_1_1_256_1_1_1", "cell": {"B": 16, "N": 2040, "direction": "outgoing", "bias": [1, 1, 1]}, "substitute_B": 15}
+  ]
+ },
+ "reference_evidence": {
+  "reference_modes": {
+   "rule": "the verify obligation keeps an independent numerical check on every cell through one of three reference tiers, chosen per cell by the reference's memory model (the whole reference holds B N^2 (2C + 4D) x 8 B live, its first allocation B N^2 C x 8 B): `full` where that fits beside the kernel's working set; else `chunked` (--reference chunked --chunk-rows 128: the FP64 reference and the bf16 baseline per batch element and row block with the element's right plane resident, the errors accumulated over the chunks so the envelope is the whole output's; the record states reference_scope.kind = chunked; a larger R only saves launches); else `batch_slice` with --mode hash (both backends, eager and replays, the bitwise twin, replay stability) plus the envelope on one batch slice per input set (set A the first n batches, set B the last n; reference_scope.kind = batch_slice). The bitwise compare of the alternating input sets and the positive control are the same in every tier; each input set has its own reference, baseline and sensitivity control.",
+   "chunked_cells": {"[512, 512]": "B16 at N >= 568 (whole reference 19.7 / 118 GiB at N568, 126.6 / 767 GiB at N1447; chunked R = 128: 4.0 and 16.3 GiB)", "[128, 128]": "B16 at N 2888 / 2894 / 2895 (whole reference 127.8 / 767 GiB; chunked R = 128: 13.2 GiB)"},
+   "batch_slice_cells": "none known: every oversized cell's right plane fits the chunked tier",
+   "memory_note": "N >= 1440 runs under PYTORCH_CUDA_ALLOC_CONF=expandable_segments"
+  }
+ }
+}

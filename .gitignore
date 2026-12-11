@@ -1,0 +1,15 @@
+# Build intermediates & staging (recreated by build_ppu_wheels.sh)
+build/
+
+# Upstream NVIDIA wheel dumps / PTX / SASS disassembly (not redistributed in git)
+decomp/
+
+# Python / C++ build artifacts
+**/__pycache__/
+*.py[cod]
+*.o
+*.a
+*.so
+*.so.*
+*.egg-info/
+.pytest_cache/

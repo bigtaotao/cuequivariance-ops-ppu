@@ -1,0 +1,13 @@
+jax
+torch
+sphinx
+nvidia-sphinx-theme
+autodocsumm
+myst-parser
+ipykernel
+matplotlib
+jupyter-sphinx
+e3nn
+flax
+graphviz
+sphinx-design

@@ -1,0 +1,74 @@
+{
+  "format": "cueq-trimul-dual-gemm-sm90-cubin-v1",
+  "generator_sha256": "2d3e2381d791d1f9c4823814742edf8eef74d464b0c2f5a1232b5f7b46dbd431",
+  "kernel": {
+    "K": 384,
+    "block": [
+      384,
+      1,
+      1
+    ],
+    "cluster": [
+      1,
+      1,
+      1
+    ],
+    "cluster_scheduling_policy": "CU_CLUSTER_SCHEDULING_POLICY_DEFAULT",
+    "cubin_bytes": 29320,
+    "cubin_sha256": "256f386c15d4d44c4a81b91747b74ba029bb5ab594cf0b05dd38c485ba2b1ae3",
+    "cutlass_version": "4.5.2",
+    "dynamic_smem_bytes": 222208,
+    "family": "dual_gemm_x_x",
+    "gpu_arch": "sm_90a",
+    "has_bias": true,
+    "has_mask": false,
+    "is_bfloat16": true,
+    "kernel_sm": 90,
+    "kernel_symbol": "kernel_cutlass_kern_tensorrt_bionemodsl_kernelscutesm90_dual_gemmDualGemmSm90Pingpong_object_at__CopyAtom_ThrID10_TVLayoutSrc1409601_TVLayoutDst1409601_Valuetypebf16_tensor00o384111100_Co_0",
+    "launch_abi": "dual_gemm_x_x_sm90_v1",
+    "non_portable_cluster_size_allowed": true,
+    "num_threads": 384,
+    "raster_factor": 1,
+    "source_sha256": "d2677ec5e2700eec5f478372a3b06940fd7034637e60045a8e44a6139cd1257c",
+    "supported_sms": [
+      90
+    ],
+    "target_sm": 90,
+    "tile_k": 64,
+    "tile_m": 64,
+    "tile_n": 128,
+    "tma_descriptors": 5,
+    "transpose_out": true,
+    "variant_id": "89788f41312bd81d7041"
+  },
+  "payload": {
+    "file": "dual_gemm_x_x/cubins/embedded/cubin_sm90_bf16.h",
+    "sha256": "d37843765a7a75778003e6da09ccf6671f55e115a3575364d68593ffcee8633e",
+    "symbol": "kCubin_89788f41312bd81d7041"
+  },
+  "registry": {
+    "file": "dual_gemm_x_x/cubins/embedded_cubins.h",
+    "sha256_normalized": "bc44ba0c223de0860840899801c1ebbbda78f98ba704811d8e91b55f55869c7b"
+  },
+  "source": {
+    "command": "python cpp/tools/prepare_cubins.py --kernel dual_gemm_x_x --sm 90 --dtype bf16 --match 'K384.*t1.bias1.mask0'",
+    "commit": "9e8b08031fffdbaad372655d98cdd770427f7fe8",
+    "generation_inputs": [
+      {
+        "file": "generation_inputs/dual_gemm_x_x/K384_N512_sm90.json",
+        "sha256": "8b51fdbbb0bcd3309f3487c8ea4dc90f15135ce4c9fbec85684f1a6cdafce3b7"
+      },
+      {
+        "file": "generation_inputs/selected_variants.patch",
+        "sha256": "373a02be337e2ddbd182d5d88ea1d0a761dd3efff3dd3a814082f7f284cf95eb"
+      }
+    ],
+    "generator": "cpp/tools/prepare_cubins.py",
+    "kind": "external",
+    "regenerate": "generation_inputs/dual_gemm_x_x/REGENERATE.md",
+    "repository": "TensorRT-BioNeMo",
+    "sha256": "d2677ec5e2700eec5f478372a3b06940fd7034637e60045a8e44a6139cd1257c",
+    "sha256_of": "the concatenated in-tree generation inputs above (the kernel source lives upstream)",
+    "toolchain": "nvidia-cutlass-dsl==4.5.2"
+  }
+}

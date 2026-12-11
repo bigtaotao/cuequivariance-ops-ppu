@@ -1,0 +1,2 @@
+ebca779d0a7bf6676a35f3c7fbdddb514615196dbe4af7f52d3b95d3395d2cc9  cuequivariance_ops_cu13-0.14.0+ppu2.2.1-py3-none-linux_x86_64.whl
+1af607c44beafd274e19fde4880aa0ca614c2c91ec3b7a49d9ae3d8a68391fa8  cuequivariance_ops_torch_cu13-0.14.0+ppu2.2.1-cp312-cp312-linux_x86_64.whl

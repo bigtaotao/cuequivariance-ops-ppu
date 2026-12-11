@@ -1,0 +1,56 @@
+# compile_segmented_transpose.log
+# host: openclaw   date: 2026-12-10T18:23:15+08:00   cwd: /home/lyt/work/cueq/portkit
+# toolchain: Cuda compilation tools, release 13.5, V13.5.79
+# no GPU on this machine -> device code is only ever taken to PTX (-ptx), ptxas is never run.
+# reproduce: run the commands below verbatim from /home/lyt/work/cueq/portkit
+
+=== [required/sm_90] nvcc -std=c++17 -ptx -arch=sm_90 -I src/native/include src/native/src/segmented_transpose.cu -o /tmp/st90.ptx
+(no diagnostics)
+--- exit=0  RESULT: PASS
+
+=== [required/sm_80] nvcc -std=c++17 -ptx -arch=sm_80 -I src/native/include src/native/src/segmented_transpose.cu -o /tmp/st80.ptx
+(no diagnostics)
+--- exit=0  RESULT: PASS
+
+=== [required/sm_90+generic] nvcc -std=c++17 -ptx -arch=sm_90 -DKC_PORT_GENERIC_BACKEND=1 -I src/native/include src/native/src/segmented_transpose.cu -o /tmp/st90_generic.ptx
+(no diagnostics)
+--- exit=0  RESULT: PASS
+
+=== [extra/sm_80+generic] nvcc -std=c++17 -ptx -arch=sm_80 -DKC_PORT_GENERIC_BACKEND=1 -I src/native/include src/native/src/segmented_transpose.cu -o /tmp/st80_generic.ptx
+(no diagnostics)
+--- exit=0  RESULT: PASS
+
+=== [extra/sm_100+generic] nvcc -std=c++17 -ptx -arch=sm_100 -DKC_PORT_GENERIC_BACKEND=1 -I src/native/include src/native/src/segmented_transpose.cu -o /tmp/st100_generic.ptx
+(no diagnostics)
+--- exit=0  RESULT: PASS
+
+=== [extra/host+device obj] nvcc -std=c++17 -c -arch=sm_90 -I src/native/include src/native/src/segmented_transpose.cu -o /tmp/st.o
+(no diagnostics)
+--- exit=0  RESULT: PASS
+
+=== per-arch sanity (entry count, extern-shared declaration, .pragma nounroll count,
+    vector data moves: v2/v4 global loads must drop in the generic build, the 34
+    segment_info int4 loads must stay in both)
+/tmp/st90.ptx                entries=34  extern_smem=1  nounroll=188  ld.global.v2=8   ld.global.v4=42
+/tmp/st80.ptx                entries=34  extern_smem=1  nounroll=188  ld.global.v2=8   ld.global.v4=42
+/tmp/st90_generic.ptx        entries=34  extern_smem=1  nounroll=188  ld.global.v2=0   ld.global.v4=34
+/tmp/st80_generic.ptx        entries=34  extern_smem=1  nounroll=188  ld.global.v2=0   ld.global.v4=34
+/tmp/st100_generic.ptx       entries=34  extern_smem=1  nounroll=188  ld.global.v2=0   ld.global.v4=34
+
+=== ABI check 1/2: kernel entry symbols vs the fatbin symbol table of libcue_ops.so
+reconstructed kernel entries: 34   symbols in .so: 34
+--- RESULT: PASS (identical set; every mangled name is byte-for-byte equal)
+
+=== ABI check 2/2: host wrapper instantiations vs the dynamic symbol table of libcue_ops.so
+--- RESULT: PASS (4/4 symbols identical, both WEAK template instantiations)
+
+=== known benign deviations from the wheel's PTX (see tests/notes_segmented_transpose.md)
+  * nvcc 13.5 prints .param .u64 / mov.u32 / ld.global.u32 where the wheel's build prints
+    .param .u64 .ptr / mov.b32 / ld.global.b32 (toolkit typography, no semantic change).
+  * one hoisted cvta.to.global per reconstructed vectorised kernel; the wheel's vectorised
+    kernels address the params directly (they were built with the .ptr ABI annotation).
+  * double/ILP=1: the wheel's build routes the 8 B move through a 64-bit scalar
+    (4 extra mov.b64 + 2 mov.pred pairs), i.e. -27 instructions in those 2 kernels;
+    reproduced here as a plain 64-bit move.
+  * the wheel strength-reduces the segment copies into 2 stepping pointers; this
+    reconstruction re-forms the element index per iteration (<= +8 instructions).
